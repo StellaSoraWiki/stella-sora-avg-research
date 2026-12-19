@@ -1,0 +1,28 @@
+{
+  "schema": "wwise-music-decode-v1",
+  "manifest_sha256": "db8c7d691f5138732ac5722b562f4c85690cfcc13dbee029365f999dd8c349f1",
+  "decoder_sha256": "e736da315053bf91796d01eca18b54cbcc2d5b328eecdaf15786e7838251f581",
+  "states": [
+    {
+      "name": "m135",
+      "status": "decoded",
+      "wav": "research/assets/fleeting-music-decoded/m135.wav",
+      "sha256": "89e64e0f8c10551e33351d93eb3ec72da35aa4ac3025fd8e1b6d5a21d870d8ca",
+      "channels": 2,
+      "rate": 48000,
+      "frames": 5662372,
+      "sample_width": 2
+    },
+    {
+      "name": "m57",
+      "status": "decoded",
+      "wav": "research/assets/fleeting-music-decoded/m57.wav",
+      "sha256": "110dc30ec9acb0bdef76e052d76976d99bdf119072a6f36103b74c7a9290f3f6",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 3880800,
+      "sample_width": 2
+    }
+  ],
+  "limits": "vgmstream -i ignores loop information; output is not a game mix or verified playback timing."
+}

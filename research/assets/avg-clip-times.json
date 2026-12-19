@@ -1,0 +1,334 @@
+[
+  {
+    "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+    "clips": {
+      "Stage2MoveIn": {
+        "fps": 60.0,
+        "id": "-1108691354637118937",
+        "seconds": 0.4000000059604645
+      },
+      "Stage2MoveOut": {
+        "fps": 60.0,
+        "id": "6419163952988266115",
+        "seconds": 0.28333333134651184
+      },
+      "Stage3MoveIn": {
+        "fps": 60.0,
+        "id": "-7712111684068474100",
+        "seconds": 0.4333333373069763
+      },
+      "Stage3MoveOut": {
+        "fps": 60.0,
+        "id": "-4355677974142574029",
+        "seconds": 0.28333333134651184
+      },
+      "Stage4ExpandIn": {
+        "fps": 60.0,
+        "id": "-6431912679169902880",
+        "seconds": 0.30000001192092896
+      },
+      "Stage4ExpandOut": {
+        "fps": 60.0,
+        "id": "4053722682489667524",
+        "seconds": 0.2666666805744171
+      },
+      "Stage4MoveIn": {
+        "fps": 60.0,
+        "id": "361281146755278097",
+        "seconds": 0.4000000059604645
+      },
+      "Stage4MoveOut": {
+        "fps": 60.0,
+        "id": "-4130475725278156908",
+        "seconds": 0.2666666805744171
+      },
+      "Stage5ExpandIn": {
+        "fps": 60.0,
+        "id": "-8027179174004182751",
+        "seconds": 0.30000001192092896
+      },
+      "Stage5ExpandOut": {
+        "fps": 60.0,
+        "id": "-6262691925560866991",
+        "seconds": 0.2666666805744171
+      },
+      "Stage5MoveIn": {
+        "fps": 60.0,
+        "id": "-2143911639277426750",
+        "seconds": 0.4000000059604645
+      },
+      "Stage5MoveOut": {
+        "fps": 60.0,
+        "id": "-613497072291211538",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6ExpandFullIn": {
+        "fps": 60.0,
+        "id": "-3667664284101321805",
+        "seconds": 0.5
+      },
+      "Stage6ExpandFullInEx": {
+        "fps": 60.0,
+        "id": "7375663719936377852",
+        "seconds": 0.6000000238418579
+      },
+      "Stage6ExpandFullOut": {
+        "fps": 60.0,
+        "id": "8380133473617683771",
+        "seconds": 0.6666666865348816
+      },
+      "Stage6ExpandFullOutEx": {
+        "fps": 60.0,
+        "id": "7448917254139290181",
+        "seconds": 0.4333333373069763
+      },
+      "Stage6ExpandIn": {
+        "fps": 60.0,
+        "id": "6566640072827669623",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6ExpandOut": {
+        "fps": 60.0,
+        "id": "-3460789589591936001",
+        "seconds": 0.3333333432674408
+      },
+      "Stage6FadeIn": {
+        "fps": 60.0,
+        "id": "7533199632898057138",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6FadeOut": {
+        "fps": 60.0,
+        "id": "-4680704469316158660",
+        "seconds": 0.3333333432674408
+      },
+      "Stage6MoveIn": {
+        "fps": 60.0,
+        "id": "5536459742063682438",
+        "seconds": 0.4000000059604645
+      },
+      "Stage6MoveInEx": {
+        "fps": 60.0,
+        "id": "4088538408614325600",
+        "seconds": 0.4000000059604645
+      },
+      "Stage6MoveOut": {
+        "fps": 60.0,
+        "id": "-2627952153963982486",
+        "seconds": 0.3499999940395355
+      },
+      "Stage6MoveOutEx": {
+        "fps": 60.0,
+        "id": "8264931389718339940",
+        "seconds": 0.3333333432674408
+      },
+      "Stage6ScaleIn": {
+        "fps": 60.0,
+        "id": "-6493849162973682442",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6ScaleOut": {
+        "fps": 60.0,
+        "id": "2825361449175660221",
+        "seconds": 0.3333333432674408
+      },
+      "char_head_framert_FramePosL_in": {
+        "fps": 60.0,
+        "id": "8304240798658594457",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePosL_out": {
+        "fps": 60.0,
+        "id": "-7077251267252067835",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePosR_in": {
+        "fps": 60.0,
+        "id": "-6787059771936001961",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePosR_out": {
+        "fps": 60.0,
+        "id": "2447569803870011995",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePos_in": {
+        "fps": 60.0,
+        "id": "3896583689641838054",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePos_out": {
+        "fps": 60.0,
+        "id": "1023772987030794489",
+        "seconds": 0.3333333432674408
+      }
+    },
+    "sha256": "a7a68fb34ed0e5a99cfe01a9599f99fdaa35aad6c535b78eb98e2f69946b446f"
+  },
+  {
+    "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/ui_avg.unity3d",
+    "clips": {
+      "Stage2MoveIn": {
+        "fps": 60.0,
+        "id": "-1108691354637118937",
+        "seconds": 0.4000000059604645
+      },
+      "Stage2MoveOut": {
+        "fps": 60.0,
+        "id": "6419163952988266115",
+        "seconds": 0.28333333134651184
+      },
+      "Stage3MoveIn": {
+        "fps": 60.0,
+        "id": "-7712111684068474100",
+        "seconds": 0.4333333373069763
+      },
+      "Stage3MoveOut": {
+        "fps": 60.0,
+        "id": "-4355677974142574029",
+        "seconds": 0.28333333134651184
+      },
+      "Stage4ExpandIn": {
+        "fps": 60.0,
+        "id": "-6431912679169902880",
+        "seconds": 0.30000001192092896
+      },
+      "Stage4ExpandOut": {
+        "fps": 60.0,
+        "id": "4053722682489667524",
+        "seconds": 0.2666666805744171
+      },
+      "Stage4MoveIn": {
+        "fps": 60.0,
+        "id": "361281146755278097",
+        "seconds": 0.4000000059604645
+      },
+      "Stage4MoveOut": {
+        "fps": 60.0,
+        "id": "-4130475725278156908",
+        "seconds": 0.2666666805744171
+      },
+      "Stage5ExpandIn": {
+        "fps": 60.0,
+        "id": "-8027179174004182751",
+        "seconds": 0.30000001192092896
+      },
+      "Stage5ExpandOut": {
+        "fps": 60.0,
+        "id": "-6262691925560866991",
+        "seconds": 0.2666666805744171
+      },
+      "Stage5MoveIn": {
+        "fps": 60.0,
+        "id": "-2143911639277426750",
+        "seconds": 0.4000000059604645
+      },
+      "Stage5MoveOut": {
+        "fps": 60.0,
+        "id": "-613497072291211538",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6ExpandFullIn": {
+        "fps": 60.0,
+        "id": "-3667664284101321805",
+        "seconds": 0.5
+      },
+      "Stage6ExpandFullInEx": {
+        "fps": 60.0,
+        "id": "7375663719936377852",
+        "seconds": 0.6000000238418579
+      },
+      "Stage6ExpandFullOut": {
+        "fps": 60.0,
+        "id": "8380133473617683771",
+        "seconds": 0.6666666865348816
+      },
+      "Stage6ExpandFullOutEx": {
+        "fps": 60.0,
+        "id": "7448917254139290181",
+        "seconds": 0.4333333373069763
+      },
+      "Stage6ExpandIn": {
+        "fps": 60.0,
+        "id": "6566640072827669623",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6ExpandOut": {
+        "fps": 60.0,
+        "id": "-3460789589591936001",
+        "seconds": 0.3333333432674408
+      },
+      "Stage6FadeIn": {
+        "fps": 60.0,
+        "id": "7533199632898057138",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6FadeOut": {
+        "fps": 60.0,
+        "id": "-4680704469316158660",
+        "seconds": 0.3333333432674408
+      },
+      "Stage6MoveIn": {
+        "fps": 60.0,
+        "id": "5536459742063682438",
+        "seconds": 0.4000000059604645
+      },
+      "Stage6MoveInEx": {
+        "fps": 60.0,
+        "id": "4088538408614325600",
+        "seconds": 0.4000000059604645
+      },
+      "Stage6MoveOut": {
+        "fps": 60.0,
+        "id": "-2627952153963982486",
+        "seconds": 0.3499999940395355
+      },
+      "Stage6MoveOutEx": {
+        "fps": 60.0,
+        "id": "8264931389718339940",
+        "seconds": 0.3333333432674408
+      },
+      "Stage6ScaleIn": {
+        "fps": 60.0,
+        "id": "-6493849162973682442",
+        "seconds": 0.2666666805744171
+      },
+      "Stage6ScaleOut": {
+        "fps": 60.0,
+        "id": "2825361449175660221",
+        "seconds": 0.3333333432674408
+      },
+      "char_head_framert_FramePosL_in": {
+        "fps": 60.0,
+        "id": "8304240798658594457",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePosL_out": {
+        "fps": 60.0,
+        "id": "-7077251267252067835",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePosR_in": {
+        "fps": 60.0,
+        "id": "-6787059771936001961",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePosR_out": {
+        "fps": 60.0,
+        "id": "2447569803870011995",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePos_in": {
+        "fps": 60.0,
+        "id": "3896583689641838054",
+        "seconds": 0.6666666865348816
+      },
+      "char_head_framert_FramePos_out": {
+        "fps": 60.0,
+        "id": "1023772987030794489",
+        "seconds": 0.3333333432674408
+      }
+    },
+    "sha256": "aa00b0858612ccbf77a95dd0d580bac10336f1318dde6ecb0ab7c7782cf9f2d9"
+  }
+]

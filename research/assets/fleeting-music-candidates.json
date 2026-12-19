@@ -1,0 +1,42 @@
+{
+  "schema": "wwise-music-candidates-v1",
+  "inventory_sha256": "7911521007dcb6e04bca8319887f7c227d1ad6bec8ab0b432562b63a900b59f8",
+  "txtp_count": 168,
+  "states": [
+    {
+      "name": "m135",
+      "state_id": 3874351735,
+      "candidates": [
+        {
+          "txtp": "research/assets/fleeting-music-txtp/Music_AVG-1297-event (813696624=3874351735).txtp",
+          "sha256": "87ec50f027d6789e5a4455c0f2c32b6e89e2785def0de6b90d2f77b49828cf22",
+          "media": [
+            {
+              "name": "465474300.wem",
+              "exists": true,
+              "sha256": "20a30680ee11bd74e6a00da8a5bf390461c61abe559bae6985192d7f4ea76a8f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "m57",
+      "state_id": 1786664782,
+      "candidates": [
+        {
+          "txtp": "research/assets/fleeting-music-txtp/Music_AVG-1297-event (813696624=1786664782).txtp",
+          "sha256": "36e6d0f7032ecafe0dc3bc394eae94dc740c20d93e3f44aea6e28e0129c15695",
+          "media": [
+            {
+              "name": "1051903838.wem",
+              "exists": true,
+              "sha256": "7f8b8b7196879282262b3c1ff2b022674fcd03a734ef3118d8ecfd180838bdf9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": "Filename state mapping from wwiser output; no proof of runtime state group, mixing, random choice, loop duration or installed-build equivalence."
+}

@@ -1,0 +1,3046 @@
+{
+  "method": "regex candidate extraction; not a Lua parser, excludes dynamically constructed command names; handler names are candidates only",
+  "repo_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "inputs": {
+    "AvgCmdDefine.lua": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "CmdInfo.lua": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2"
+  },
+  "config_files_scanned": 3356,
+  "slice_start_line": 4449,
+  "slice_command_count": 279,
+  "slice_occurrences": [
+    {
+      "line": 4449,
+      "name": "SetTalk"
+    },
+    {
+      "line": 4463,
+      "name": "Wait"
+    },
+    {
+      "line": 4467,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 4492,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 4506,
+      "name": "SetTalk"
+    },
+    {
+      "line": 4520,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 4534,
+      "name": "Wait"
+    },
+    {
+      "line": 4538,
+      "name": "SetTrans"
+    },
+    {
+      "line": 4552,
+      "name": "Wait"
+    },
+    {
+      "line": 4556,
+      "name": "SetAudio"
+    },
+    {
+      "line": 4565,
+      "name": "SetAudio"
+    },
+    {
+      "line": 4574,
+      "name": "SetBg"
+    },
+    {
+      "line": 4587,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 4605,
+      "name": "SetFx"
+    },
+    {
+      "line": 4620,
+      "name": "SetBg"
+    },
+    {
+      "line": 4633,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 4653,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 4671,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 4691,
+      "name": "Wait"
+    },
+    {
+      "line": 4695,
+      "name": "SetAudio"
+    },
+    {
+      "line": 4704,
+      "name": "SetTrans"
+    },
+    {
+      "line": 4718,
+      "name": "SetStage"
+    },
+    {
+      "line": 4728,
+      "name": "SetChar"
+    },
+    {
+      "line": 4750,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 4775,
+      "name": "SetTalk"
+    },
+    {
+      "line": 4789,
+      "name": "Wait"
+    },
+    {
+      "line": 4793,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 4817,
+      "name": "SetGoOn"
+    },
+    {
+      "line": 4819,
+      "name": "Wait"
+    },
+    {
+      "line": 4823,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 4848,
+      "name": "SetTalkShake"
+    },
+    {
+      "line": 4857,
+      "name": "SetTalk"
+    },
+    {
+      "line": 4871,
+      "name": "Wait"
+    },
+    {
+      "line": 4875,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 4900,
+      "name": "SetAudio"
+    },
+    {
+      "line": 4909,
+      "name": "SetTrans"
+    },
+    {
+      "line": 4923,
+      "name": "SetStage"
+    },
+    {
+      "line": 4933,
+      "name": "Wait"
+    },
+    {
+      "line": 4937,
+      "name": "SetBg"
+    },
+    {
+      "line": 4950,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 4968,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 4988,
+      "name": "SetTrans"
+    },
+    {
+      "line": 5002,
+      "name": "SetBGM"
+    },
+    {
+      "line": 5014,
+      "name": "Comment"
+    },
+    {
+      "line": 5020,
+      "name": "Wait"
+    },
+    {
+      "line": 5024,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5038,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5052,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5066,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5080,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5094,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5108,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5122,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5136,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5150,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5164,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5178,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5192,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5206,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5220,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5234,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5248,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5262,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5276,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5290,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5304,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5318,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5332,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5346,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5360,
+      "name": "SetBg"
+    },
+    {
+      "line": 5373,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5393,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5407,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5421,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5435,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5449,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5463,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5477,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5491,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5505,
+      "name": "Comment"
+    },
+    {
+      "line": 5511,
+      "name": "SetBg"
+    },
+    {
+      "line": 5524,
+      "name": "SetBg"
+    },
+    {
+      "line": 5537,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 5555,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5575,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5595,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 5613,
+      "name": "SetStage"
+    },
+    {
+      "line": 5623,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5637,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5651,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5665,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5679,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5693,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5707,
+      "name": "SetTalk"
+    },
+    {
+      "line": 5721,
+      "name": "SetBg"
+    },
+    {
+      "line": 5734,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5754,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5774,
+      "name": "SetBg"
+    },
+    {
+      "line": 5787,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5807,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5827,
+      "name": "SetCharHead"
+    },
+    {
+      "line": 5851,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 5863,
+      "name": "Wait"
+    },
+    {
+      "line": 5867,
+      "name": "SetStage"
+    },
+    {
+      "line": 5877,
+      "name": "SetChar"
+    },
+    {
+      "line": 5899,
+      "name": "SetStage"
+    },
+    {
+      "line": 5909,
+      "name": "SetBg"
+    },
+    {
+      "line": 5922,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5942,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 5962,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 5987,
+      "name": "SetBg"
+    },
+    {
+      "line": 6000,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6020,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6040,
+      "name": "Wait"
+    },
+    {
+      "line": 6044,
+      "name": "SetStage"
+    },
+    {
+      "line": 6054,
+      "name": "Wait"
+    },
+    {
+      "line": 6058,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6078,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6090,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6115,
+      "name": "Wait"
+    },
+    {
+      "line": 6119,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6139,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6151,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6176,
+      "name": "Wait"
+    },
+    {
+      "line": 6180,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6200,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6225,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6237,
+      "name": "Wait"
+    },
+    {
+      "line": 6241,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6261,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6286,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6298,
+      "name": "Wait"
+    },
+    {
+      "line": 6302,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6327,
+      "name": "Wait"
+    },
+    {
+      "line": 6331,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6356,
+      "name": "Wait"
+    },
+    {
+      "line": 6360,
+      "name": "Comment"
+    },
+    {
+      "line": 6366,
+      "name": "Clear"
+    },
+    {
+      "line": 6375,
+      "name": "SetBg"
+    },
+    {
+      "line": 6388,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6408,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6428,
+      "name": "SetCharHead"
+    },
+    {
+      "line": 6452,
+      "name": "SetCharHead"
+    },
+    {
+      "line": 6476,
+      "name": "SetCharHead"
+    },
+    {
+      "line": 6500,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6512,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6524,
+      "name": "CtrlCharHead"
+    },
+    {
+      "line": 6536,
+      "name": "Wait"
+    },
+    {
+      "line": 6540,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6565,
+      "name": "Wait"
+    },
+    {
+      "line": 6569,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6594,
+      "name": "Wait"
+    },
+    {
+      "line": 6598,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6623,
+      "name": "Wait"
+    },
+    {
+      "line": 6627,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6652,
+      "name": "Wait"
+    },
+    {
+      "line": 6656,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6681,
+      "name": "Wait"
+    },
+    {
+      "line": 6685,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 6710,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 6728,
+      "name": "Wait"
+    },
+    {
+      "line": 6732,
+      "name": "SetTrans"
+    },
+    {
+      "line": 6746,
+      "name": "SetFx"
+    },
+    {
+      "line": 6762,
+      "name": "SetBg"
+    },
+    {
+      "line": 6775,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 6793,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6814,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6834,
+      "name": "SetTrans"
+    },
+    {
+      "line": 6848,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 6866,
+      "name": "Wait"
+    },
+    {
+      "line": 6870,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6891,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6911,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6931,
+      "name": "Wait"
+    },
+    {
+      "line": 6935,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6955,
+      "name": "Wait"
+    },
+    {
+      "line": 6959,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 6979,
+      "name": "Wait"
+    },
+    {
+      "line": 6983,
+      "name": "SetBg"
+    },
+    {
+      "line": 6996,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 7016,
+      "name": "Wait"
+    },
+    {
+      "line": 7020,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 7040,
+      "name": "Wait"
+    },
+    {
+      "line": 7044,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7058,
+      "name": "Wait"
+    },
+    {
+      "line": 7062,
+      "name": "SetFx"
+    },
+    {
+      "line": 7078,
+      "name": "SetAudio"
+    },
+    {
+      "line": 7087,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7101,
+      "name": "Wait"
+    },
+    {
+      "line": 7104,
+      "name": "SetGoOn"
+    },
+    {
+      "line": 7106,
+      "name": "Wait"
+    },
+    {
+      "line": 7110,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7124,
+      "name": "Wait"
+    },
+    {
+      "line": 7128,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7142,
+      "name": "Wait"
+    },
+    {
+      "line": 7145,
+      "name": "SetGoOn"
+    },
+    {
+      "line": 7147,
+      "name": "Wait"
+    },
+    {
+      "line": 7151,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7165,
+      "name": "Wait"
+    },
+    {
+      "line": 7169,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7183,
+      "name": "Wait"
+    },
+    {
+      "line": 7187,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7201,
+      "name": "Wait"
+    },
+    {
+      "line": 7205,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7219,
+      "name": "Wait"
+    },
+    {
+      "line": 7223,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7237,
+      "name": "Wait"
+    },
+    {
+      "line": 7240,
+      "name": "SetGoOn"
+    },
+    {
+      "line": 7242,
+      "name": "SetBGM"
+    },
+    {
+      "line": 7254,
+      "name": "Wait"
+    },
+    {
+      "line": 7258,
+      "name": "SetTrans"
+    },
+    {
+      "line": 7272,
+      "name": "SetFx"
+    },
+    {
+      "line": 7288,
+      "name": "SetBg"
+    },
+    {
+      "line": 7301,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 7319,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 7339,
+      "name": "Wait"
+    },
+    {
+      "line": 7343,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 7363,
+      "name": "SetTrans"
+    },
+    {
+      "line": 7377,
+      "name": "Wait"
+    },
+    {
+      "line": 7381,
+      "name": "SetAudio"
+    },
+    {
+      "line": 7390,
+      "name": "SetChar"
+    },
+    {
+      "line": 7412,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7437,
+      "name": "Wait"
+    },
+    {
+      "line": 7441,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7466,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7480,
+      "name": "Wait"
+    },
+    {
+      "line": 7484,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 7498,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7512,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 7526,
+      "name": "Wait"
+    },
+    {
+      "line": 7530,
+      "name": "SetBGM"
+    },
+    {
+      "line": 7542,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7567,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7581,
+      "name": "Wait"
+    },
+    {
+      "line": 7585,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7610,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7624,
+      "name": "Wait"
+    },
+    {
+      "line": 7628,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7652,
+      "name": "SetGoOn"
+    },
+    {
+      "line": 7654,
+      "name": "Wait"
+    },
+    {
+      "line": 7658,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 7672,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7686,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 7700,
+      "name": "Wait"
+    },
+    {
+      "line": 7704,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7729,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7743,
+      "name": "Wait"
+    },
+    {
+      "line": 7747,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7772,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7786,
+      "name": "Wait"
+    },
+    {
+      "line": 7790,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 7804,
+      "name": "SetTalkShake"
+    },
+    {
+      "line": 7813,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7827,
+      "name": "SetMainRoleTalk"
+    },
+    {
+      "line": 7841,
+      "name": "Wait"
+    },
+    {
+      "line": 7845,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7870,
+      "name": "SetTalk"
+    },
+    {
+      "line": 7884,
+      "name": "SetAudio"
+    },
+    {
+      "line": 7893,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 7918,
+      "name": "SetBGM"
+    },
+    {
+      "line": 7930,
+      "name": "Wait"
+    },
+    {
+      "line": 7934,
+      "name": "SetAudio"
+    },
+    {
+      "line": 7943,
+      "name": "SetTrans"
+    },
+    {
+      "line": 7957,
+      "name": "SetBg"
+    },
+    {
+      "line": 7970,
+      "name": "CtrlStage"
+    },
+    {
+      "line": 7988,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 8008,
+      "name": "Wait"
+    },
+    {
+      "line": 8012,
+      "name": "SetBGM"
+    },
+    {
+      "line": 8024,
+      "name": "CtrlBg"
+    },
+    {
+      "line": 8044,
+      "name": "SetTrans"
+    },
+    {
+      "line": 8058,
+      "name": "Wait"
+    },
+    {
+      "line": 8062,
+      "name": "SetCharHead"
+    },
+    {
+      "line": 8086,
+      "name": "SetTalk"
+    },
+    {
+      "line": 8100,
+      "name": "Wait"
+    },
+    {
+      "line": 8104,
+      "name": "CtrlChar"
+    },
+    {
+      "line": 8129,
+      "name": "SetTalk"
+    },
+    {
+      "line": 8143,
+      "name": "SetBGM"
+    },
+    {
+      "line": 8155,
+      "name": "Wait"
+    },
+    {
+      "line": 8158,
+      "name": "End"
+    }
+  ],
+  "commands": [
+    {
+      "name": "BadEnding_Check",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2172
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2176
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2180
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1226
+        }
+      ],
+      "corpus_occurrences": 2,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "BadEnding_Mark",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2183
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2187
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2191
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1243
+        }
+      ],
+      "corpus_occurrences": 2,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "CheckBE",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2293
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2308
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2312
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1004
+        }
+      ],
+      "corpus_occurrences": 5,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "CheckBECase",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2319
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2327
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2331
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1026
+        }
+      ],
+      "corpus_occurrences": 20,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "CheckBEEnd",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2336
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2343
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2347
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1035
+        }
+      ],
+      "corpus_occurrences": 5,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "Clear",
+      "definition_line": 2715,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2069
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2092
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2096
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1169
+        }
+      ],
+      "corpus_occurrences": 10227,
+      "demo_occurrences": 1
+    },
+    {
+      "name": "ClearStage",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2116
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2120
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2124
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1187
+        }
+      ],
+      "corpus_occurrences": 0,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "Comment",
+      "definition_line": 2922,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2127
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2134
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2138
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 842
+        }
+      ],
+      "corpus_occurrences": 488,
+      "demo_occurrences": 3
+    },
+    {
+      "name": "CtrlBg",
+      "definition_line": 74,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 59
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 99
+        },
+        {
+          "kind": "ParseParam",
+          "line": 109
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 458
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_1_BgCtrl.lua",
+          "line": 470
+        }
+      ],
+      "corpus_occurrences": 71749,
+      "demo_occurrences": 33
+    },
+    {
+      "name": "CtrlChar",
+      "definition_line": 807,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 547
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 595
+        },
+        {
+          "kind": "ParseParam",
+          "line": 600
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+          "line": 963
+        }
+      ],
+      "corpus_occurrences": 396709,
+      "demo_occurrences": 28
+    },
+    {
+      "name": "CtrlCharHead",
+      "definition_line": 1157,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 732
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 753
+        },
+        {
+          "kind": "ParseParam",
+          "line": 757
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+          "line": 1200
+        }
+      ],
+      "corpus_occurrences": 516,
+      "demo_occurrences": 8
+    },
+    {
+      "name": "CtrlL2D",
+      "definition_line": 1269,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 796
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 815
+        },
+        {
+          "kind": "ParseParam",
+          "line": 819
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+          "line": 74
+        }
+      ],
+      "corpus_occurrences": 1460,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "CtrlStage",
+      "definition_line": 232,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 158
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 192
+        },
+        {
+          "kind": "ParseParam",
+          "line": 197
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 684
+        }
+      ],
+      "corpus_occurrences": 97432,
+      "demo_occurrences": 10
+    },
+    {
+      "name": "End",
+      "definition_line": 2943,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2161
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2165
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2169
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 782
+        }
+      ],
+      "corpus_occurrences": 3366,
+      "demo_occurrences": 1
+    },
+    {
+      "name": "EndIf",
+      "definition_line": 2498,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1840
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1847
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1851
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 969
+        }
+      ],
+      "corpus_occurrences": 5,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "GetEvidence",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1655
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1662
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1666
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+          "line": 576
+        }
+      ],
+      "corpus_occurrences": 15,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "IfTrue",
+      "definition_line": 2449,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1817
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1828
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1832
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 926
+        }
+      ],
+      "corpus_occurrences": 5,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "IfUnlock",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1855
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1863
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1867
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 973
+        }
+      ],
+      "corpus_occurrences": 95,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "IfUnlockElse",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1872
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1879
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1883
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 989
+        }
+      ],
+      "corpus_occurrences": 80,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "IfUnlockEnd",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1887
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1894
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1898
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1000
+        }
+      ],
+      "corpus_occurrences": 85,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "JUMP_AVG_ID",
+      "definition_line": 2818,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2142
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2151
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2155
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1247
+        }
+      ],
+      "corpus_occurrences": 92,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "Jump",
+      "definition_line": 2694,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2052
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2059
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2063
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 818
+        }
+      ],
+      "corpus_occurrences": 35,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "NewCharIntro",
+      "definition_line": 2845,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2194
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2219
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2225
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+          "line": 587
+        }
+      ],
+      "corpus_occurrences": 222,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "PlayCharAnim",
+      "definition_line": 961,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 624
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 641
+        },
+        {
+          "kind": "ParseParam",
+          "line": 645
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+          "line": 1039
+        }
+      ],
+      "corpus_occurrences": 840,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "PlayGradient2Anim",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 857
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 874
+        },
+        {
+          "kind": "ParseParam",
+          "line": 878
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+          "line": 1065
+        }
+      ],
+      "corpus_occurrences": 575,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "PlayVideo",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2252
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2276
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2280
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+          "line": 345
+        }
+      ],
+      "corpus_occurrences": 30,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetAudio",
+      "definition_line": 2519,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1902
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1917
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1921
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1085
+        }
+      ],
+      "corpus_occurrences": 134844,
+      "demo_occurrences": 8
+    },
+    {
+      "name": "SetBGM",
+      "definition_line": 2561,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1928
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1953
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1957
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 1039
+        }
+      ],
+      "corpus_occurrences": 41217,
+      "demo_occurrences": 6
+    },
+    {
+      "name": "SetBg",
+      "definition_line": 9,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 21
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 44
+        },
+        {
+          "kind": "ParseParam",
+          "line": 48
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 450
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_1_BgCtrl.lua",
+          "line": 405
+        }
+      ],
+      "corpus_occurrences": 60997,
+      "demo_occurrences": 15
+    },
+    {
+      "name": "SetBubble",
+      "definition_line": 1750,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1030
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1068
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1076
+        }
+      ],
+      "candidate_handlers": [],
+      "corpus_occurrences": 2475,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetBubbleUIType",
+      "definition_line": 1734,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1089
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1096
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1100
+        }
+      ],
+      "candidate_handlers": [],
+      "corpus_occurrences": 820,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetCameraAperture",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1104
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1111
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1115
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+          "line": 1352
+        }
+      ],
+      "corpus_occurrences": 180,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetChar",
+      "definition_line": 674,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 467
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 513
+        },
+        {
+          "kind": "ParseParam",
+          "line": 518
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+          "line": 815
+        }
+      ],
+      "corpus_occurrences": 83665,
+      "demo_occurrences": 3
+    },
+    {
+      "name": "SetCharHead",
+      "definition_line": 1010,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 653
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 701
+        },
+        {
+          "kind": "ParseParam",
+          "line": 706
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+          "line": 1140
+        }
+      ],
+      "corpus_occurrences": 15789,
+      "demo_occurrences": 5
+    },
+    {
+      "name": "SetCharL2D",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 828
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 845
+        },
+        {
+          "kind": "ParseParam",
+          "line": 849
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+          "line": 165
+        }
+      ],
+      "corpus_occurrences": 2514,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetChoiceBegin",
+      "definition_line": 1794,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1234
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1316
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1344
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+          "line": 316
+        }
+      ],
+      "corpus_occurrences": 2891,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetChoiceEnd",
+      "definition_line": 2001,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1424
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1431
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1435
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+          "line": 443
+        }
+      ],
+      "corpus_occurrences": 2896,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetChoiceJumpTo",
+      "definition_line": 1924,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1373
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1382
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1386
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 846
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+          "line": 416
+        }
+      ],
+      "corpus_occurrences": 2951,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetChoiceRollback",
+      "definition_line": 1952,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1392
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1400
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1404
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 855
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+          "line": 422
+        }
+      ],
+      "corpus_occurrences": 0,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetChoiceRollover",
+      "definition_line": 1980,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1409
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1416
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1420
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 863
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+          "line": 438
+        }
+      ],
+      "corpus_occurrences": 1554,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetFilm",
+      "definition_line": 479,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 314
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 329
+        },
+        {
+          "kind": "ParseParam",
+          "line": 333
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+          "line": 131
+        }
+      ],
+      "corpus_occurrences": 7053,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetFrontObj",
+      "definition_line": 416,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 276
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 299
+        },
+        {
+          "kind": "ParseParam",
+          "line": 303
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 466
+        }
+      ],
+      "corpus_occurrences": 9239,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetFx",
+      "definition_line": 332,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 214
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 244
+        },
+        {
+          "kind": "ParseParam",
+          "line": 254
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 462
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_1_BgCtrl.lua",
+          "line": 605
+        }
+      ],
+      "corpus_occurrences": 33036,
+      "demo_occurrences": 4
+    },
+    {
+      "name": "SetGoOn",
+      "definition_line": 1423,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 973
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 977
+        },
+        {
+          "kind": "ParseParam",
+          "line": 981
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+          "line": 1302
+        }
+      ],
+      "corpus_occurrences": 72929,
+      "demo_occurrences": 5
+    },
+    {
+      "name": "SetGroupId",
+      "definition_line": 2757,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2237
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2244
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2248
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 838
+        }
+      ],
+      "corpus_occurrences": 4525,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetHeartBeat",
+      "definition_line": 598,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 409
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 424
+        },
+        {
+          "kind": "ParseParam",
+          "line": 428
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 524
+        }
+      ],
+      "corpus_occurrences": 633,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetIntro",
+      "definition_line": 2777,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2005
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2022
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2029
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+          "line": 512
+        }
+      ],
+      "corpus_occurrences": 2682,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetL2D",
+      "definition_line": 1220,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 767
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 784
+        },
+        {
+          "kind": "ParseParam",
+          "line": 788
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+          "line": 34
+        }
+      ],
+      "corpus_occurrences": 430,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetMainRoleTalk",
+      "definition_line": 1436,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 984
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1009
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1013
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+          "line": 1311
+        }
+      ],
+      "corpus_occurrences": 112229,
+      "demo_occurrences": 8
+    },
+    {
+      "name": "SetMajorChoice",
+      "definition_line": 2022,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1520
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1597
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1616
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+          "line": 287
+        }
+      ],
+      "corpus_occurrences": 95,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetMajorChoiceEnd",
+      "definition_line": 2274,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1704
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1711
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1715
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+          "line": 572
+        }
+      ],
+      "corpus_occurrences": 90,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetMajorChoiceJumpTo",
+      "definition_line": 2225,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1670
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1679
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1683
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 886
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+          "line": 554
+        }
+      ],
+      "corpus_occurrences": 270,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetMajorChoiceRollover",
+      "definition_line": 2253,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1689
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1696
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1700
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 895
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+          "line": 567
+        }
+      ],
+      "corpus_occurrences": 265,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPP",
+      "definition_line": 635,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 435
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 443
+        },
+        {
+          "kind": "ParseParam",
+          "line": 447
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 571
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_1_BgCtrl.lua",
+          "line": 670
+        }
+      ],
+      "corpus_occurrences": 44,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPPGlobal",
+      "definition_line": 658,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 452
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 459
+        },
+        {
+          "kind": "ParseParam",
+          "line": 463
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 576
+        }
+      ],
+      "corpus_occurrences": 170,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPersonalityChoice",
+      "definition_line": 2295,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1719
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1746
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1755
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+          "line": 212
+        }
+      ],
+      "corpus_occurrences": 140,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPersonalityChoiceEnd",
+      "definition_line": 2428,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1802
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1809
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1813
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+          "line": 349
+        }
+      ],
+      "corpus_occurrences": 140,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPersonalityChoiceJumpTo",
+      "definition_line": 2379,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1768
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1777
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1781
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 903
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+          "line": 336
+        }
+      ],
+      "corpus_occurrences": 420,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPersonalityChoiceRollover",
+      "definition_line": 2407,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1787
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1794
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1798
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 912
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+          "line": 344
+        }
+      ],
+      "corpus_occurrences": 405,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPhone",
+      "definition_line": 1506,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1119
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1129
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1133
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+          "line": 1017
+        }
+      ],
+      "corpus_occurrences": 864,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPhoneMsg",
+      "definition_line": 1541,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1140
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1179
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1187
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+          "line": 1067
+        }
+      ],
+      "corpus_occurrences": 62190,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPhoneMsgChoiceBegin",
+      "definition_line": 1640,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1439
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1467
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1478
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+          "line": 1223
+        }
+      ],
+      "corpus_occurrences": 1826,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPhoneMsgChoiceEnd",
+      "definition_line": 1683,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1505
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1512
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1516
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 879
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+          "line": 1317
+        }
+      ],
+      "corpus_occurrences": 1812,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPhoneMsgChoiceJumpTo",
+      "definition_line": 1705,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1486
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1495
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1499
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 871
+        },
+        {
+          "file": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+          "line": 1291
+        }
+      ],
+      "corpus_occurrences": 3912,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetPhoneThinking",
+      "definition_line": 1598,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1205
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1221
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1227
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+          "line": 1171
+        }
+      ],
+      "corpus_occurrences": 10,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetSceneHeading",
+      "definition_line": 2624,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 1971
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 1988
+        },
+        {
+          "kind": "ParseParam",
+          "line": 1997
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+          "line": 491
+        }
+      ],
+      "corpus_occurrences": 2599,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "SetStage",
+      "definition_line": 188,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 129
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 146
+        },
+        {
+          "kind": "ParseParam",
+          "line": 150
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+          "line": 596
+        }
+      ],
+      "corpus_occurrences": 13070,
+      "demo_occurrences": 6
+    },
+    {
+      "name": "SetTalk",
+      "definition_line": 1325,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 886
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 921
+        },
+        {
+          "kind": "ParseParam",
+          "line": 930
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+          "line": 1026
+        }
+      ],
+      "corpus_occurrences": 277105,
+      "demo_occurrences": 63
+    },
+    {
+      "name": "SetTalkShake",
+      "definition_line": 1381,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 947
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 962
+        },
+        {
+          "kind": "ParseParam",
+          "line": 966
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+          "line": 1267
+        }
+      ],
+      "corpus_occurrences": 6159,
+      "demo_occurrences": 2
+    },
+    {
+      "name": "SetTrans",
+      "definition_line": 521,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 340
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 367
+        },
+        {
+          "kind": "ParseParam",
+          "line": 371
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+          "line": 160
+        }
+      ],
+      "corpus_occurrences": 72694,
+      "demo_occurrences": 10
+    },
+    {
+      "name": "SetWordTrans",
+      "definition_line": null,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 385
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 398
+        },
+        {
+          "kind": "ParseParam",
+          "line": 403
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+          "line": 312
+        }
+      ],
+      "corpus_occurrences": 5,
+      "demo_occurrences": 0
+    },
+    {
+      "name": "Wait",
+      "definition_line": 2673,
+      "editor_methods": [
+        {
+          "kind": "VisualizedCmd",
+          "line": 2037
+        },
+        {
+          "kind": "TbDataToCfgStr",
+          "line": 2044
+        },
+        {
+          "kind": "ParseParam",
+          "line": 2048
+        }
+      ],
+      "candidate_handlers": [
+        {
+          "file": "Lua/Game/UI/Avg/AvgPanel.lua",
+          "line": 824
+        }
+      ],
+      "corpus_occurrences": 410635,
+      "demo_occurrences": 60
+    }
+  ]
+}

@@ -1,0 +1,1308 @@
+{
+ "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+ "asset": "assets/assetbundles/ui/avg/avg_2_char.prefab",
+ "tree": {
+  "name": "Avg_2_CHAR",
+  "active": true,
+  "path": "Avg_2_CHAR",
+  "components": [
+   {
+    "type": "Transform",
+    "script": null,
+    "path_id": -352203261786109491,
+    "fields": {
+     "m_LocalRotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "m_LocalPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_LocalScale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     },
+     "m_Father": {
+      "$ptr": {
+       "file_id": 0,
+       "path_id": 0
+      }
+     }
+    }
+   }
+  ],
+  "transform": {
+   "m_LocalPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_LocalRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "m_LocalScale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "m_AnchorMin": null,
+   "m_AnchorMax": null,
+   "m_Pivot": null,
+   "m_SizeDelta": null,
+   "m_AnchoredPosition": null
+  },
+  "children": [
+   {
+    "name": "t_char",
+    "active": false,
+    "path": "Avg_2_CHAR/t_char",
+    "components": [
+     {
+      "type": "Transform",
+      "script": null,
+      "path_id": -6430420298035632111,
+      "fields": {
+       "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+       },
+       "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+       },
+       "m_Father": {
+        "$ptr": {
+         "file_id": 0,
+         "path_id": -352203261786109491
+        }
+       }
+      }
+     }
+    ],
+    "transform": {
+     "m_LocalPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_LocalRotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "m_LocalScale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     },
+     "m_AnchorMin": null,
+     "m_AnchorMax": null,
+     "m_Pivot": null,
+     "m_SizeDelta": null,
+     "m_AnchoredPosition": null
+    },
+    "children": [
+     {
+      "name": "t_instance",
+      "active": true,
+      "path": "Avg_2_CHAR/t_char/t_instance",
+      "components": [
+       {
+        "type": "RectTransform",
+        "script": null,
+        "path_id": -6958349317179548892,
+        "fields": {
+         "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+         },
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalScale": {
+          "x": 100.0,
+          "y": 100.0,
+          "z": 100.0
+         },
+         "m_Father": {
+          "$ptr": {
+           "file_id": 0,
+           "path_id": -6430420298035632111
+          }
+         },
+         "m_AnchorMin": {
+          "x": 0.5,
+          "y": 0.5
+         },
+         "m_AnchorMax": {
+          "x": 0.5,
+          "y": 0.5
+         },
+         "m_AnchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+         },
+         "m_SizeDelta": {
+          "x": 100.0,
+          "y": 100.0
+         },
+         "m_Pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       }
+      ],
+      "transform": {
+       "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+       },
+       "m_LocalScale": {
+        "x": 100.0,
+        "y": 100.0,
+        "z": 100.0
+       },
+       "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+       },
+       "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+       },
+       "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+       },
+       "m_SizeDelta": {
+        "x": 100.0,
+        "y": 100.0
+       },
+       "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+       }
+      },
+      "children": [
+       {
+        "name": "shake",
+        "active": true,
+        "path": "Avg_2_CHAR/t_char/t_instance/shake",
+        "components": [
+         {
+          "type": "RectTransform",
+          "script": null,
+          "path_id": 7165181601682575436,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": -6958349317179548892
+            }
+           },
+           "m_AnchorMin": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_AnchorMax": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_AnchoredPosition": {
+            "x": 0.0,
+            "y": 0.0
+           },
+           "m_SizeDelta": {
+            "x": 100.0,
+            "y": 100.0
+           },
+           "m_Pivot": {
+            "x": 0.5,
+            "y": 0.5
+           }
+          }
+         },
+         {
+          "type": "MonoBehaviour",
+          "script": "ShakeEffect",
+          "path_id": 5510460460258214901,
+          "fields": {
+           "loop": 0,
+           "v3TargetPos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3PosCycleTime": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3PosCycleCount": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3PosBothDir": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3PosDamping": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3TargetAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3AngleCycleTime": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3AngleCycleCount": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3AngleBothDir": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "v3AngleDamping": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           }
+          }
+         },
+         {
+          "type": "Animator",
+          "script": null,
+          "path_id": -8865455730315836946,
+          "fields": {
+           "m_Controller": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": -6159758930766990327
+            }
+           },
+           "m_CullingMode": 0,
+           "m_UpdateMode": 2,
+           "m_ApplyRootMotion": false
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": {
+          "x": 0.5,
+          "y": 0.5
+         },
+         "m_AnchorMax": {
+          "x": 0.5,
+          "y": 0.5
+         },
+         "m_Pivot": {
+          "x": 0.5,
+          "y": 0.5
+         },
+         "m_SizeDelta": {
+          "x": 100.0,
+          "y": 100.0
+         },
+         "m_AnchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+         }
+        },
+        "children": [
+         {
+          "name": "rimgChar",
+          "active": true,
+          "path": "Avg_2_CHAR/t_char/t_instance/shake/rimgChar",
+          "components": [
+           {
+            "type": "RectTransform",
+            "script": null,
+            "path_id": -5681766339859468151,
+            "fields": {
+             "m_LocalRotation": {
+              "x": -0.0,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 1.0
+             },
+             "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+             },
+             "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+             },
+             "m_Father": {
+              "$ptr": {
+               "file_id": 0,
+               "path_id": 7165181601682575436
+              }
+             },
+             "m_AnchorMin": {
+              "x": 0.5,
+              "y": 0.5
+             },
+             "m_AnchorMax": {
+              "x": 0.5,
+              "y": 0.5
+             },
+             "m_AnchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+             },
+             "m_SizeDelta": {
+              "x": 2048.0,
+              "y": 2048.0
+             },
+             "m_Pivot": {
+              "x": 0.5,
+              "y": 0.5
+             }
+            }
+           },
+           {
+            "type": "CanvasRenderer",
+            "script": null,
+            "path_id": 6652130320760955165,
+            "fields": {
+             "m_CullTransparentMesh": false
+            }
+           },
+           {
+            "type": "MonoBehaviour",
+            "script": "RawImage",
+            "path_id": 4558829406862067154,
+            "fields": {
+             "m_Texture": {
+              "$ptr": {
+               "file_id": 0,
+               "path_id": 0
+              }
+             },
+             "m_Color": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+             },
+             "m_Material": {
+              "$ptr": {
+               "file_id": 0,
+               "path_id": 0
+              }
+             },
+             "m_UVRect": {
+              "x": 0.0,
+              "y": 0.0,
+              "width": 1.0,
+              "height": 1.0
+             },
+             "m_RaycastTarget": 0
+            }
+           },
+           {
+            "type": "MonoBehaviour",
+            "script": "UIEffectAndTransition",
+            "path_id": 7805699794318239445,
+            "fields": {
+             "m_EffectFactor": 0.0,
+             "m_ColorFactor": 1.0,
+             "m_BlurFactor": 0.0,
+             "m_EffectMode": 1,
+             "m_ColorMode": 0,
+             "m_BlurMode": 0,
+             "m_ScreenPosition": 0,
+             "m_EffectModeTr": 3,
+             "m_EffectFactorTr": 0.0,
+             "m_TransitionTexture": {
+              "$ptr": {
+               "file_id": 0,
+               "path_id": 0
+              }
+             },
+             "m_DissolveWidth": 1.0,
+             "m_DissolveSoftness": 1.0,
+             "m_DissolveColor": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+             },
+             "m_PassRayOnHidden": 0
+            }
+           },
+           {
+            "type": "MonoBehaviour",
+            "script": "Gradient2",
+            "path_id": 2371211935734634325,
+            "fields": {
+             "_gradientType": 1,
+             "_blendMode": 2,
+             "_modifyVertices": 1,
+             "_offset": -0.17000000178813934,
+             "_zoom": 1.0
+            }
+           }
+          ],
+          "transform": {
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_AnchorMin": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_AnchorMax": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_Pivot": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_SizeDelta": {
+            "x": 2048.0,
+            "y": 2048.0
+           },
+           "m_AnchoredPosition": {
+            "x": 0.0,
+            "y": 0.0
+           }
+          },
+          "children": []
+         },
+         {
+          "name": "rtEmoji",
+          "active": true,
+          "path": "Avg_2_CHAR/t_char/t_instance/shake/rtEmoji",
+          "components": [
+           {
+            "type": "RectTransform",
+            "script": null,
+            "path_id": 558521771610408472,
+            "fields": {
+             "m_LocalRotation": {
+              "x": -0.0,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 1.0
+             },
+             "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+             },
+             "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+             },
+             "m_Father": {
+              "$ptr": {
+               "file_id": 0,
+               "path_id": 7165181601682575436
+              }
+             },
+             "m_AnchorMin": {
+              "x": 0.5,
+              "y": 0.5
+             },
+             "m_AnchorMax": {
+              "x": 0.5,
+              "y": 0.5
+             },
+             "m_AnchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+             },
+             "m_SizeDelta": {
+              "x": 200.0,
+              "y": 200.0
+             },
+             "m_Pivot": {
+              "x": 0.5,
+              "y": 0.5
+             }
+            }
+           }
+          ],
+          "transform": {
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_AnchorMin": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_AnchorMax": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_Pivot": {
+            "x": 0.5,
+            "y": 0.5
+           },
+           "m_SizeDelta": {
+            "x": 200.0,
+            "y": 200.0
+           },
+           "m_AnchoredPosition": {
+            "x": 0.0,
+            "y": 0.0
+           }
+          },
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "t_renderer",
+      "active": true,
+      "path": "Avg_2_CHAR/t_char/t_renderer",
+      "components": [
+       {
+        "type": "Transform",
+        "script": null,
+        "path_id": 4717220634925815447,
+        "fields": {
+         "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+         },
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_Father": {
+          "$ptr": {
+           "file_id": 0,
+           "path_id": -6430420298035632111
+          }
+         }
+        }
+       }
+      ],
+      "transform": {
+       "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+       },
+       "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+       },
+       "m_AnchorMin": null,
+       "m_AnchorMax": null,
+       "m_Pivot": null,
+       "m_SizeDelta": null,
+       "m_AnchoredPosition": null
+      },
+      "children": [
+       {
+        "name": "Camera",
+        "active": true,
+        "path": "Avg_2_CHAR/t_char/t_renderer/Camera",
+        "components": [
+         {
+          "type": "Transform",
+          "script": null,
+          "path_id": 6921518465620073862,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -11.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 4717220634925815447
+            }
+           }
+          }
+         },
+         {
+          "type": "Camera",
+          "script": null,
+          "path_id": 6329786467789182059,
+          "fields": {
+           "m_ClearFlags": 2,
+           "m_BackGroundColor": {
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0,
+            "a": 0.0
+           },
+           "m_projectionMatrixMode": 1,
+           "m_GateFitMode": 2,
+           "m_Iso": 200,
+           "m_ShutterSpeed": 0.004999999888241291,
+           "m_Aperture": 16.0,
+           "m_FocusDistance": 10.0,
+           "m_FocalLength": 50.0,
+           "m_BladeCount": 5,
+           "m_Curvature": {
+            "x": 2.0,
+            "y": 11.0
+           },
+           "m_BarrelClipping": 0.25,
+           "m_Anamorphism": 0.0,
+           "m_SensorSize": {
+            "x": 36.0,
+            "y": 24.0
+           },
+           "m_LensShift": {
+            "x": 0.0,
+            "y": 0.0
+           },
+           "near clip plane": 1.0,
+           "far clip plane": 21.0,
+           "field of view": 60.0,
+           "orthographic": true,
+           "orthographic size": 10.239999771118164,
+           "m_Depth": -2.0,
+           "m_RenderingPath": -1,
+           "m_TargetTexture": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_TargetDisplay": 0,
+           "m_TargetEye": 3,
+           "m_HDR": true,
+           "m_AllowMSAA": false,
+           "m_AllowDynamicResolution": false,
+           "m_ForceIntoRT": false,
+           "m_OcclusionCulling": false,
+           "m_StereoConvergence": 10.0,
+           "m_StereoSeparation": 0.02199999988079071
+          }
+         },
+         {
+          "type": "MonoBehaviour",
+          "script": "UniversalAdditionalCameraData",
+          "path_id": 3590987703643277121,
+          "fields": {
+           "m_RenderShadows": 0,
+           "m_RequiresDepthTextureOption": 0,
+           "m_RequiresOpaqueTextureOption": 0,
+           "m_CameraType": 0,
+           "m_CameraRenderMode": 0,
+           "m_RenderUseUnscaledTime": 1,
+           "m_RendererIndex": -1,
+           "m_VolumeTrigger": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_RenderPostProcessing": 0,
+           "m_Antialiasing": 0,
+           "m_AntialiasingQuality": 2,
+           "m_StopNaN": 0,
+           "m_Dithering": 0,
+           "m_ClearDepth": 1,
+           "m_RequiresDepthTexture": 0,
+           "m_RequiresColorTexture": 0,
+           "m_Version": 2.0
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -11.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": null,
+         "m_AnchorMax": null,
+         "m_Pivot": null,
+         "m_SizeDelta": null,
+         "m_AnchoredPosition": null
+        },
+        "children": []
+       },
+       {
+        "name": "body_a",
+        "active": true,
+        "path": "Avg_2_CHAR/t_char/t_renderer/body_a",
+        "components": [
+         {
+          "type": "Transform",
+          "script": null,
+          "path_id": 8783872836612316459,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 4717220634925815447
+            }
+           }
+          }
+         },
+         {
+          "type": "SpriteRenderer",
+          "script": null,
+          "path_id": 7763232190247093295,
+          "fields": {
+           "m_Sprite": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_Color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 0.0
+           },
+           "m_SortingLayerID": 0,
+           "m_SortingOrder": 0,
+           "m_FlipX": false,
+           "m_FlipY": false,
+           "m_Size": {
+            "x": 9.829999923706055,
+            "y": 14.239999771118164
+           }
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": null,
+         "m_AnchorMax": null,
+         "m_Pivot": null,
+         "m_SizeDelta": null,
+         "m_AnchoredPosition": null
+        },
+        "children": []
+       },
+       {
+        "name": "body_b",
+        "active": true,
+        "path": "Avg_2_CHAR/t_char/t_renderer/body_b",
+        "components": [
+         {
+          "type": "Transform",
+          "script": null,
+          "path_id": 3143247597082806977,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 4717220634925815447
+            }
+           }
+          }
+         },
+         {
+          "type": "SpriteRenderer",
+          "script": null,
+          "path_id": -2058629435874188706,
+          "fields": {
+           "m_Sprite": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_Color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+           },
+           "m_SortingLayerID": 0,
+           "m_SortingOrder": 1,
+           "m_FlipX": false,
+           "m_FlipY": false,
+           "m_Size": {
+            "x": 13.949999809265137,
+            "y": 20.18000030517578
+           }
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": null,
+         "m_AnchorMax": null,
+         "m_Pivot": null,
+         "m_SizeDelta": null,
+         "m_AnchoredPosition": null
+        },
+        "children": []
+       },
+       {
+        "name": "face_a",
+        "active": true,
+        "path": "Avg_2_CHAR/t_char/t_renderer/face_a",
+        "components": [
+         {
+          "type": "Transform",
+          "script": null,
+          "path_id": -167115773176395638,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 4717220634925815447
+            }
+           }
+          }
+         },
+         {
+          "type": "SpriteRenderer",
+          "script": null,
+          "path_id": -2476486654869538567,
+          "fields": {
+           "m_Sprite": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_Color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 0.0
+           },
+           "m_SortingLayerID": 0,
+           "m_SortingOrder": 2,
+           "m_FlipX": false,
+           "m_FlipY": false,
+           "m_Size": {
+            "x": 1.1799999475479126,
+            "y": 0.7599999904632568
+           }
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": null,
+         "m_AnchorMax": null,
+         "m_Pivot": null,
+         "m_SizeDelta": null,
+         "m_AnchoredPosition": null
+        },
+        "children": []
+       },
+       {
+        "name": "face_b",
+        "active": true,
+        "path": "Avg_2_CHAR/t_char/t_renderer/face_b",
+        "components": [
+         {
+          "type": "Transform",
+          "script": null,
+          "path_id": 7501701939815532485,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 4717220634925815447
+            }
+           }
+          }
+         },
+         {
+          "type": "SpriteRenderer",
+          "script": null,
+          "path_id": 8799330381413634306,
+          "fields": {
+           "m_Sprite": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_Color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+           },
+           "m_SortingLayerID": 0,
+           "m_SortingOrder": 3,
+           "m_FlipX": false,
+           "m_FlipY": false,
+           "m_Size": {
+            "x": 1.659999966621399,
+            "y": 1.059999942779541
+           }
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": null,
+         "m_AnchorMax": null,
+         "m_Pivot": null,
+         "m_SizeDelta": null,
+         "m_AnchoredPosition": null
+        },
+        "children": []
+       },
+       {
+        "name": "body_black",
+        "active": false,
+        "path": "Avg_2_CHAR/t_char/t_renderer/body_black",
+        "components": [
+         {
+          "type": "Transform",
+          "script": null,
+          "path_id": -89285226619633196,
+          "fields": {
+           "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+           },
+           "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+           },
+           "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+           },
+           "m_Father": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 4717220634925815447
+            }
+           }
+          }
+         },
+         {
+          "type": "SpriteRenderer",
+          "script": null,
+          "path_id": 5440802225812821108,
+          "fields": {
+           "m_Sprite": {
+            "$ptr": {
+             "file_id": 0,
+             "path_id": 0
+            }
+           },
+           "m_Color": {
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0,
+            "a": 0.0
+           },
+           "m_SortingLayerID": 0,
+           "m_SortingOrder": 4,
+           "m_FlipX": false,
+           "m_FlipY": false,
+           "m_Size": {
+            "x": 13.949999809265137,
+            "y": 20.18000030517578
+           }
+          }
+         }
+        ],
+        "transform": {
+         "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+         },
+         "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+         },
+         "m_AnchorMin": null,
+         "m_AnchorMax": null,
+         "m_Pivot": null,
+         "m_SizeDelta": null,
+         "m_AnchoredPosition": null
+        },
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

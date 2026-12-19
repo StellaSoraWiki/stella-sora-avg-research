@@ -1,0 +1,3 @@
+# Willow extracted sprite pieces
+
+From `/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d`, Unity Sprite assets `avg1_160_b_001`, `avg1_160_b_002`, `avg1_160_b_003`, extracted with UnityPy `Sprite.image`. `b_001` is a body with blank facial area; `b_002` and `b_003` are separate expression sprites. The script uses pose `b` and expression `003` immediately before the first requested line and switches to expression `002` afterwards. This establishes the asset candidates, not their correct pivots, overlays, display scale or animation. `Avg_2_CharCtrl.lua` `_SetPortrait` assigns body and face to separate SpriteRenderers, while `_SwitchPortrait` crossfades them; exact composition must be verified from sprite pivots and actual game output.

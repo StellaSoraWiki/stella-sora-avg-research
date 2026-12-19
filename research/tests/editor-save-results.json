@@ -1,0 +1,117 @@
+{
+  "schema": "original-editor-save-probe-v1",
+  "lua_version": "Lua 5.5",
+  "source_sha256": {
+    "Lua/Game/UI/Avg/Editor/AvgEditorCtrl.lua": "12885d861c4b420955bf84434a3fd7b13f1a55811ba1045ecd10585665d3e4c0",
+    "Lua/Game/UI/Avg/Editor/CmdInfo.lua": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "Lua/utils.lua": "b1f05e3ab82676eb52f3c9ca09125913875b42c71c9441f35e29c481146e814b",
+    "Lua/Game/UI/Avg/_en/Config/CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+    "Lua/Game/UI/Avg/_en/Config/DP_multi01.lua": "d12eb1ebe0a6b41f03995b1c59a1e13eb61b7eb1b76a7cc5ccd6551cce74d0c9"
+  },
+  "cases": [
+    {
+      "name": "CG_disc4055.lua",
+      "input_count": 635,
+      "unsupported": [],
+      "output_count": 635,
+      "load_error": null,
+      "output_sha256": "a58e8242f3d8b9ea1e6bf54ff58d58bdcbc20d20f48c6a4ee6ffb7c0379b3c0e",
+      "semantic_difference_count": 0,
+      "first_semantic_differences": [],
+      "output": null
+    },
+    {
+      "name": "DP_multi01.lua",
+      "input_count": 188,
+      "unsupported": [],
+      "output_count": 188,
+      "load_error": null,
+      "output_sha256": "8cda2a655a49b70c4c7a5710f411b97fc89a4ae8ec4d11b5bad171b33a0ebe41",
+      "semantic_difference_count": 0,
+      "first_semantic_differences": [],
+      "output": null
+    },
+    {
+      "name": "synthetic_unknown_first",
+      "input_count": 2,
+      "unsupported": [
+        [
+          "Unknown",
+          1
+        ]
+      ],
+      "output_count": null,
+      "load_error": "[string \"fixture\"]:1: unexpected symbol near '{'",
+      "output_sha256": "8032a118e1946084b53a8616e32b9398f2ec790d7b6451af37d72bf509f0abd2",
+      "semantic_difference_count": null,
+      "first_semantic_differences": null,
+      "output": "  {cmd=\"End\"},\n}"
+    },
+    {
+      "name": "synthetic_unknown_later",
+      "input_count": 3,
+      "unsupported": [
+        [
+          "Unknown",
+          1
+        ]
+      ],
+      "output_count": 2,
+      "load_error": null,
+      "output_sha256": "c791aaa6e5d2c422d29617bb5cbd86e8f6c5650762fe3958db3a090d2781292d",
+      "semantic_difference_count": 2,
+      "first_semantic_differences": [
+        {
+          "path": "$[2]['cmd']",
+          "input": "Unknown",
+          "output": "End"
+        },
+        {
+          "path": "$[3]",
+          "input": "<Lua table>",
+          "output": null
+        }
+      ],
+      "output": "return {  {cmd=\"Wait\",param={1}},\n  {cmd=\"End\"},\n}"
+    },
+    {
+      "name": "synthetic_string_nil",
+      "input_count": 2,
+      "unsupported": [],
+      "output_count": 2,
+      "load_error": null,
+      "output_sha256": "e0253a2d44bae1230d1a761118e711eebb04b22f3a0fc72d8a5e53759a156848",
+      "semantic_difference_count": 1,
+      "first_semantic_differences": [
+        {
+          "path": "$[1]['param'][1]",
+          "input": "nil",
+          "output": null
+        }
+      ],
+      "output": "return {  {cmd=\"Comment\",param={nil}},\n  {cmd=\"End\"},\n}"
+    },
+    {
+      "name": "synthetic_extra_fields",
+      "input_count": 2,
+      "unsupported": [],
+      "output_count": 2,
+      "load_error": null,
+      "output_sha256": "c791aaa6e5d2c422d29617bb5cbd86e8f6c5650762fe3958db3a090d2781292d",
+      "semantic_difference_count": 2,
+      "first_semantic_differences": [
+        {
+          "path": "$[1]['extra']",
+          "input": "keep",
+          "output": null
+        },
+        {
+          "path": "$[1]['param'][2]",
+          "input": 2,
+          "output": null
+        }
+      ],
+      "output": "return {  {cmd=\"Wait\",param={1}},\n  {cmd=\"End\"},\n}"
+    }
+  ]
+}

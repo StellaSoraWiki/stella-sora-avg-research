@@ -1,0 +1,40 @@
+{
+  "schema": "story-document-check-v1",
+  "lua_version": "Lua 5.5",
+  "cases": [
+    {
+      "name": "CG_disc4055",
+      "rows": 635,
+      "row": 381,
+      "argument": 8,
+      "input_sha256": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+      "output_sha256": "45150c13b30a9510c77a10bdeb7ae53ea02e6e3f8d1a52206c74afcca5bde9fe",
+      "passed": true
+    },
+    {
+      "name": "DP_multi01",
+      "rows": 188,
+      "row": 4,
+      "argument": 8,
+      "input_sha256": "d12eb1ebe0a6b41f03995b1c59a1e13eb61b7eb1b76a7cc5ccd6551cce74d0c9",
+      "output_sha256": "aa9cf472e1b24bafb26d301f9226c681d68a6c314d7e6d737ab9e54a73e1b8db",
+      "passed": true
+    },
+    {
+      "name": "comments, CRLF, long strings, nil holes, unknown fields and Unicode",
+      "passed": true
+    },
+    {
+      "name": "keyed parameters, computed row keys, expressions, executable module and syntax errors rejected",
+      "passed": true
+    }
+  ],
+  "corpus": {
+    "files": 3356,
+    "accepted": 3356,
+    "rejected": 0,
+    "reasons": {},
+    "samples": {}
+  },
+  "limits": "Syntactic acceptance only; no full-corpus semantic, edit, export, runtime, or installed-game loader verification. Real fixture Lua is trusted; edits remain in memory."
+}

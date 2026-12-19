@@ -1,0 +1,11 @@
+{
+  "schema": "command-implementation-index-check-v1",
+  "index_sha256": "b3d696ac4d2672238a871e94e428a7a02fdf29f81c7e295eff22b6bc4aec10d7",
+  "checks": [
+    "catalog command order and count",
+    "70 pinned function header and body hashes",
+    "selected forwarding and parameter hints",
+    "two bubble-player cross references"
+  ],
+  "limits": "File/line and selected metadata consistency only; method semantics, runtime availability, source/game equivalence and exhaustive lexical matches are not proven."
+}

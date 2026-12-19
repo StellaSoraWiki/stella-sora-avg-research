@@ -1,0 +1,15 @@
+{
+  "schema": "avg-dialogue-progression-probe-v1",
+  "source_sha256": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68",
+  "lua_version": "Lua 5.5",
+  "cases": [
+    "Wait page resumes story; SetGoOn advances page",
+    "pending required voice blocks completed text",
+    "click on Break advances to following page",
+    "click on final Paragraph clears page state and resumes story",
+    "click during text tween requests completion and returns (callback stubbed)",
+    "subtitle completion enables input and starts default auto timer",
+    "SetGoOn outside Wait still returns suspension without advancing"
+  ],
+  "limits": "Original methods with recorded UI, timer and scheduler stubs; no actual tween callbacks, real time, audio, input races or installed-game verification."
+}

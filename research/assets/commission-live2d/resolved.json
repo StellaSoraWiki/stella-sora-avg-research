@@ -1,0 +1,713 @@
+{
+  "schema": "avg-cubism-export-v1",
+  "scanned": 12218,
+  "errors": 0,
+  "actors": [
+    {
+      "actor": "avg1_103",
+      "prefab": "assets/assetbundles/actor2d/characteravg/avg1_103/avg1_103.prefab",
+      "prefabBundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_103.unity3d",
+      "prefabSHA256": "04eb26ce4188858958d6fe2a49ed0bbec33660a36fd7b048104120b17840428c",
+      "lineage": [
+        {
+          "name": "avg1_103",
+          "id": "-5674961578285386533"
+        },
+        {
+          "name": "root",
+          "id": "2792335465932365721"
+        },
+        {
+          "name": "----live2d_modle----",
+          "id": "3188986120611417528"
+        },
+        {
+          "name": "10301_L",
+          "id": "7892279010785536159"
+        }
+      ],
+      "player": "-411373201404038697",
+      "model": "6997103758729267223",
+      "cab": "CAB-2885c351ffe6519409f27bd2699d0950",
+      "owner": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/char_l2d_10301.unity3d",
+      "ownerSHA256": "801a20cfcae08c8096198e19f677268db04f87909e7d6c613643b55107aedc58",
+      "clips": [
+        {
+          "slot": "clips[0]",
+          "name": "chat_a",
+          "id": "3185559824870702821",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/chat_a.anim",
+          "unitySeconds": 2.5,
+          "fps": 60.0,
+          "motionSeconds": 2.5,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/chat_a.motion3.json"
+        },
+        {
+          "slot": "clips[1]",
+          "name": "chat_b",
+          "id": "-8110970596095438195",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/chat_b.anim",
+          "unitySeconds": 2.5,
+          "fps": 60.0,
+          "motionSeconds": 2.5,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/chat_b.motion3.json"
+        },
+        {
+          "slot": "clips[2]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "clips[3]",
+          "name": "presents_a",
+          "id": "4037737458211144006",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/presents_a.anim",
+          "unitySeconds": 3.5,
+          "fps": 60.0,
+          "motionSeconds": 3.5,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/presents_a.motion3.json"
+        },
+        {
+          "slot": "clips[4]",
+          "name": "presents_b",
+          "id": "9096418081080056370",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/presents_b.anim",
+          "unitySeconds": 3.5,
+          "fps": 60.0,
+          "motionSeconds": 3.5,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/presents_b.motion3.json"
+        },
+        {
+          "slot": "clips[5]",
+          "name": "shy_a",
+          "id": "7168218120449972262",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/shy_a.anim",
+          "unitySeconds": 3.1670000553131104,
+          "fps": 60.0,
+          "motionSeconds": 3.167,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/shy_a.motion3.json"
+        },
+        {
+          "slot": "clips[6]",
+          "name": "special_a",
+          "id": "-7571612469487700966",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/special_a.anim",
+          "unitySeconds": 3.25,
+          "fps": 60.0,
+          "motionSeconds": 3.25,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/special_a.motion3.json"
+        },
+        {
+          "slot": "clips[7]",
+          "name": "special_b",
+          "id": "-9067555907854064446",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/special_b.anim",
+          "unitySeconds": 3.5,
+          "fps": 60.0,
+          "motionSeconds": 3.5,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/special_b.motion3.json"
+        },
+        {
+          "slot": "clips[8]",
+          "name": "think_a",
+          "id": "-6667467295989240236",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/think_a.anim",
+          "unitySeconds": 2.8329999446868896,
+          "fps": 60.0,
+          "motionSeconds": 2.833,
+          "curves": 43,
+          "loop": true,
+          "file": "motions/think_a.motion3.json"
+        },
+        {
+          "slot": "clips[9]",
+          "name": "ultra",
+          "id": "1188527794165490137",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/ultra.anim",
+          "unitySeconds": 1.75,
+          "fps": 60.0,
+          "motionSeconds": 1.75,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/ultra.motion3.json"
+        },
+        {
+          "slot": "endClips[0]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[1]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[2]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[3]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[4]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[5]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[6]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[7]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[8]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[9]",
+          "name": "idle",
+          "id": "-4941797441404130027",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 44,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        }
+      ],
+      "resources": {
+        "10301_L.moc3": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/moc/10301_l.asset",
+          "id": "-4235200863451094700",
+          "sha256": "ce2e8b801abfb9110357ed42c0a8fe358408b910e13ab27ece3c9d862bca8dcc"
+        },
+        "10301_L.2048/texture_00.png": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/moc/10301_l.2048/texture_00.png",
+          "id": "3089323334470515320",
+          "sha256": "a734a82bf0c6bc1c546255ca8f963234f3ea151583c7204a96d123a1059fa7cc"
+        },
+        "10301_L.2048/texture_01.png": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/moc/10301_l.2048/texture_01.png",
+          "id": "3362954093970759327",
+          "sha256": "00f2600b95dacebdcdb721aaccdf5b4e8b83de3470f83a52dd37074177b616c9"
+        },
+        "10301_L.physics3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/moc/10301_l.physics3.json",
+          "id": "-9134427503864260924",
+          "sha256": "9f8f38b05b66bd808c2bfb5a76f3c77b51c021a5bbf016f1ab643f8e080c5364"
+        },
+        "10301_L.cdi3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/moc/10301_l.cdi3.json",
+          "id": "6060470080733875561",
+          "sha256": "160f4992f00a79f1b7293d7cc537274aa336d0fd4ddd52b5fd1010be4932eb03"
+        },
+        "motions/chat_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/chat_a.motion3.json",
+          "id": "8096403009120796987",
+          "sha256": "2a240e6a4ea954404649ced014d46ebe273741ef21da42ef0b848489303093ef"
+        },
+        "motions/chat_b.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/chat_b.motion3.json",
+          "id": "7663113273204025030",
+          "sha256": "5a660363e8993e6cc6d531c80f27058ab08f9259a8f0df4d6e54049ff77102ee"
+        },
+        "motions/idle.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/idle.motion3.json",
+          "id": "8498164923028590499",
+          "sha256": "1ba2d11cea47d215b7c4ea2ae3eedab3f43149e8dea2049eab308806a68ff230"
+        },
+        "motions/presents_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/presents_a.motion3.json",
+          "id": "3986181253116447887",
+          "sha256": "fffb821ef0aafbee642a20724fff5c3c75d1588d13c459c2c5f4fb41abcd6172"
+        },
+        "motions/presents_b.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/presents_b.motion3.json",
+          "id": "-6437901144219958123",
+          "sha256": "9c30f06928566475cd8ffe43a8442a0254be10063f46f7ca27d5ca43b8a1060e"
+        },
+        "motions/shy_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/shy_a.motion3.json",
+          "id": "8304770687049917954",
+          "sha256": "9d2de84b044c971bcff3fb82a890a32f7dec4ff67995898fcb227dff4c730bc3"
+        },
+        "motions/special_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/special_a.motion3.json",
+          "id": "-5105085636233581590",
+          "sha256": "a6773ce8f03669c59859d920ea042c2e3cef0b1b8efd953b09daaf6c5f46720c"
+        },
+        "motions/special_b.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/special_b.motion3.json",
+          "id": "5781135432445652416",
+          "sha256": "a2593a1ca2a0420b93e3beaf1ebd900cad6a4be6eb6f34b76d263bf8b9bfcddb"
+        },
+        "motions/think_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/think_a.motion3.json",
+          "id": "-8345483557482671357",
+          "sha256": "13b45233e9b892fa9de77e18d342e534728dd7fbd49f1e4b7ef74c7c2a962a92"
+        },
+        "motions/ultra.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/mtn/ultra.motion3.json",
+          "id": "1241259708623095176",
+          "sha256": "1a5386c5e928674741f692bfdcb573cd2ed385a72c87b5e342bc42b2c2ed733f"
+        },
+        "model.model3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/10301/live2d/moc/10301_l.model3.json",
+          "id": "-853754686863995965",
+          "sha256": "1fcb1f39a1042947a5b59547f71b81ec6057c673a1afc536c4e96dea0a989902"
+        }
+      }
+    },
+    {
+      "actor": "avg1_111",
+      "prefab": "assets/assetbundles/actor2d/characteravg/avg1_111/avg1_111.prefab",
+      "prefabBundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_111.unity3d",
+      "prefabSHA256": "467523f6a3cf86338de33af751ce82e7bfe0b78391f00a2fe6ff137d127bf145",
+      "lineage": [
+        {
+          "name": "avg1_111",
+          "id": "5542149020357236374"
+        },
+        {
+          "name": "root",
+          "id": "1447970695071170311"
+        },
+        {
+          "name": "----live2d_modle----",
+          "id": "-392006714326769473"
+        },
+        {
+          "name": "11101_L",
+          "id": "5245967808542270411"
+        }
+      ],
+      "player": "-4698457663233112808",
+      "model": "-4045240464078203231",
+      "cab": "CAB-55413cd7fb3f2fc189ee31b0be5dcd4f",
+      "owner": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/char_l2d_11101.unity3d",
+      "ownerSHA256": "4dc0d544a83322b2bddda79b9fa62b1c53b90cbd9fe0406ad7ee5624f7d4fb2e",
+      "clips": [
+        {
+          "slot": "clips[0]",
+          "name": "chat_a",
+          "id": "4694180605620378531",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/chat_a.anim",
+          "unitySeconds": 3.0,
+          "fps": 60.0,
+          "motionSeconds": 3,
+          "curves": 37,
+          "loop": true,
+          "file": "motions/chat_a.motion3.json"
+        },
+        {
+          "slot": "clips[1]",
+          "name": "chat_b",
+          "id": "-1205120882481438774",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/chat_b.anim",
+          "unitySeconds": 3.0,
+          "fps": 60.0,
+          "motionSeconds": 3,
+          "curves": 37,
+          "loop": true,
+          "file": "motions/chat_b.motion3.json"
+        },
+        {
+          "slot": "clips[2]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "clips[3]",
+          "name": "presents_a",
+          "id": "-1301623198573503616",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/presents_a.anim",
+          "unitySeconds": 3.0,
+          "fps": 60.0,
+          "motionSeconds": 3,
+          "curves": 37,
+          "loop": true,
+          "file": "motions/presents_a.motion3.json"
+        },
+        {
+          "slot": "clips[4]",
+          "name": "presents_b",
+          "id": "-1444707854495277981",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/presents_b.anim",
+          "unitySeconds": 3.0,
+          "fps": 60.0,
+          "motionSeconds": 3,
+          "curves": 38,
+          "loop": true,
+          "file": "motions/presents_b.motion3.json"
+        },
+        {
+          "slot": "clips[5]",
+          "name": "shy_a",
+          "id": "-8010758153042938225",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/shy_a.anim",
+          "unitySeconds": 3.0,
+          "fps": 60.0,
+          "motionSeconds": 3,
+          "curves": 37,
+          "loop": true,
+          "file": "motions/shy_a.motion3.json"
+        },
+        {
+          "slot": "clips[6]",
+          "name": "special_a",
+          "id": "-7831807007559212263",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/special_a.anim",
+          "unitySeconds": 3.8329999446868896,
+          "fps": 60.0,
+          "motionSeconds": 3.833,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/special_a.motion3.json"
+        },
+        {
+          "slot": "clips[7]",
+          "name": "special_b",
+          "id": "-3538345440945718972",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/special_b.anim",
+          "unitySeconds": 4.0,
+          "fps": 60.0,
+          "motionSeconds": 4,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/special_b.motion3.json"
+        },
+        {
+          "slot": "clips[8]",
+          "name": "think_a",
+          "id": "4776659124148893664",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/think_a.anim",
+          "unitySeconds": 3.0,
+          "fps": 60.0,
+          "motionSeconds": 3,
+          "curves": 37,
+          "loop": true,
+          "file": "motions/think_a.motion3.json"
+        },
+        {
+          "slot": "clips[9]",
+          "name": "ultra",
+          "id": "-3963828031525105573",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/ultra.anim",
+          "unitySeconds": 1.75,
+          "fps": 60.0,
+          "motionSeconds": 1.75,
+          "curves": 37,
+          "loop": true,
+          "file": "motions/ultra.motion3.json"
+        },
+        {
+          "slot": "endClips[0]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[1]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[2]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[3]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[4]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[5]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[6]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[7]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[8]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        },
+        {
+          "slot": "endClips[9]",
+          "name": "idle",
+          "id": "-7625857569746101833",
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.anim",
+          "unitySeconds": 5.982999801635742,
+          "fps": 60.0,
+          "motionSeconds": 5.983,
+          "curves": 71,
+          "loop": true,
+          "file": "motions/idle.motion3.json"
+        }
+      ],
+      "resources": {
+        "11101_L.moc3": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/moc/11101_l.asset",
+          "id": "5303639824776257948",
+          "sha256": "cb3dd4625a9b75faf67a06d06152407b5f3317c39bb69199510355a06157542d"
+        },
+        "11101_L.2048/texture_00.png": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/moc/11101_l.2048/texture_00.png",
+          "id": "803357140602118342",
+          "sha256": "00f3b110f9107d9bd9edbce26eb5728bd96ab794f6e27ebfba64320daa62c510"
+        },
+        "11101_L.2048/texture_01.png": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/moc/11101_l.2048/texture_01.png",
+          "id": "-259888116998691869",
+          "sha256": "eece92b596208967b78c941355530eb8012386c3dc39d5279f5cda929a8c21fb"
+        },
+        "11101_L.physics3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/moc/11101_l.physics3.json",
+          "id": "8853601199820656696",
+          "sha256": "1b9916a18461e3a39e2f65bf9de9a996f9049d71c6162307b35f09c587bbc2d8"
+        },
+        "11101_L.cdi3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/moc/11101_l.cdi3.json",
+          "id": "1432153343985073696",
+          "sha256": "54f92a5069965d09f99a4736dda99b71726a026dbdba2a175101b61329673fd7"
+        },
+        "motions/chat_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/chat_a.motion3.json",
+          "id": "-6456011468280784586",
+          "sha256": "a7d10b5d9293129acb12e9b540b07a09f63dbb184d739b2a40270d157221408b"
+        },
+        "motions/chat_b.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/chat_b.motion3.json",
+          "id": "8731113845830643335",
+          "sha256": "3b3cd93e4dd1ca52d5b029177a2e093f28ba9ead642081724b4cafa76e25e758"
+        },
+        "motions/idle.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/idle.motion3.json",
+          "id": "-8213578818774358130",
+          "sha256": "9a8e17ba3f36d417f4fb5cbc4a753de55b25c7b9fdffae7d996b7c28be754d4a"
+        },
+        "motions/presents_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/presents_a.motion3.json",
+          "id": "5922175392948671550",
+          "sha256": "77a6007854d2db5217d722a8535b0345836f6ef71bb3a15625a510658303714d"
+        },
+        "motions/presents_b.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/presents_b.motion3.json",
+          "id": "807231927896183888",
+          "sha256": "0625c6ec90ad6a007dfb2c55d32dac36b2629aa4bed2f78ac47b9bd1912288b2"
+        },
+        "motions/shy_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/shy_a.motion3.json",
+          "id": "-1396757913546531741",
+          "sha256": "be510e29adb10816b5b565bd7f37c025fa727b3917198d51556aabd0d6c67365"
+        },
+        "motions/special_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/special_a.motion3.json",
+          "id": "-5125149054268930672",
+          "sha256": "b35e5302511c2e2c86db6d64841e59b7a309b33f93e674045a5024388e48bfb4"
+        },
+        "motions/special_b.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/special_b.motion3.json",
+          "id": "4873808299293030561",
+          "sha256": "5dd0922c01311e6f06ecc4b85e818576dae3c26588461966b95354ef43b78892"
+        },
+        "motions/think_a.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/think_a.motion3.json",
+          "id": "-1150570546963611883",
+          "sha256": "e78a91c378bab8e7560670ac573361b495e91394a105e924059c6520e3482145"
+        },
+        "motions/ultra.motion3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/mtn/ultra.motion3.json",
+          "id": "-7916671879796251519",
+          "sha256": "6f735718ea8236ea467b472b05ebfffe007461e4e5edb7609afdba0cfdc733f4"
+        },
+        "model.model3.json": {
+          "source": "assets/assetbundles/actor2d_l2d/noncen/character/11101/live2d/moc/11101_l.model3.json",
+          "id": "2680725800183774268",
+          "sha256": "5af15bda96bdae2e359c702dd413b72d1d29b9d55d0513476eb665198deb2309"
+        }
+      }
+    }
+  ]
+}

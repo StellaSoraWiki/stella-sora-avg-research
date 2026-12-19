@@ -1,0 +1,81 @@
+{
+  "schema": "dialogue-fallback-check-v1",
+  "utils_sha256": "b1f05e3ab82676eb52f3c9ca09125913875b42c71c9441f35e29c481146e814b",
+  "lua_version": "Lua 5.5",
+  "cases": [
+    {
+      "text": "EN",
+      "voice": "JP",
+      "male": false,
+      "compat": false,
+      "result": "jf"
+    },
+    {
+      "text": "EN",
+      "voice": "JP",
+      "male": true,
+      "compat": false,
+      "result": "jm"
+    },
+    {
+      "text": "EN",
+      "voice": "CN",
+      "male": false,
+      "compat": false,
+      "result": "cf"
+    },
+    {
+      "text": "EN",
+      "voice": "CN",
+      "male": true,
+      "compat": false,
+      "result": "cm"
+    },
+    {
+      "text": "CN",
+      "voice": "JP",
+      "male": true,
+      "compat": false,
+      "result": "jm"
+    },
+    {
+      "text": "JP",
+      "voice": "CN",
+      "male": true,
+      "compat": false,
+      "result": "jm"
+    },
+    {
+      "text": "ZZ",
+      "voice": "JP",
+      "male": false,
+      "compat": false,
+      "result": ""
+    },
+    {
+      "case": "EN compatibility fallback to male CN",
+      "result": "cm"
+    },
+    {
+      "case": "JP compatibility fallback to female CN",
+      "result": "cf"
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "CG_disc4055.lua",
+      "sha256": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+      "row": 381,
+      "selected_argument": 8,
+      "text": "The water is at perfect temperature, there's plenty of light, and visibility is great.==W== Ah, days like this..."
+    },
+    {
+      "file": "DP_multi01.lua",
+      "sha256": "d12eb1ebe0a6b41f03995b1c59a1e13eb61b7eb1b76a7cc5ccd6551cce74d0c9",
+      "row": 4,
+      "selected_argument": 8,
+      "text": "All done... Time to head back?"
+    }
+  ],
+  "limits": "Selected source-method cases in Lua 5.5; game locale constants, text substitutions, voice playback, page timing and installed build are not verified."
+}

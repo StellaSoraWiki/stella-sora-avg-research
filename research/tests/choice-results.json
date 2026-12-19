@@ -1,0 +1,18 @@
+{
+  "schema": "ordinary-choice-source-probe-v1",
+  "sources": {
+    "Avg_7_ChoiceCtrl.lua": "5a125ea84e124f463f3b45a0cb55e68d41ab42847924e24a8baa8f1f68cdd19f",
+    "AvgPanel.lua": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "_en/Config/STsp_13_02.lua": "1dcfae74bb5c78edf5d338ae76a96c67e0adf37d56c8f756959c89091865a6ce"
+  },
+  "lua_version": "Lua 5.5",
+  "cases": [
+    "real fixture: first choice, text, empty option and count at row 183",
+    "visibility, previous selections, mask and nonempty count",
+    "type 2 checks all other option indices, including empty options",
+    "locale, voice language and gender fallback",
+    "rollback and rollover paths",
+    "panel uses string option keys and immediate RUN; pending rollback/rollover"
+  ],
+  "limits": "Original selected source methods; mocked UI, events and scheduler; no Unity animation, actual input, complete preprocessing or installed-game verification."
+}

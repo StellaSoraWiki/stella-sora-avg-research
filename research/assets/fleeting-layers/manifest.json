@@ -1,0 +1,600 @@
+{
+  "bundles": {
+    "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d": "86d6bcb174dba7635a8712c2ceb8e733125622dad04c6218c98f78ab5816a6b2",
+    "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d": "ba8e624277ca75e78659ef83788edae6947b73e7213df3154b0eef0b3b952426"
+  },
+  "missing": [],
+  "offsets": {
+    "avg1_160_a": [
+      {
+        "S": 1.0,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "S": 0.9100000262260437,
+        "X": 7.14447021484375,
+        "Y": 115.50161743164062
+      }
+    ],
+    "avg1_160_b": [
+      {
+        "S": 1.0,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "S": 1.0,
+        "X": 19.0517578125,
+        "Y": 97.64056396484375
+      }
+    ],
+    "avg1_160_c": [
+      {
+        "S": 1.0,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "S": 1.0,
+        "X": 19.0517578125,
+        "Y": 97.64056396484375
+      }
+    ],
+    "avg3_102_a": [
+      {
+        "S": 1.0,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "S": 0.8999999761581421,
+        "X": 0.0,
+        "Y": 77.39797973632812
+      }
+    ],
+    "avg3_102_b": [
+      {
+        "S": 1.0,
+        "X": 0.0,
+        "Y": 0.0
+      },
+      {
+        "S": 0.8999999761581421,
+        "X": 34.531494140625,
+        "Y": 94.06832885742188
+      }
+    ]
+  },
+  "schema": "avg-trace-portraits-v1",
+  "sprites": {
+    "avg1_160_a_001": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "7536488369849532959",
+      "offset": {
+        "x": 458.07611083984375,
+        "y": 81.02674865722656
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "08ba99fbb82442fd3516c6598405cf500b4c162a6804d2fd969ca3a38ade63cc",
+      "size": [
+        1061,
+        1909
+      ]
+    },
+    "avg1_160_a_005": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-4499846262359099251",
+      "offset": {
+        "x": 937.0761108398438,
+        "y": 1668.05126953125
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "2522f5bffc78eb3f9768bf2e3f5ad6ac3638cca023362931281b9643f768729c",
+      "size": [
+        166,
+        129
+      ]
+    },
+    "avg1_160_a_006": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-4833401446157138279",
+      "offset": {
+        "x": 937.0761108398438,
+        "y": 1668.0267333984375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "5587fb0a78710200a9539b25a1505db123b5f76e44ff6ea43734a22f11a7f521",
+      "size": [
+        166,
+        129
+      ]
+    },
+    "avg1_160_b_001": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-6416112903644039106",
+      "offset": {
+        "x": 674.0761108398438,
+        "y": 138.0761260986328
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "a8e2f328bf871e108cec69c066d53f02dab05079c65c235b19d13e25f17c5b58",
+      "size": [
+        782,
+        1775
+      ]
+    },
+    "avg1_160_b_002": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "3644936174325204554",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "c5add8df7ba1eeb2d8c4b7a42124cec2b791dd58f90d59f686c5a6db23c5d585",
+      "size": [
+        155,
+        126
+      ]
+    },
+    "avg1_160_b_003": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-6861591984042332888",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "c23ca47a4faad1563b28c6e899ca55a53c640043600fc379e5d8045ba2f3e814",
+      "size": [
+        153,
+        126
+      ]
+    },
+    "avg1_160_b_004": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "2942650307642179761",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "c8650b5c9cf9eb9660d7d8ad2f32fa6c1e35ebca7d54e33e65e6ab43ca2415c2",
+      "size": [
+        155,
+        126
+      ]
+    },
+    "avg1_160_b_005": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "6541981652281671620",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "5746bc9a5213b5eb29c6607e58351307f6d798b26dea7c01303a7199a6de879e",
+      "size": [
+        155,
+        126
+      ]
+    },
+    "avg1_160_b_006": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "5437919622721620627",
+      "offset": {
+        "x": 914.0761108398438,
+        "y": 1625.0540771484375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "99fa620dc4416e4e13935ad6c8dd63a997236f016bc11fe416b55188aaf21010",
+      "size": [
+        161,
+        122
+      ]
+    },
+    "avg1_160_b_007": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-700962195166531038",
+      "offset": {
+        "x": 912.0267333984375,
+        "y": 1625.0540771484375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "6d5bc5c1a895f66cf4c064680d6c7c46e2de22be9b82c5440363dba8fbf7dba6",
+      "size": [
+        163,
+        130
+      ]
+    },
+    "avg1_160_b_009": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-1903519733233849341",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1619.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "4f5347fd0b61b0f04dc4044f0c47c1265fcd90a009749fd770e8bff9133dc104",
+      "size": [
+        163,
+        133
+      ]
+    },
+    "avg1_160_b_010": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "6967742895034736632",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1625.0267333984375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "b6065bebff461add6ec43b5379ceeb2a94231f24932f6b48d0fab96e12b1fede",
+      "size": [
+        154,
+        127
+      ]
+    },
+    "avg1_160_b_015": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "8143203051181884715",
+      "offset": {
+        "x": 911.0429077148438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "3bace20196ae349ed687699fb61ec05d1e83e7114b2a890d1428074c868931f4",
+      "size": [
+        153,
+        130
+      ]
+    },
+    "avg1_160_b_021": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-6617809786111780598",
+      "offset": {
+        "x": 912.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "ddb4ab21caf591333467da74e47deebb156a85db1279e7b79b45ee846ce32a8a",
+      "size": [
+        150,
+        125
+      ]
+    },
+    "avg1_160_b_023": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-5573165382443029401",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "409b4920c23e7e3b622435cfd78093ae9de4c0523d9e00c03300d78c46ffecdb",
+      "size": [
+        155,
+        126
+      ]
+    },
+    "avg1_160_b_027": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+      "id": "-6118085399094827890",
+      "offset": {
+        "x": 909.0761108398438,
+        "y": 1626.076171875
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "25c7daab902b35ca1551cbafcb3981d0ea2e28afb78e968cd723158af96412b0",
+      "size": [
+        153,
+        126
+      ]
+    },
+    "avg3_102_a_001": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d",
+      "id": "8194412500006730925",
+      "offset": {
+        "x": 692.0761108398438,
+        "y": 78.04290771484375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "c96508c22e0a593070742f70c6bbcb21288a92a2ba5f4c7763a8617ba5852487",
+      "size": [
+        789,
+        1938
+      ]
+    },
+    "avg3_102_a_003": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d",
+      "id": "-5301396858346184785",
+      "offset": {
+        "x": 981.0761108398438,
+        "y": 1729.0267333984375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "d89eb50cbcdb205732e7e7c61970d0fa4fdaa7c2688dc8acff6382997f2a85c4",
+      "size": [
+        165,
+        140
+      ]
+    },
+    "avg3_102_a_023": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d",
+      "id": "-4086927466902893680",
+      "offset": {
+        "x": 978.0761108398438,
+        "y": 1725.0267333984375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "ddb8813b57f533bfb59c869c28ecd54b152669b9fd1dca37e4a844da6ea045a4",
+      "size": [
+        165,
+        145
+      ]
+    },
+    "avg3_102_b_001": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d",
+      "id": "-4454934983444296778",
+      "offset": {
+        "x": 568.0761108398438,
+        "y": 30.04290771484375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "4d1d42b37ab754638bb841aec291e632841b1e73872e1e7f0fd199ad61cce3c9",
+      "size": [
+        1120,
+        1976
+      ]
+    },
+    "avg3_102_b_002": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d",
+      "id": "3107042197291488138",
+      "offset": {
+        "x": 892.0761108398438,
+        "y": 1671.0267333984375
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "2e6d4d3d650ec55923c66e9d22afd3e1ee37f949af7b7347fc773ccbedc2340e",
+      "size": [
+        176,
+        148
+      ]
+    },
+    "avg3_102_b_003": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg3_102.unity3d",
+      "id": "3172287464829547533",
+      "offset": {
+        "x": 895.0761108398438,
+        "y": 1682.0362548828125
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "ppu": 100.0,
+      "rect": {
+        "height": 2048.0,
+        "width": 2048.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "sha256": "98d85355d2ceb7d7bbe5fb9b814504bbe4ae739483268d1a34e1ae88482560a6",
+      "size": [
+        170,
+        76
+      ]
+    }
+  }
+}

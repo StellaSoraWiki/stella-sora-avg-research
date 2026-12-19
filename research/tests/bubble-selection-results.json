@@ -1,0 +1,94 @@
+{
+  "schema": "bubble-selection-spec-check-v1",
+  "lua_version": "Lua 5.5",
+  "source_sha256": {
+    "Lua/Game/UI/AvgBubble/AvgBubblePanel.lua": "de91fd8d969cce5aa83bc71b2f5d3594a64fc96f0ae7435afc17c00abc5fa529",
+    "Lua/Game/UI/Avg/_en/Config/BBm00_01.lua": "431259b5d0786c39c01492a2fe323def0dcef1fbd3e439b9a45b23ae0f9c8817"
+  },
+  "cases": [
+    {
+      "name": "real_group_1",
+      "group": "1",
+      "source_ordinals": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "final_bubble_type": 3,
+      "success": true
+    },
+    {
+      "name": "real_play_all",
+      "group": "PLAY_ALL_PLAY_ALL",
+      "source_ordinals": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        38,
+        39,
+        42,
+        45,
+        48,
+        51,
+        54
+      ],
+      "final_bubble_type": 3,
+      "success": true
+    },
+    {
+      "name": "real_missing",
+      "group": "missing",
+      "source_ordinals": [],
+      "final_bubble_type": 1,
+      "success": false
+    },
+    {
+      "name": "synthetic_repeat_and_numeric",
+      "group": "1",
+      "source_ordinals": [
+        3,
+        7
+      ],
+      "final_bubble_type": 3,
+      "success": true
+    },
+    {
+      "name": "synthetic_play_all",
+      "group": "PLAY_ALL_PLAY_ALL",
+      "source_ordinals": [
+        3,
+        7,
+        9
+      ],
+      "final_bubble_type": 3,
+      "success": true
+    }
+  ]
+}

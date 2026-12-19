@@ -1,0 +1,19 @@
+{
+  "assets": {
+    "view_sea_daylight": {
+      "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-24.unity3d",
+      "bundle_sha256": "5df07b5e66d876fe09e0e19820bee1281837fe2d7dfa66057b27aee454fee764",
+      "path_id": -5851387661463726894,
+      "image": "/workspaces/t3-agent-salad/stella-sora-avg-research/research/assets/fleeting-backgrounds/view_sea_daylight.png",
+      "size": [
+        2540,
+        1800
+      ]
+    }
+  },
+  "errors": [],
+  "missing": [
+    "beach_wasteland_daylight",
+    "view_sea_underwater"
+  ]
+}

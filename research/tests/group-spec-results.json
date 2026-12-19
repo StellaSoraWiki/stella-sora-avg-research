@@ -1,0 +1,899 @@
+{
+  "schema": "avg-group-spec-check-v1",
+  "sources": {
+    "avg_panel_sha256": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "commission_story_sha256": "d12eb1ebe0a6b41f03995b1c59a1e13eb61b7eb1b76a7cc5ccd6551cce74d0c9"
+  },
+  "cases": [
+    {
+      "case": "commission_group_1",
+      "head": "DP",
+      "group": "1",
+      "output_count": 10,
+      "output": [
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 2
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 3
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 4
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 5
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 6
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 7
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 8
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 9
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 10
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 188
+        }
+      ]
+    },
+    {
+      "case": "commission_group_2",
+      "head": "DP",
+      "group": "2",
+      "output_count": 9,
+      "output": [
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 12
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 13
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 14
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 15
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 16
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 17
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 18
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 19
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 188
+        }
+      ]
+    },
+    {
+      "case": "commission_all",
+      "head": "DP",
+      "group": "PLAY_ALL_PLAY_ALL",
+      "output_count": 171,
+      "output": [
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 2
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 3
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 4
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 5
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 6
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 7
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 8
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 9
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 10
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 12
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 13
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 14
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 15
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 16
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 17
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 18
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 19
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 21
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 22
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 23
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 24
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 25
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 26
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 27
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 28
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 29
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 30
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 31
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 33
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 34
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 35
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 36
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 37
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 38
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 39
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 40
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 41
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 42
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 43
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 45
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 46
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 47
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 48
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 49
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 50
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 51
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 52
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 54
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 55
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 56
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 57
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 58
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 59
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 60
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 61
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 62
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 64
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 65
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 66
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 67
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 68
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 69
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 70
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 71
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 72
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 73
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 75
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 76
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 77
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 78
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 79
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 80
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 81
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 82
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 83
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 84
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 86
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 87
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 88
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 89
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 90
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 91
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 92
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 93
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 94
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 96
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 97
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 98
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 99
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 100
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 101
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 102
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 103
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 104
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 105
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 106
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 107
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 109
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 110
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 111
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 112
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 113
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 114
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 115
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 116
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 117
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 118
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 119
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 120
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 121
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 123
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 124
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 125
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 126
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 127
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 128
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 129
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 130
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 131
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 132
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 133
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 135
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 136
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 137
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 138
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 139
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 140
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 141
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 142
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 143
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 144
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 146
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 147
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 148
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 149
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 150
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 151
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 152
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 153
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 155
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 156
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 157
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 158
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 159
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 160
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 161
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 162
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 163
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 165
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 166
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 167
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 168
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 169
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 170
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 171
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 172
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 173
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 175
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 176
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 177
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 178
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 179
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 180
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 181
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 182
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 183
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 184
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 185
+        },
+        {
+          "cmd": "SetCharL2D",
+          "source_ordinal": 186
+        },
+        {
+          "cmd": "SetTalk",
+          "source_ordinal": 187
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 188
+        }
+      ]
+    },
+    {
+      "case": "commission_missing",
+      "head": "DP",
+      "group": "not-a-group",
+      "output_count": 1,
+      "output": [
+        {
+          "cmd": "End",
+          "source_ordinal": 188
+        }
+      ]
+    },
+    {
+      "case": "repeated_groups",
+      "head": "DP",
+      "group": "a",
+      "output_count": 5,
+      "output": [
+        {
+          "cmd": "End",
+          "source_ordinal": 1
+        },
+        {
+          "cmd": "A",
+          "source_ordinal": 3
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 6
+        },
+        {
+          "cmd": "C",
+          "source_ordinal": 8
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 9
+        }
+      ]
+    },
+    {
+      "case": "phone_insertion",
+      "head": "PM",
+      "group": "a",
+      "output_count": 7,
+      "output": [
+        {
+          "cmd": "End",
+          "source_ordinal": 1
+        },
+        {
+          "cmd": "SetPhone",
+          "source_ordinal": null,
+          "param": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cmd": "A",
+          "source_ordinal": 3
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 6
+        },
+        {
+          "cmd": "SetPhone",
+          "source_ordinal": null,
+          "param": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "cmd": "C",
+          "source_ordinal": 8
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 9
+        }
+      ]
+    },
+    {
+      "case": "all_sentinel_is_dp_only",
+      "head": "PM",
+      "group": "PLAY_ALL_PLAY_ALL",
+      "output_count": 3,
+      "output": [
+        {
+          "cmd": "End",
+          "source_ordinal": 1
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 6
+        },
+        {
+          "cmd": "End",
+          "source_ordinal": 9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "actor": "avg1_111",
+  "motion": "idle",
+  "hz": 60,
+  "info": {
+    "width": 6144,
+    "height": 6144,
+    "physics": true,
+    "textureCount": 2
+  },
+  "versions": {
+    "avg-core.min.js": "25ae938cb4fe282ce189b357bcc97e603d1e1f7ec78bf04150d401c23cdc792f",
+    "avg-pixi.min.js": "ce14152237354383ef19362e1d83cad5c62c6af70f6598c2bf54820af8e7eaf1",
+    "avg-cubism4.min.js": "af1267e6d52759b245766c578d905bfa025b532d5c3cc727c370957c4409e21b"
+  },
+  "browser": "160.0.8195.19",
+  "frames": [
+    {
+      "frame": 0,
+      "file": "avg1_111-idle-0000.png",
+      "sha256": "51da66d7bd70e2490cb3276c993aa4cdc63dc15f07c5a98a1224ce305b39fb29"
+    },
+    {
+      "frame": 60,
+      "file": "avg1_111-idle-0060.png",
+      "sha256": "6d607c28ab0a496a3645c4f819562278b982dab30809df14b4129d2e3987de02"
+    },
+    {
+      "frame": 120,
+      "file": "avg1_111-idle-0120.png",
+      "sha256": "a104321f3826374545324ad39968781578087243dbfb887acddfca4154749aed"
+    },
+    {
+      "frame": 180,
+      "file": "avg1_111-idle-0180.png",
+      "sha256": "8550e1f2326830b9f3a26f2944503ae6c316469348dc934f61ab5ef867799115"
+    },
+    {
+      "frame": 240,
+      "file": "avg1_111-idle-0240.png",
+      "sha256": "0984c6602ee8971a4caee97d86155f673503d0adcef102d653c263ba7f3ef259"
+    },
+    {
+      "frame": 300,
+      "file": "avg1_111-idle-0300.png",
+      "sha256": "7dd05c444b1ff253309b85978bae87374b8792eedcd68bea47a08df6bf54361e"
+    }
+  ]
+}

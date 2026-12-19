@@ -1,0 +1,43 @@
+{
+  "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_160.unity3d",
+  "bundle_sha256": "86d6bcb174dba7635a8712c2ceb8e733125622dad04c6218c98f78ab5816a6b2",
+  "body": "avg1_160_b_001",
+  "face": "avg1_160_b_003",
+  "body_size": [
+    782,
+    1775
+  ],
+  "face_size": [
+    153,
+    126
+  ],
+  "face_offset_in_body": [
+    235,
+    161
+  ],
+  "body_rect": {
+    "x": 674.0761108398438,
+    "y": 138.0761260986328,
+    "width": 781.8477172851562,
+    "height": 1774.84765625
+  },
+  "face_rect": {
+    "x": 909.0761108398438,
+    "y": 1626.076171875,
+    "width": 152.84771728515625,
+    "height": 125.84765625
+  },
+  "body_frame": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 2048.0,
+    "height": 2048.0
+  },
+  "face_frame": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 2048.0,
+    "height": 2048.0
+  },
+  "limitation": "Sprite composition only; no in-game placement, camera, effects, or reference validation."
+}

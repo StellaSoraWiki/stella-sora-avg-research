@@ -1,0 +1,715 @@
+{
+  "schema": "story-asset-inventory-v1",
+  "story": "/tmp/ss-lua-research/Lua/Game/UI/Avg/_en/Config/CG_disc4055.lua",
+  "story_sha256": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+  "preset_sha256": "f9d3f8615c0d90ac88d18d23af83fd3672d47fc06de35930b8b749aed92fea85",
+  "panel_sha256": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+  "lua_version": "Lua 5.5",
+  "anchor": "The water is at perfect temperature",
+  "anchor_row_1based": 381,
+  "start_row_1based": 357,
+  "total_story_rows": 635,
+  "selected_row_count": 279,
+  "command_counts": {
+    "Clear": 1,
+    "Comment": 3,
+    "CtrlBg": 33,
+    "CtrlChar": 28,
+    "CtrlCharHead": 8,
+    "CtrlStage": 10,
+    "End": 1,
+    "SetAudio": 8,
+    "SetBGM": 6,
+    "SetBg": 15,
+    "SetChar": 3,
+    "SetCharHead": 5,
+    "SetFx": 4,
+    "SetGoOn": 5,
+    "SetMainRoleTalk": 8,
+    "SetStage": 6,
+    "SetTalk": 63,
+    "SetTalkShake": 2,
+    "SetTrans": 10,
+    "Wait": 60
+  },
+  "background_rows": [
+    {
+      "row_1based": 368,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "beach_wasteland_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_wasteland_daylight"
+    },
+    {
+      "row_1based": 371,
+      "cmd": "SetBg",
+      "param": [
+        5,
+        "view_sea_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/view_sea_daylight"
+    },
+    {
+      "row_1based": 395,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "BG_Black",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/BG_Black"
+    },
+    {
+      "row_1based": 426,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "white",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/white"
+    },
+    {
+      "row_1based": 437,
+      "cmd": "SetBg",
+      "param": [
+        3,
+        "beach_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_daylight"
+    },
+    {
+      "row_1based": 438,
+      "cmd": "SetBg",
+      "param": [
+        4,
+        "white",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/white"
+    },
+    {
+      "row_1based": 451,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "sky_night_b",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/sky_night_b"
+    },
+    {
+      "row_1based": 454,
+      "cmd": "SetBg",
+      "param": [
+        3,
+        "story_event_10_003",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgCG/story_event_10_003"
+    },
+    {
+      "row_1based": 463,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "story_event_10_003",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgCG/story_event_10_003"
+    },
+    {
+      "row_1based": 467,
+      "cmd": "SetBg",
+      "param": [
+        4,
+        "sky_night_b",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/sky_night_b"
+    },
+    {
+      "row_1based": 495,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "beach_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_daylight"
+    },
+    {
+      "row_1based": 520,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "4055_B",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "Disc/4055/4055_B"
+    },
+    {
+      "row_1based": 535,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "4055_B",
+        "0",
+        "Linear",
+        0.5,
+        false,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "Disc/4055/4055_B"
+    },
+    {
+      "row_1based": 569,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "beach_wasteland_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_wasteland_daylight"
+    },
+    {
+      "row_1based": 620,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "sky_dusk_b",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/sky_dusk_b"
+    }
+  ],
+  "asset_commands": [
+    {
+      "row_1based": 366,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_369_stop",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 367,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_367",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 368,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "beach_wasteland_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_wasteland_daylight"
+    },
+    {
+      "row_1based": 370,
+      "cmd": "SetFx",
+      "param": [
+        5,
+        "fx_avg_watermarks_lp",
+        0,
+        0,
+        null,
+        null,
+        null,
+        0.0,
+        false,
+        false
+      ]
+    },
+    {
+      "row_1based": 371,
+      "cmd": "SetBg",
+      "param": [
+        5,
+        "view_sea_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/view_sea_daylight"
+    },
+    {
+      "row_1based": 376,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_451",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 391,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_491",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 395,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "BG_Black",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/BG_Black"
+    },
+    {
+      "row_1based": 399,
+      "cmd": "SetBGM",
+      "param": [
+        0,
+        "music_avg_volume100_0s",
+        0,
+        "m135",
+        "none",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 426,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "white",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/white"
+    },
+    {
+      "row_1based": 437,
+      "cmd": "SetBg",
+      "param": [
+        3,
+        "beach_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_daylight"
+    },
+    {
+      "row_1based": 438,
+      "cmd": "SetBg",
+      "param": [
+        4,
+        "white",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/white"
+    },
+    {
+      "row_1based": 451,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "sky_night_b",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/sky_night_b"
+    },
+    {
+      "row_1based": 454,
+      "cmd": "SetBg",
+      "param": [
+        3,
+        "story_event_10_003",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgCG/story_event_10_003"
+    },
+    {
+      "row_1based": 463,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "story_event_10_003",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgCG/story_event_10_003"
+    },
+    {
+      "row_1based": 467,
+      "cmd": "SetBg",
+      "param": [
+        4,
+        "sky_night_b",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/sky_night_b"
+    },
+    {
+      "row_1based": 495,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "beach_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_daylight"
+    },
+    {
+      "row_1based": 519,
+      "cmd": "SetFx",
+      "param": [
+        0,
+        "fx_avg_watermarks_lp",
+        0,
+        0,
+        null,
+        null,
+        null,
+        0.0,
+        false,
+        false,
+        0.0
+      ]
+    },
+    {
+      "row_1based": 520,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "4055_B",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "Disc/4055/4055_B"
+    },
+    {
+      "row_1based": 535,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "4055_B",
+        "0",
+        "Linear",
+        0.5,
+        false,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "Disc/4055/4055_B"
+    },
+    {
+      "row_1based": 542,
+      "cmd": "SetFx",
+      "param": [
+        0,
+        "fx_avg_sunlight_flip",
+        0,
+        0,
+        null,
+        null,
+        null,
+        0.0,
+        false,
+        false,
+        0.0
+      ]
+    },
+    {
+      "row_1based": 543,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_491",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 565,
+      "cmd": "SetBGM",
+      "param": [
+        1,
+        "music_avg_volume100_0s",
+        0,
+        "",
+        "4000ms",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 568,
+      "cmd": "SetFx",
+      "param": [
+        0,
+        "fx_avg_watermarks_lp",
+        1,
+        0,
+        null,
+        null,
+        null,
+        0.0,
+        false,
+        false,
+        0.0
+      ]
+    },
+    {
+      "row_1based": 569,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "beach_wasteland_daylight",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/beach_wasteland_daylight"
+    },
+    {
+      "row_1based": 576,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_451",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 587,
+      "cmd": "SetBGM",
+      "param": [
+        0,
+        "music_avg_volume100_0s",
+        0,
+        "m57",
+        "none",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 614,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_432",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 616,
+      "cmd": "SetBGM",
+      "param": [
+        2,
+        "music_avg_volume100_0s",
+        0,
+        "",
+        "1500ms",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 618,
+      "cmd": "SetAudio",
+      "param": [
+        0,
+        "se_076",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 620,
+      "cmd": "SetBg",
+      "param": [
+        0,
+        "sky_dusk_b",
+        "0",
+        "Linear",
+        0.0,
+        true,
+        "default",
+        0
+      ],
+      "source_path_before_gender_personality_remap": "ImageAvg/AvgBg/sky_dusk_b"
+    },
+    {
+      "row_1based": 624,
+      "cmd": "SetBGM",
+      "param": [
+        3,
+        "music_avg_volume100_0s",
+        0,
+        "",
+        "1500ms",
+        0.0,
+        false
+      ]
+    },
+    {
+      "row_1based": 633,
+      "cmd": "SetBGM",
+      "param": [
+        1,
+        "music_avg_volume100_0s",
+        0,
+        "",
+        "1500ms",
+        0.0,
+        false
+      ]
+    }
+  ],
+  "limitations": "Linear source inventory, not a runtime trace. Prior state, control flow and gender/personality path remapping are not evaluated. Lua tables omit trailing nil syntax."
+}

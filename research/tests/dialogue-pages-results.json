@@ -1,0 +1,279 @@
+{
+  "schema": "avg-dialogue-page-check-v1",
+  "sources": {
+    "Game/UI/Avg/Avg_4_TalkCtrl.lua": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68",
+    "functions.lua": "8e29fce1c3bbb3d6dcbb0dcb9b9a11be5bd96ac83fe463f31659ed8339593b88",
+    "Game/UI/Avg/_en/Config/CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+    "Game/UI/Avg/_en/Config/DP_multi01.lua": "d12eb1ebe0a6b41f03995b1c59a1e13eb61b7eb1b76a7cc5ccd6551cce74d0c9"
+  },
+  "lua_version": "Lua 5.5",
+  "synthetic": [
+    {
+      "input": "",
+      "type": 0,
+      "pages": [
+        {
+          "text": "",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "==P==",
+      "type": 0,
+      "pages": [
+        {
+          "text": "",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "==P==",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "==B====W==",
+      "type": 0,
+      "pages": [
+        {
+          "text": "",
+          "kind": "Break"
+        },
+        {
+          "text": "",
+          "kind": "Wait"
+        },
+        {
+          "text": "",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "==B====W==",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Break"
+        },
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Wait"
+        },
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "A==W==B==B==C==P==D",
+      "type": 0,
+      "pages": [
+        {
+          "text": "A==W",
+          "kind": "Break"
+        },
+        {
+          "text": "B==C",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "D",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "A==W==B==B==C==P==D",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>A==W",
+          "kind": "Break"
+        },
+        {
+          "text": "<alpha=#FF>B==C",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "<alpha=#FF>D",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "==W==tail",
+      "type": 0,
+      "pages": [
+        {
+          "text": "",
+          "kind": "Wait"
+        },
+        {
+          "text": "tail",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "==W==tail",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Wait"
+        },
+        {
+          "text": "<alpha=#FF>tail",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "head==W==",
+      "type": 0,
+      "pages": [
+        {
+          "text": "head",
+          "kind": "Wait"
+        },
+        {
+          "text": "",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "head==W==",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>head",
+          "kind": "Wait"
+        },
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "a==P====P==b",
+      "type": 0,
+      "pages": [
+        {
+          "text": "a",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "b",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "a==P====P==b",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>a",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "<alpha=#FF>",
+          "kind": "Paragraph"
+        },
+        {
+          "text": "<alpha=#FF>b",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "水==W==beach",
+      "type": 0,
+      "pages": [
+        {
+          "text": "水",
+          "kind": "Wait"
+        },
+        {
+          "text": "beach",
+          "kind": "Paragraph"
+        }
+      ]
+    },
+    {
+      "input": "水==W==beach",
+      "type": 10,
+      "pages": [
+        {
+          "text": "<alpha=#FF>水",
+          "kind": "Wait"
+        },
+        {
+          "text": "<alpha=#FF>beach",
+          "kind": "Paragraph"
+        }
+      ]
+    }
+  ],
+  "fixtures": {
+    "fleeting": {
+      "checked_string_fields": 312,
+      "examples": [
+        {
+          "row": 381,
+          "field": 8,
+          "text": "The water is at perfect temperature, there's plenty of light, and visibility is great.==W== Ah, days like this...",
+          "pages": [
+            {
+              "text": "The water is at perfect temperature, there's plenty of light, and visibility is great.",
+              "kind": "Wait"
+            },
+            {
+              "text": " Ah, days like this...",
+              "kind": "Paragraph"
+            }
+          ]
+        }
+      ]
+    },
+    "commission": {
+      "checked_string_fields": 300,
+      "examples": []
+    }
+  },
+  "limits": "Source split loop compared to independent Python implementation. Fixture fields are raw, not full localization/substitution or execution. Subtitle types, audio and actual reveal/timers excluded."
+}

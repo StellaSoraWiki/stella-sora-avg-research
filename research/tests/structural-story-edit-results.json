@@ -1,0 +1,32 @@
+{
+  "schema": "structural-story-edit-check-v1",
+  "lua_version": "Lua 5.5",
+  "fixtures": [
+    {
+      "fixture": "CG_disc4055.lua",
+      "source_sha256": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+      "rows": 635,
+      "delete_positions": 3,
+      "insert_positions": 3,
+      "moves": 4
+    },
+    {
+      "fixture": "DP_multi01.lua",
+      "source_sha256": "d12eb1ebe0a6b41f03995b1c59a1e13eb61b7eb1b76a7cc5ccd6551cce74d0c9",
+      "rows": 188,
+      "delete_positions": 3,
+      "insert_positions": 3,
+      "moves": 4
+    }
+  ],
+  "synthetic_checks": [
+    "empty, single and multi-row tables",
+    "comma and semicolon separators",
+    "trailing separators",
+    "external comments and CRLF",
+    "all short-list moves",
+    "internal row trivia moves; external comments stay",
+    "reject invalid insertions and ranges"
+  ],
+  "limits": "Original and edited trusted Lua evaluated with Lua 5.5; selected fixtures and synthetic cases only. No arbitrary-code execution safety, full-corpus edit survey, game loader or stable row identities."
+}

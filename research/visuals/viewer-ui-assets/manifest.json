@@ -1,0 +1,827 @@
+{
+  "schema": "asset-contact-sheet-v1",
+  "input": "research/assets/viewer-ui/sprites",
+  "title": "AVG viewer: extracted UI assets",
+  "layout": {
+    "columns": 4,
+    "rows": 4,
+    "cell_width": 450,
+    "cell_height": 330
+  },
+  "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+  "pages": [
+    {
+      "file": "page-001.png",
+      "sha256": "b8b39cb6416463898e6996c70a3786c139215708592698122ff84be9b4cb4b3e",
+      "size": [
+        1800,
+        1380
+      ]
+    },
+    {
+      "file": "page-002.png",
+      "sha256": "4c304a818e32d3582c5b4ec8be0cf8aa9a50643c75618fdb06a52232d7cd261b",
+      "size": [
+        1800,
+        1380
+      ]
+    },
+    {
+      "file": "page-003.png",
+      "sha256": "b9928660a72f86ac1f00aad04f156867b13f573d4b29f097b0f80a8fca9cd14b",
+      "size": [
+        1800,
+        1380
+      ]
+    },
+    {
+      "file": "page-004.png",
+      "sha256": "aaf21a7732f025875086fa9309817ef0aaeab70e91002dc208b98bfe48649423",
+      "size": [
+        1800,
+        1380
+      ]
+    },
+    {
+      "file": "page-005.png",
+      "sha256": "9e3fe7bdc6ea41871002b25498eba09f807744a03985581d603f5e266cb235e7",
+      "size": [
+        1800,
+        1380
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "input": "icon-0__AvgPersonality_1.png",
+      "sha256": "2c2c417d16bc590cf1acb03f527868dc1ba4d3a27fd50e50ddb2e6643dc05367",
+      "original_size": [
+        456,
+        412
+      ],
+      "page": 1,
+      "cell": 1
+    },
+    {
+      "input": "icon-0__db_avg_choice_0.png",
+      "sha256": "f26650a3125063890e4595cd92c6ea65227673a7fbfc3541c94a894fa74827e5",
+      "original_size": [
+        454,
+        645
+      ],
+      "page": 1,
+      "cell": 2
+    },
+    {
+      "input": "icon-0__head_10301_S.png",
+      "sha256": "ef64b057b6ffc7b791a02d0d8eb6b5a6cd7d8778bd28d9dac6b54d73a51f7fcf",
+      "original_size": [
+        208,
+        208
+      ],
+      "page": 1,
+      "cell": 3
+    },
+    {
+      "input": "icon-2__AvgPersonality_3.png",
+      "sha256": "4414494d92c7259891ec4d69e01e13278e91b9d0d514722d1366b88605563370",
+      "original_size": [
+        296,
+        344
+      ],
+      "page": 1,
+      "cell": 4
+    },
+    {
+      "input": "icon-7__B.png",
+      "sha256": "6bf29d7bb7770dff5ed3c67bcdd099ecf978364459fcb2a6b47fa269ff395d20",
+      "original_size": [
+        60,
+        61
+      ],
+      "page": 1,
+      "cell": 5
+    },
+    {
+      "input": "icon-9__XboxOne_A.png",
+      "sha256": "6708bc9225e82471546135b5df28a36b463e63a4e9ee51277df92b8ed10ded6a",
+      "original_size": [
+        60,
+        61
+      ],
+      "page": 1,
+      "cell": 6
+    },
+    {
+      "input": "icon-a__AvgPersonality_2.png",
+      "sha256": "94359fbb8633208f8c035c98d058fea08c3757304533dc10d1b89dd511e35e94",
+      "original_size": [
+        252,
+        340
+      ],
+      "page": 1,
+      "cell": 7
+    },
+    {
+      "input": "icon-a__db_avg_character_2.png",
+      "sha256": "dd587f38a6b45e5ec78f5d99bc5f8d87680b867006c85eaac620649d1dde4f61",
+      "original_size": [
+        454,
+        645
+      ],
+      "page": 1,
+      "cell": 8
+    },
+    {
+      "input": "icon-b__avg1_103_002.png",
+      "sha256": "e620ffe0bd12fcc5178c4341d65615686370a70b8a26f74489071125ef380a53",
+      "original_size": [
+        104,
+        104
+      ],
+      "page": 1,
+      "cell": 9
+    },
+    {
+      "input": "icon-b__db_avg_character_3.png",
+      "sha256": "b8dd2f345586d203d2fe7b1d459f722788f8b8dc981859a38eb586e1c7535bfd",
+      "original_size": [
+        454,
+        645
+      ],
+      "page": 1,
+      "cell": 10
+    },
+    {
+      "input": "icon-e__db_avg_choice_2.png",
+      "sha256": "7758cadcd353b8248c05fa5e28638e4acfdb3d0275e87ac5c0e94cc76bed1e3f",
+      "original_size": [
+        454,
+        705
+      ],
+      "page": 1,
+      "cell": 11
+    },
+    {
+      "input": "icon-f__avg3_999_002.png",
+      "sha256": "981cebd62a6814fb038810ef609dd56bc3ed547dc8f07e21ae457ce023a7ca99",
+      "original_size": [
+        104,
+        104
+      ],
+      "page": 1,
+      "cell": 12
+    },
+    {
+      "input": "icon-f__db_avg_character_1.png",
+      "sha256": "948fc61f1d136e8bc0d0a94f5d7a2fad90f6df1dc8dac6db34a8de5df9a83bc5",
+      "original_size": [
+        454,
+        645
+      ],
+      "page": 1,
+      "cell": 13
+    },
+    {
+      "input": "ui_avg__avg_t_01.png",
+      "sha256": "ac67876ce7c48c8703344aa2cf63816a6a3f63c726358073899ef66223adba7c",
+      "original_size": [
+        356,
+        328
+      ],
+      "page": 1,
+      "cell": 14
+    },
+    {
+      "input": "ui_avg__avg_tstyle_3.png",
+      "sha256": "7b3ed43a476828a0161d65cc51ae85ae7ab578a73e22128eb52d73e7517522d8",
+      "original_size": [
+        1024,
+        256
+      ],
+      "page": 1,
+      "cell": 15
+    },
+    {
+      "input": "ui_avg__avg_tstyle_3_car_1.png",
+      "sha256": "1f8b1ae4e12a9856f73c92231a97f57076c65e930d64f50cb801c28f1775ede6",
+      "original_size": [
+        256,
+        128
+      ],
+      "page": 1,
+      "cell": 16
+    },
+    {
+      "input": "ui_avg__avg_tstyle_3_car_2.png",
+      "sha256": "6d0155d3cceb6aa702a2e91f6b497b891a7ffcb85992bed66defe9fe0eac39aa",
+      "original_size": [
+        56,
+        56
+      ],
+      "page": 2,
+      "cell": 1
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_01.png",
+      "sha256": "c70e00e4cc93471f8cd51f7b4d921ebf380fd84ac255361c4c82672dd4391651",
+      "original_size": [
+        1596,
+        1595
+      ],
+      "page": 2,
+      "cell": 2
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_02.png",
+      "sha256": "2a0ba2ef4ccb8b90a47a498f2afc35548ee1ce91f986cf104019f39f6c68eb81",
+      "original_size": [
+        128,
+        128
+      ],
+      "page": 2,
+      "cell": 3
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_03.png",
+      "sha256": "103c16eb39becbaa013f7288a98ffb29fa97232dd4bf72ab491de241100eaba6",
+      "original_size": [
+        138,
+        138
+      ],
+      "page": 2,
+      "cell": 4
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_04.png",
+      "sha256": "548dfd88d47f4c0b201f8463e911f1fdecd87bd4d978060e565b8c129e7a975c",
+      "original_size": [
+        171,
+        171
+      ],
+      "page": 2,
+      "cell": 5
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_05.png",
+      "sha256": "ab98cf3f000d90adf9da8ff012a0ccdbb144677555e4d54e91c06335384c2dea",
+      "original_size": [
+        92,
+        92
+      ],
+      "page": 2,
+      "cell": 6
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_06.png",
+      "sha256": "6030368c2c88f2a26e3f598db182b08297ece485d246196a2704dfc166774d73",
+      "original_size": [
+        92,
+        92
+      ],
+      "page": 2,
+      "cell": 7
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_07.png",
+      "sha256": "d060cd8b126a907a9c21b5784304063d9ecf7f0792054b4746c4c2d5bfdb82c3",
+      "original_size": [
+        134,
+        135
+      ],
+      "page": 2,
+      "cell": 8
+    },
+    {
+      "input": "ui_avg__fx_avg11_circle_08.png",
+      "sha256": "bb5d1a691678613d9bb7e0826d4e5b566c16f2146519fdd32d62c01336795ee8",
+      "original_size": [
+        148,
+        148
+      ],
+      "page": 2,
+      "cell": 9
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice01.png",
+      "sha256": "3b1e74e845620b70edd11408437911bb7ae7e005381824c914bf61669dd70c7b",
+      "original_size": [
+        529,
+        473
+      ],
+      "page": 2,
+      "cell": 10
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice02.png",
+      "sha256": "e498d016fc183ac996d8e1af2218edc6ad85e5dd3835f191a6b5b2afa54377f7",
+      "original_size": [
+        108,
+        99
+      ],
+      "page": 2,
+      "cell": 11
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice03.png",
+      "sha256": "e2afcc711be489a82007ff387974ef488bdb7b70b9e74e146c4aca7618d7b398",
+      "original_size": [
+        63,
+        60
+      ],
+      "page": 2,
+      "cell": 12
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice04.png",
+      "sha256": "d1811c79e90b003c29582cecf345149f06f47935da3dc8438d2a572da945432b",
+      "original_size": [
+        125,
+        96
+      ],
+      "page": 2,
+      "cell": 13
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice05.png",
+      "sha256": "b6d861053ddd64bfd4c97e69f3d3d62372c030ab319e76816fb6bb35b14c9abc",
+      "original_size": [
+        115,
+        90
+      ],
+      "page": 2,
+      "cell": 14
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice06.png",
+      "sha256": "95365bcbe184d4e58af782a013198c3fd7e6e08085c87710888e843cf3757aa4",
+      "original_size": [
+        34,
+        48
+      ],
+      "page": 2,
+      "cell": 15
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice08.png",
+      "sha256": "f7c0fa4f711f484cd22a456effa086f901b4e222c0a1afc98f030c96407c3468",
+      "original_size": [
+        232,
+        250
+      ],
+      "page": 2,
+      "cell": 16
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice09.png",
+      "sha256": "875803c22d81ecaa4b00440c7e073bc5b33b7a5c4a1fe03c9cc1b12651a44143",
+      "original_size": [
+        115,
+        144
+      ],
+      "page": 3,
+      "cell": 1
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice10.png",
+      "sha256": "fc8160c157b4662d3ddd2d26d5de1a9f582f30cd92bcc153c2f7d8c8fcb76bc6",
+      "original_size": [
+        955,
+        983
+      ],
+      "page": 3,
+      "cell": 2
+    },
+    {
+      "input": "ui_avg__fx_avg7_PersonalityChoice11.png",
+      "sha256": "3a96cfdaf7b44731cb38bcd912c93f0e835d7df880936ecb4375f61b392c1c8b",
+      "original_size": [
+        392,
+        376
+      ],
+      "page": 3,
+      "cell": 3
+    },
+    {
+      "input": "ui_avg__fx_bg_avg_select.png",
+      "sha256": "26a4c3407032f51d91d721e742f0d2b75da1b77e816bcee906766bfb827124dc",
+      "original_size": [
+        2400,
+        1700
+      ],
+      "page": 3,
+      "cell": 4
+    },
+    {
+      "input": "ui_big_sprites__avg_camera_0.png",
+      "sha256": "cb85fa81475b8299f4bd98a68b168987a84956044f12e3823e46c0a3cdf2355d",
+      "original_size": [
+        728,
+        338
+      ],
+      "page": 3,
+      "cell": 5
+    },
+    {
+      "input": "ui_big_sprites__avg_camera_1.png",
+      "sha256": "41b40e0821d149ef90f0c2a810140ea1d0c1891abf4599ae35bc8d7ae4e59c06",
+      "original_size": [
+        284,
+        284
+      ],
+      "page": 3,
+      "cell": 6
+    },
+    {
+      "input": "ui_big_sprites__db_avg_big_1.png",
+      "sha256": "5cf739d69cdffc55dd1ff965935c84cbf21c1c81e7d8aab9dc41de6e889a4ae2",
+      "original_size": [
+        1468,
+        1700
+      ],
+      "page": 3,
+      "cell": 7
+    },
+    {
+      "input": "ui_big_sprites__db_avg_big_2.png",
+      "sha256": "fda6a606373519d0a570ea66ba5dac6043a8fd843802ee9c82f9f0f334ff8d98",
+      "original_size": [
+        1056,
+        1552
+      ],
+      "page": 3,
+      "cell": 8
+    },
+    {
+      "input": "ui_big_sprites__db_avg_broken.png",
+      "sha256": "f1c9d2fd4ce52954fb82041676deb2c11ee10bc32f1d1e8e7038080216e78105",
+      "original_size": [
+        1301,
+        375
+      ],
+      "page": 3,
+      "cell": 9
+    },
+    {
+      "input": "ui_big_sprites__db_avg_chat_1.png",
+      "sha256": "4a62d6796bf2c52a2a336f12d02e3ebac56b95b316c6fdbd6c927dd4fa56d108",
+      "original_size": [
+        1522,
+        288
+      ],
+      "page": 3,
+      "cell": 10
+    },
+    {
+      "input": "ui_big_sprites__db_avg_chat_2.png",
+      "sha256": "3aeb97b526b9bd8fb008a0ce958bf8d93ab19621ab1607fd9b2f0fa83e26500c",
+      "original_size": [
+        1600,
+        360
+      ],
+      "page": 3,
+      "cell": 11
+    },
+    {
+      "input": "ui_big_sprites__db_avg_chat_3.png",
+      "sha256": "dc9fca29c22b79a7caf26b70ee2cb18c14b908cf102da1c8773502e026bbc4a0",
+      "original_size": [
+        1160,
+        288
+      ],
+      "page": 3,
+      "cell": 12
+    },
+    {
+      "input": "ui_big_sprites__db_avg_name_1.png",
+      "sha256": "4249962e24da1c28d09ca140d609b850716ae322dc1efc8a476fd62780b2e43e",
+      "original_size": [
+        492,
+        104
+      ],
+      "page": 3,
+      "cell": 13
+    },
+    {
+      "input": "ui_big_sprites__db_avg_present_1.png",
+      "sha256": "e07f1d53950e441728e9c5d2631a24c5d702a1a5541d10d6bf74222cb1510410",
+      "original_size": [
+        1112,
+        378
+      ],
+      "page": 3,
+      "cell": 14
+    },
+    {
+      "input": "ui_big_sprites__db_avg_present_2.png",
+      "sha256": "fedac98cc8944886a12540d5268fbccea98f2ab58eba3c536c6597f7b37ba4f9",
+      "original_size": [
+        871,
+        174
+      ],
+      "page": 3,
+      "cell": 15
+    },
+    {
+      "input": "ui_big_sprites__db_avg_think01.png",
+      "sha256": "0d24f0c2fce8d5a77e3fbcd42267afb27f59c7652b8675bbac53dc933fbda99d",
+      "original_size": [
+        360,
+        248
+      ],
+      "page": 3,
+      "cell": 16
+    },
+    {
+      "input": "ui_big_sprites__db_avg_think02.png",
+      "sha256": "700efd01c5490c045d80b5e2ce76108cc8d553c843af798aa10ccbb20731fa53",
+      "original_size": [
+        64,
+        56
+      ],
+      "page": 4,
+      "cell": 1
+    },
+    {
+      "input": "ui_big_sprites__db_avg_think03.png",
+      "sha256": "4b981b6b0842dcb4535697204d2be75460af594b1a0949b733f20b4caf314ef3",
+      "original_size": [
+        48,
+        40
+      ],
+      "page": 4,
+      "cell": 2
+    },
+    {
+      "input": "ui_big_sprites__db_phone_emoji.png",
+      "sha256": "17ac99693cded17ae822511fb49467b3cd9d45ebce272c04a8aada4700a9eb62",
+      "original_size": [
+        811,
+        325
+      ],
+      "page": 4,
+      "cell": 3
+    },
+    {
+      "input": "ui_big_sprites__icon_phone_chat.png",
+      "sha256": "09b9b258f7191b8d87b131d9bda89b4d01ff950b0c4f06402c7bfdb0b4aed45e",
+      "original_size": [
+        324,
+        283
+      ],
+      "page": 4,
+      "cell": 4
+    },
+    {
+      "input": "ui_big_sprites__zs_avg_chat_1.png",
+      "sha256": "abbe20e7e619987ec300e99fb9bb060fd0fd6caa1db1b2fddbccde7971adbcca",
+      "original_size": [
+        515,
+        130
+      ],
+      "page": 4,
+      "cell": 5
+    },
+    {
+      "input": "ui_big_sprites__zs_avg_chat_2.png",
+      "sha256": "acc12cc9c17a6e7404fef56ea6e0572e2193bfe53a9fe8496eebc5fdb9be0c47",
+      "original_size": [
+        503,
+        155
+      ],
+      "page": 4,
+      "cell": 6
+    },
+    {
+      "input": "ui_big_sprites__zs_avg_time_1.png",
+      "sha256": "5dd17bc48b43c0f5e386423d5d33aae8ac7d88f2842fb49f66b9574f7c813061",
+      "original_size": [
+        379,
+        768
+      ],
+      "page": 4,
+      "cell": 7
+    },
+    {
+      "input": "ui_big_sprites__zs_avg_time_2.png",
+      "sha256": "c79ba0f97430f709de73e2d10d70baa35fb449f28632431f384125910b651197",
+      "original_size": [
+        912,
+        1704
+      ],
+      "page": 4,
+      "cell": 8
+    },
+    {
+      "input": "ui_big_sprites__zs_avg_time_3.png",
+      "sha256": "36685d4fe9dbde4fb72585ad4b582c5721694b13476dcfcf252505afc7e21dcf",
+      "original_size": [
+        520,
+        1121
+      ],
+      "page": 4,
+      "cell": 9
+    },
+    {
+      "input": "ui_big_sprites__zs_phone_bg.png",
+      "sha256": "4d6460379dec22970c2139de6a8169e0cdba04e76f6a53bf6808e7d080ed8d34",
+      "original_size": [
+        356,
+        340
+      ],
+      "page": 4,
+      "cell": 10
+    },
+    {
+      "input": "ui_big_sprites__zs_phone_line.png",
+      "sha256": "28ce38e5bdd3d67bb728052678fbd9d71ac4d07a7630b3738465286619162170",
+      "original_size": [
+        904,
+        60
+      ],
+      "page": 4,
+      "cell": 11
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_big_1.png",
+      "sha256": "246c9cdd58c4b82892436aacaa931e32eb902fbe23a5f6ce4f46131edb05230f",
+      "original_size": [
+        760,
+        638
+      ],
+      "page": 4,
+      "cell": 12
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_big_2.png",
+      "sha256": "ecfe2d8e3baf295d0e3854dc04aa76ac50da799c22798e169ef8688e2d397adb",
+      "original_size": [
+        770,
+        648
+      ],
+      "page": 4,
+      "cell": 13
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_big_3_0.png",
+      "sha256": "726a49af695dab7864b9dd686b89b17162bcf1f0191eaf2fbfb3902bb4438ef0",
+      "original_size": [
+        95,
+        27
+      ],
+      "page": 4,
+      "cell": 14
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_mid.png",
+      "sha256": "4d226ce28c6238197508f04f7a0fef50e151336982878b19a203446f9d29cdff",
+      "original_size": [
+        511,
+        609
+      ],
+      "page": 4,
+      "cell": 15
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_mid_1.png",
+      "sha256": "7eb5bcdfcdd11207153861ea363bfa3b37ef924f1835169df98aa4cc1b5a8a4a",
+      "original_size": [
+        515,
+        289
+      ],
+      "page": 4,
+      "cell": 16
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_mid_2.png",
+      "sha256": "70fc8b1526bef75af2fd79edbbad9e18c0b3c475538ccf0b32700bfade43b0fe",
+      "original_size": [
+        521,
+        294
+      ],
+      "page": 5,
+      "cell": 1
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_right.png",
+      "sha256": "2ed5bbfba342f37742f2b8ae66a49aed0d622167d786b81359278b1fa88878c3",
+      "original_size": [
+        536,
+        608
+      ],
+      "page": 5,
+      "cell": 2
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_right_1.png",
+      "sha256": "286cdcab3b2e1f7d34a0b31def8e9093f5dce1b7a51fd6b160408b8ac5433946",
+      "original_size": [
+        540,
+        297
+      ],
+      "page": 5,
+      "cell": 3
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_mood_right_2.png",
+      "sha256": "9747d11a50d1395360d9bd7f67a989273ea88aee18933d71661f3994774b2d64",
+      "original_size": [
+        546,
+        303
+      ],
+      "page": 5,
+      "cell": 4
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_q_dialog.png",
+      "sha256": "3c3dfa823f4ef39475769c3f9bca59536a7d95e654978e9ecf0c77bb19686e15",
+      "original_size": [
+        54,
+        697
+      ],
+      "page": 5,
+      "cell": 5
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_q_dialog_1.png",
+      "sha256": "a075224cd80cf834964be94b8767cc48f0630a957563ee9315372179880c1d2c",
+      "original_size": [
+        2048,
+        619
+      ],
+      "page": 5,
+      "cell": 6
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_q_dialog_2.png",
+      "sha256": "3e7be54e66a2b7f28154075252ea33ce242b7a078794cd53e1e8120b48df5781",
+      "original_size": [
+        2048,
+        702
+      ],
+      "page": 5,
+      "cell": 7
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_wait_0.png",
+      "sha256": "cb5a767d2263a88afa11e403225f764d66f60d6cca31e2cf3b8368b746319c38",
+      "original_size": [
+        35,
+        54
+      ],
+      "page": 5,
+      "cell": 8
+    },
+    {
+      "input": "ui_big_sprites__zz_avg_wait_white_0.png",
+      "sha256": "0323150d8e93cdcb8b22017bbbd8a27a677ce4647d9d64bfec6cf81b2dfd7051",
+      "original_size": [
+        35,
+        54
+      ],
+      "page": 5,
+      "cell": 9
+    },
+    {
+      "input": "ui_commonex__Common_Light_01.png",
+      "sha256": "fcb4c07802c022a2368b2b2a64b58f2eb6a3fb333caa4ade3e270462a0eb35b7",
+      "original_size": [
+        227,
+        255
+      ],
+      "page": 5,
+      "cell": 10
+    },
+    {
+      "input": "ui_commonex__Common_Particle_Glow_08.png",
+      "sha256": "1172825442d6dcd6688534478562cb8474cc3eabe0b19f09b15c7457287ef5d9",
+      "original_size": [
+        124,
+        124
+      ],
+      "page": 5,
+      "cell": 11
+    },
+    {
+      "input": "ui_commonex__Common_Particle_Trail_01.png",
+      "sha256": "9dea5081c9cf28cfd2b312bc390b007ae662077422ca4cddd0a319189bbddf43",
+      "original_size": [
+        128,
+        30
+      ],
+      "page": 5,
+      "cell": 12
+    },
+    {
+      "input": "ui_mainlineex__db_avg_choice_mask_2.png",
+      "sha256": "a3cca560fe639cb16f54aa4ed0fcfdbbbc852a869d4ac1d89c1806a007154e1a",
+      "original_size": [
+        456,
+        156
+      ],
+      "page": 5,
+      "cell": 13
+    }
+  ],
+  "interpretation": "Extracted source assets on a checkerboard; not a game screenshot or runtime presentation."
+}

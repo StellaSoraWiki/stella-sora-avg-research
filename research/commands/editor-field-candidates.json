@@ -1,0 +1,5228 @@
+{
+  "schema": "editor-field-candidates-v1",
+  "source_sha256": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+  "forms_sha256": "73f4f6057f68607377c622ade33a0a9dfe614a72d619f2fd9bd5a2f810031e07",
+  "assignments": [
+    {
+      "command": "SetBg",
+      "index": 1,
+      "source_line": 49,
+      "getter": "GetDDIndex",
+      "relative_path": "stage_bgfg/dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/stage_bgfg/dd_Stage",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/stage_bgfg/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 2,
+      "source_line": 50,
+      "getter": "GetResName",
+      "relative_path": "input_BgResName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/input_BgResName",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/input_BgResName",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 3,
+      "source_line": 51,
+      "getter": "GetResName",
+      "relative_path": "input_BgEftResName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/input_BgEftResName",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/input_BgEftResName",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 4,
+      "source_line": 52,
+      "getter": "GetDD",
+      "relative_path": "dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 5,
+      "source_line": 53,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 6,
+      "source_line": 54,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 7,
+      "source_line": 55,
+      "getter": "GetDD",
+      "relative_path": "dd_KeyName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/dd_KeyName",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/dd_KeyName",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBg",
+      "index": 8,
+      "source_line": 56,
+      "getter": "GetDDIndex",
+      "relative_path": "stage_bgfg/dd_bg_fg",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "control": {
+            "path": "/SetBg/stage_bgfg/dd_bg_fg",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "control": {
+            "path": "/SetBg/stage_bgfg/dd_bg_fg",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 1,
+      "source_line": 110,
+      "getter": "GetDDIndex",
+      "relative_path": "stage_bgfg/dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/stage_bgfg/dd_Stage",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/stage_bgfg/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 2,
+      "source_line": 111,
+      "getter": "GetInputNum",
+      "relative_path": "pivot/input_PivotX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pivot/input_PivotX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pivot/input_PivotX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 3,
+      "source_line": 112,
+      "getter": "GetInputNum",
+      "relative_path": "pivot/input_PivotY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pivot/input_PivotY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pivot/input_PivotY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 4,
+      "source_line": 113,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pos/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pos/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 5,
+      "source_line": 114,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pos/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/pos/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 6,
+      "source_line": 115,
+      "getter": "GetInputNum",
+      "relative_path": "scale_gray/input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/scale_gray/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/scale_gray/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 7,
+      "source_line": 116,
+      "getter": "GetInputNum",
+      "relative_path": "scale_gray/input_Gray",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/scale_gray/input_Gray",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/scale_gray/input_Gray",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 8,
+      "source_line": 117,
+      "getter": "GetInputNum",
+      "relative_path": "alpha_brightness/input_Alpha",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/alpha_brightness/input_Alpha",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/alpha_brightness/input_Alpha",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 9,
+      "source_line": 118,
+      "getter": "GetInputNum",
+      "relative_path": "alpha_brightness/input_Brightness",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/alpha_brightness/input_Brightness",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/alpha_brightness/input_Brightness",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 10,
+      "source_line": 119,
+      "getter": "GetInputNum",
+      "relative_path": "blur_rotate/input_Blur",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/blur_rotate/input_Blur",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/blur_rotate/input_Blur",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 11,
+      "source_line": 120,
+      "getter": "GetDD",
+      "relative_path": "shake_ease/dd_ShakeType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/shake_ease/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/shake_ease/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 12,
+      "source_line": 121,
+      "getter": "GetDD",
+      "relative_path": "shake_ease/dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/shake_ease/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/shake_ease/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 13,
+      "source_line": 122,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 14,
+      "source_line": 123,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 15,
+      "source_line": 124,
+      "getter": "GetDDIndex",
+      "relative_path": "stage_bgfg/dd_bg_fg",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/stage_bgfg/dd_bg_fg",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/stage_bgfg/dd_bg_fg",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlBg",
+      "index": 16,
+      "source_line": 125,
+      "getter": "GetInputNum",
+      "relative_path": "blur_rotate/input_Rotate",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/blur_rotate/input_Rotate",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "control": {
+            "path": "/CtrlBg/blur_rotate/input_Rotate",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetStage",
+      "index": 1,
+      "source_line": 151,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_SplitType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+          "control": {
+            "path": "/SetStage/dd_SplitType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+          "control": {
+            "path": "/SetStage/dd_SplitType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetStage",
+      "index": 2,
+      "source_line": 152,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_InOut",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+          "control": {
+            "path": "/SetStage/dd_InOut",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+          "control": {
+            "path": "/SetStage/dd_InOut",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetStage",
+      "index": 3,
+      "source_line": 153,
+      "getter": "GetDD",
+      "relative_path": "dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+          "control": {
+            "path": "/SetStage/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+          "control": {
+            "path": "/SetStage/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetStage",
+      "index": 4,
+      "source_line": 154,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+          "control": {
+            "path": "/SetStage/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+          "control": {
+            "path": "/SetStage/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetStage",
+      "index": 5,
+      "source_line": 155,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+          "control": {
+            "path": "/SetStage/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+          "control": {
+            "path": "/SetStage/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 1,
+      "source_line": 198,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/dd_Stage",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 2,
+      "source_line": 199,
+      "getter": "GetInputNum",
+      "relative_path": "pivot/input_PivotX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pivot/input_PivotX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pivot/input_PivotX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 3,
+      "source_line": 200,
+      "getter": "GetInputNum",
+      "relative_path": "pivot/input_PivotY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pivot/input_PivotY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pivot/input_PivotY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 4,
+      "source_line": 201,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pos/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pos/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 5,
+      "source_line": 202,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pos/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/pos/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 6,
+      "source_line": 203,
+      "getter": "GetInputNum",
+      "relative_path": "scale_gray/input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/scale_gray/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/scale_gray/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 7,
+      "source_line": 204,
+      "getter": "GetInputNum",
+      "relative_path": "scale_gray/input_Gray",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/scale_gray/input_Gray",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/scale_gray/input_Gray",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 8,
+      "source_line": 205,
+      "getter": "GetInputNum",
+      "relative_path": "brightness_blur/input_Brightness",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/brightness_blur/input_Brightness",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/brightness_blur/input_Brightness",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 9,
+      "source_line": 206,
+      "getter": "GetInputNum",
+      "relative_path": "brightness_blur/input_Blur",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/brightness_blur/input_Blur",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/brightness_blur/input_Blur",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 10,
+      "source_line": 207,
+      "getter": "GetDD",
+      "relative_path": "shake_ease/dd_ShakeType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/shake_ease/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/shake_ease/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 11,
+      "source_line": 208,
+      "getter": "GetDD",
+      "relative_path": "shake_ease/dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/shake_ease/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/shake_ease/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 12,
+      "source_line": 209,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlStage",
+      "index": 13,
+      "source_line": 210,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "control": {
+            "path": "/CtrlStage/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 1,
+      "source_line": 255,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/dd_Stage",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 2,
+      "source_line": 256,
+      "getter": "GetResName",
+      "relative_path": "input_FxResName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/input_FxResName",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/input_FxResName",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 3,
+      "source_line": 257,
+      "getter": "GetDDIndex",
+      "relative_path": "create_back_or_front/dd_Create",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/create_back_or_front/dd_Create",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/create_back_or_front/dd_Create",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 4,
+      "source_line": 258,
+      "getter": "GetDDIndex",
+      "relative_path": "create_back_or_front/dd_BackOrFront",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/create_back_or_front/dd_BackOrFront",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/create_back_or_front/dd_BackOrFront",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 5,
+      "source_line": 259,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/pos/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/pos/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 6,
+      "source_line": 260,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/pos/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/pos/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 7,
+      "source_line": 261,
+      "getter": "GetInputNum",
+      "relative_path": "input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 8,
+      "source_line": 262,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 9,
+      "source_line": 263,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFx",
+      "index": 10,
+      "source_line": 264,
+      "getter": "GetTog",
+      "relative_path": "tog_EnablePP",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "control": {
+            "path": "/SetFx/tog_EnablePP",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "control": {
+            "path": "/SetFx/tog_EnablePP",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFrontObj",
+      "index": 1,
+      "source_line": 304,
+      "getter": "GetDDIndex",
+      "relative_path": "create_mask/dd_Create",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/create_mask/dd_Create",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/create_mask/dd_Create",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFrontObj",
+      "index": 2,
+      "source_line": 305,
+      "getter": "GetDDIndex",
+      "relative_path": "create_mask/dd_Mask",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/create_mask/dd_Mask",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/create_mask/dd_Mask",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFrontObj",
+      "index": 4,
+      "source_line": 307,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/pos/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/pos/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFrontObj",
+      "index": 5,
+      "source_line": 308,
+      "getter": "GetInputNum",
+      "relative_path": "pos/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/pos/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/pos/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFrontObj",
+      "index": 6,
+      "source_line": 309,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFrontObj",
+      "index": 7,
+      "source_line": 310,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "control": {
+            "path": "/SetFrontObj/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFilm",
+      "index": 1,
+      "source_line": 334,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_InOut",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFilm",
+          "control": {
+            "path": "/SetFilm/dd_InOut",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFilm",
+          "control": {
+            "path": "/SetFilm/dd_InOut",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFilm",
+      "index": 2,
+      "source_line": 335,
+      "getter": "GetDD",
+      "relative_path": "dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFilm",
+          "control": {
+            "path": "/SetFilm/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFilm",
+          "control": {
+            "path": "/SetFilm/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFilm",
+      "index": 3,
+      "source_line": 336,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFilm",
+          "control": {
+            "path": "/SetFilm/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFilm",
+          "control": {
+            "path": "/SetFilm/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetFilm",
+      "index": 4,
+      "source_line": 337,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFilm",
+          "control": {
+            "path": "/SetFilm/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFilm",
+          "control": {
+            "path": "/SetFilm/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 1,
+      "source_line": 372,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_OpenClose",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_OpenClose",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_OpenClose",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 2,
+      "source_line": 373,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Style",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_Style",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_Style",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 3,
+      "source_line": 374,
+      "getter": "GetResName",
+      "relative_path": "input_EftResName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/input_EftResName",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/input_EftResName",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 4,
+      "source_line": 375,
+      "getter": "GetDD",
+      "relative_path": "dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 5,
+      "source_line": 376,
+      "getter": "GetTog",
+      "relative_path": "tog_ClearAllChar",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/tog_ClearAllChar",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/tog_ClearAllChar",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 6,
+      "source_line": 377,
+      "getter": "GetTog",
+      "relative_path": "tog_ClearAllTalk",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/tog_ClearAllTalk",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/tog_ClearAllTalk",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 7,
+      "source_line": 378,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 8,
+      "source_line": 379,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTrans",
+      "index": 9,
+      "source_line": 380,
+      "getter": "GetDD",
+      "relative_path": "dd_KeyName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_KeyName",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "control": {
+            "path": "/SetTrans/dd_KeyName",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetWordTrans",
+      "index": 1,
+      "source_line": 404,
+      "getter": "GetInputTalkContent",
+      "relative_path": "input_WordTrans",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetWordTrans",
+          "control": {
+            "path": "/SetWordTrans/input_WordTrans",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetWordTrans",
+      "index": 2,
+      "source_line": 405,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetWordTrans",
+          "control": {
+            "path": "/SetWordTrans/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetWordTrans",
+      "index": 3,
+      "source_line": 406,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetWordTrans",
+          "control": {
+            "path": "/SetWordTrans/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetHeartBeat",
+      "index": 1,
+      "source_line": 429,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetHeartBeat",
+          "control": {
+            "path": "/SetHeartBeat/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetHeartBeat",
+      "index": 2,
+      "source_line": 430,
+      "getter": "GetInputNum",
+      "relative_path": "pivot/input_PivotX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetHeartBeat",
+          "control": {
+            "path": "/SetHeartBeat/pivot/input_PivotX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetHeartBeat",
+      "index": 3,
+      "source_line": 431,
+      "getter": "GetInputNum",
+      "relative_path": "pivot/input_PivotY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetHeartBeat",
+          "control": {
+            "path": "/SetHeartBeat/pivot/input_PivotY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetHeartBeat",
+      "index": 4,
+      "source_line": 432,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetHeartBeat",
+          "control": {
+            "path": "/SetHeartBeat/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPP",
+      "index": 1,
+      "source_line": 448,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPP",
+          "control": {
+            "path": "/SetPP/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPP",
+      "index": 2,
+      "source_line": 449,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Enable",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPP",
+          "control": {
+            "path": "/SetPP/dd_Enable",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPPGlobal",
+      "index": 1,
+      "source_line": 464,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Enable",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPPGlobal",
+          "control": {
+            "path": "/SetPPGlobal/dd_Enable",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 1,
+      "source_line": 520,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/dd_Type",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 2,
+      "source_line": 521,
+      "getter": "GetDDIndex",
+      "relative_path": "stage_preset/dd_Stage",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/stage_preset/dd_Stage",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/stage_preset/dd_Stage",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 3,
+      "source_line": 522,
+      "getter": "GetDD",
+      "relative_path": "stage_preset/dd_PresetDataKey",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/stage_preset/dd_PresetDataKey",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/stage_preset/dd_PresetDataKey",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 5,
+      "source_line": 524,
+      "getter": "GetDD",
+      "relative_path": "body_face/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 6,
+      "source_line": 525,
+      "getter": "GetInputFace",
+      "relative_path": "body_face/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/body_face/input_Face",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/body_face/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 8,
+      "source_line": 527,
+      "getter": "GetInputNum",
+      "relative_path": "emoji_sort/input_Sort",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/emoji_sort/input_Sort",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/emoji_sort/input_Sort",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 9,
+      "source_line": 528,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 10,
+      "source_line": 529,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 11,
+      "source_line": 530,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 12,
+      "source_line": 531,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Gray",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Gray",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Gray",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 13,
+      "source_line": 532,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Bright",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Bright",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Bright",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 14,
+      "source_line": 533,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Alpha",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Alpha",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Alpha",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 15,
+      "source_line": 534,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 16,
+      "source_line": 535,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChar",
+      "index": 17,
+      "source_line": 536,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Blur",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Blur",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "control": {
+            "path": "/SetChar/custom_data/input_Blur",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 2,
+      "source_line": 602,
+      "getter": "GetDD",
+      "relative_path": "body_face/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 3,
+      "source_line": 603,
+      "getter": "GetInputFace",
+      "relative_path": "body_face/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/body_face/input_Face",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/body_face/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 5,
+      "source_line": 605,
+      "getter": "GetInputNum",
+      "relative_path": "emoji_sort/input_Sort",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/emoji_sort/input_Sort",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/emoji_sort/input_Sort",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 6,
+      "source_line": 606,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 7,
+      "source_line": 607,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 8,
+      "source_line": 608,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 9,
+      "source_line": 609,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Gray",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Gray",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Gray",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 10,
+      "source_line": 610,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Bright",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Bright",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Bright",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 11,
+      "source_line": 611,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Alpha",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Alpha",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Alpha",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 12,
+      "source_line": 612,
+      "getter": "GetDD",
+      "relative_path": "shake_ghost/dd_ShakeType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/shake_ghost/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/shake_ghost/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 14,
+      "source_line": 614,
+      "getter": "GetDD",
+      "relative_path": "ease_rotate/dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/ease_rotate/dd_EaseType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/ease_rotate/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 15,
+      "source_line": 615,
+      "getter": "GetDDIndex",
+      "relative_path": "ease_rotate/dd_rotate",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/ease_rotate/dd_rotate",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/ease_rotate/dd_rotate",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 16,
+      "source_line": 616,
+      "getter": "GetInputNum",
+      "relative_path": "ease_rotate/input_rotate",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/ease_rotate/input_rotate",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/ease_rotate/input_rotate",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 17,
+      "source_line": 617,
+      "getter": "GetTog",
+      "relative_path": "exit_wait/tog_Exit",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/exit_wait/tog_Exit",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/exit_wait/tog_Exit",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 18,
+      "source_line": 618,
+      "getter": "GetInputDuration",
+      "relative_path": "exit_wait/input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/exit_wait/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/exit_wait/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 19,
+      "source_line": 619,
+      "getter": "GetTog",
+      "relative_path": "exit_wait/tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/exit_wait/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/exit_wait/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlChar",
+      "index": 20,
+      "source_line": 620,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Blur",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Blur",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "control": {
+            "path": "/CtrlChar/custom_data/input_Blur",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayCharAnim",
+      "index": 3,
+      "source_line": 648,
+      "getter": "GetTog",
+      "relative_path": "tog_Exit",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayCharAnim",
+          "control": {
+            "path": "/PlayCharAnim/tog_Exit",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayCharAnim",
+          "control": {
+            "path": "/PlayCharAnim/tog_Exit",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayCharAnim",
+      "index": 4,
+      "source_line": 649,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayCharAnim",
+          "control": {
+            "path": "/PlayCharAnim/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayCharAnim",
+          "control": {
+            "path": "/PlayCharAnim/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayCharAnim",
+      "index": 5,
+      "source_line": 650,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayCharAnim",
+          "control": {
+            "path": "/PlayCharAnim/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayCharAnim",
+          "control": {
+            "path": "/PlayCharAnim/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 1,
+      "source_line": 708,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/dd_Type",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 2,
+      "source_line": 709,
+      "getter": "GetDDIndex",
+      "relative_path": "stage_preset/dd_StagePos",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/dd_StagePos",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/dd_StagePos",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 3,
+      "source_line": 710,
+      "getter": "GetInputNum",
+      "relative_path": "stage_preset/input_FramePosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/input_FramePosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/input_FramePosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 4,
+      "source_line": 711,
+      "getter": "GetInputNum",
+      "relative_path": "stage_preset/input_FramePosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/input_FramePosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/input_FramePosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 5,
+      "source_line": 712,
+      "getter": "GetInputNum",
+      "relative_path": "stage_preset/input_FrameScale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/input_FrameScale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/stage_preset/input_FrameScale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 7,
+      "source_line": 714,
+      "getter": "GetDD",
+      "relative_path": "body_face/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 8,
+      "source_line": 715,
+      "getter": "GetInputFace",
+      "relative_path": "body_face/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/body_face/input_Face",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/body_face/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 10,
+      "source_line": 717,
+      "getter": "GetDDIndex",
+      "relative_path": "emoji_sort/dd_FrameBg",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/emoji_sort/dd_FrameBg",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/emoji_sort/dd_FrameBg",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 11,
+      "source_line": 718,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 12,
+      "source_line": 719,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 13,
+      "source_line": 720,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 14,
+      "source_line": 721,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Gray",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Gray",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Gray",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 15,
+      "source_line": 722,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Bright",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Bright",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Bright",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 16,
+      "source_line": 723,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Alpha",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Alpha",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Alpha",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 17,
+      "source_line": 724,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 18,
+      "source_line": 725,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharHead",
+      "index": 19,
+      "source_line": 726,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Blur",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Blur",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "control": {
+            "path": "/SetCharHead/custom_data/input_Blur",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlCharHead",
+      "index": 1,
+      "source_line": 758,
+      "getter": "GetInputNum",
+      "relative_path": "input_FramePosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_FramePosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_FramePosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlCharHead",
+      "index": 2,
+      "source_line": 759,
+      "getter": "GetInputNum",
+      "relative_path": "input_FramePosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_FramePosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_FramePosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlCharHead",
+      "index": 3,
+      "source_line": 760,
+      "getter": "GetInputNum",
+      "relative_path": "input_FrameScale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_FrameScale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_FrameScale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlCharHead",
+      "index": 5,
+      "source_line": 762,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_FrameBg",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/dd_FrameBg",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/dd_FrameBg",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlCharHead",
+      "index": 6,
+      "source_line": 763,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlCharHead",
+      "index": 7,
+      "source_line": 764,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "control": {
+            "path": "/CtrlCharHead/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetL2D",
+      "index": 1,
+      "source_line": 789,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetL2D",
+          "control": {
+            "path": "/SetL2D/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetL2D",
+      "index": 3,
+      "source_line": 791,
+      "getter": "GetDD",
+      "relative_path": "dd_pose",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetL2D",
+          "control": {
+            "path": "/SetL2D/dd_pose",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetL2D",
+      "index": 4,
+      "source_line": 792,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetL2D",
+          "control": {
+            "path": "/SetL2D/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetL2D",
+      "index": 5,
+      "source_line": 793,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetL2D",
+          "control": {
+            "path": "/SetL2D/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlL2D",
+      "index": 2,
+      "source_line": 821,
+      "getter": "GetDD",
+      "relative_path": "dd_pose",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlL2D",
+          "control": {
+            "path": "/CtrlL2D/dd_pose",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlL2D",
+      "index": 5,
+      "source_line": 824,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlL2D",
+          "control": {
+            "path": "/CtrlL2D/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CtrlL2D",
+      "index": 6,
+      "source_line": 825,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlL2D",
+          "control": {
+            "path": "/CtrlL2D/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharL2D",
+      "index": 2,
+      "source_line": 851,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharL2D",
+          "control": {
+            "path": "/SetCharL2D/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCharL2D",
+      "index": 5,
+      "source_line": 854,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharL2D",
+          "control": {
+            "path": "/SetCharL2D/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayGradient2Anim",
+      "index": 4,
+      "source_line": 882,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayGradient2Anim",
+          "control": {
+            "path": "/PlayGradient2Anim/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayGradient2Anim",
+          "control": {
+            "path": "/PlayGradient2Anim/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayGradient2Anim",
+      "index": 5,
+      "source_line": 883,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayGradient2Anim",
+          "control": {
+            "path": "/PlayGradient2Anim/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayGradient2Anim",
+          "control": {
+            "path": "/PlayGradient2Anim/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalk",
+      "index": 1,
+      "source_line": 931,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "control": {
+            "path": "/SetTalk/dd_Type",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "control": {
+            "path": "/SetTalk/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalk",
+      "index": 3,
+      "source_line": 933,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/CnF",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/CnF",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/CnF",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalk",
+      "index": 4,
+      "source_line": 934,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_ClearType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "control": {
+            "path": "/SetTalk/dd_ClearType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "control": {
+            "path": "/SetTalk/dd_ClearType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalk",
+      "index": 7,
+      "source_line": 936,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/CnM",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/CnM",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/CnM",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalk",
+      "index": 8,
+      "source_line": 937,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/JpF",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/JpF",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/JpF",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalk",
+      "index": 9,
+      "source_line": 938,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/JpM",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/JpM",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "control": {
+            "path": "/SetTalk/multiLan/JpM",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalkShake",
+      "index": 1,
+      "source_line": 967,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Target",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/dd_Target",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/dd_Target",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalkShake",
+      "index": 2,
+      "source_line": 968,
+      "getter": "GetDD",
+      "relative_path": "dd_ShakeType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalkShake",
+      "index": 3,
+      "source_line": 969,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetTalkShake",
+      "index": 4,
+      "source_line": 970,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalkShake",
+          "control": {
+            "path": "/SetTalkShake/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 1,
+      "source_line": 1015,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_AnimType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_AnimType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_AnimType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 2,
+      "source_line": 1016,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Mask",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_Mask",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_Mask",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 3,
+      "source_line": 1017,
+      "getter": "GetInputFace",
+      "relative_path": "input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/input_Face",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 5,
+      "source_line": 1019,
+      "getter": "GetDD",
+      "relative_path": "dd_ShakeType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_ShakeType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 6,
+      "source_line": 1020,
+      "getter": "GetDD",
+      "relative_path": "dd_body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_body",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/dd_body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 7,
+      "source_line": 1021,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/input_Duration",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMainRoleTalk",
+      "index": 8,
+      "source_line": 1022,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/tog_Wait",
+            "type": "Toggle"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "control": {
+            "path": "/SetMainRoleTalk/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 2,
+      "source_line": 1078,
+      "getter": "GetBubbleInputFace",
+      "relative_path": "face/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/face/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 3,
+      "source_line": 1079,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/CnF",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/multiLan/CnF",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 4,
+      "source_line": 1080,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Dir",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/dd_Dir",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 6,
+      "source_line": 1082,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/CnM",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/multiLan/CnM",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 8,
+      "source_line": 1084,
+      "getter": "GetDDIndex",
+      "relative_path": "face/dd_ShowMask",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/face/dd_ShowMask",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 9,
+      "source_line": 1085,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/JpF",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/multiLan/JpF",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubble",
+      "index": 10,
+      "source_line": 1086,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/JpM",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "control": {
+            "path": "/SetBubble/multiLan/JpM",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBubbleUIType",
+      "index": 1,
+      "source_line": 1101,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_UIType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubbleUIType",
+          "control": {
+            "path": "/SetBubbleUIType/dd_UIType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetCameraAperture",
+      "index": 1,
+      "source_line": 1116,
+      "getter": "GetTog",
+      "relative_path": "tog_Visible",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCameraAperture",
+          "control": {
+            "path": "/SetCameraAperture/tog_Visible",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhone",
+      "index": 1,
+      "source_line": 1134,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Move",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhone",
+          "control": {
+            "path": "/SetPhone/dd_Move",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhone",
+          "control": {
+            "path": "/SetPhone/dd_Move",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhone",
+      "index": 2,
+      "source_line": 1135,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_ClearMsg",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhone",
+          "control": {
+            "path": "/SetPhone/dd_ClearMsg",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhone",
+          "control": {
+            "path": "/SetPhone/dd_ClearMsg",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneMsg",
+      "index": 1,
+      "source_line": 1188,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Reply",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/dd_Reply",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/dd_Reply",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneMsg",
+      "index": 3,
+      "source_line": 1190,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/CnF",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/CnF",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/CnF",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneMsg",
+      "index": 4,
+      "source_line": 1191,
+      "getter": "GetDDIndex",
+      "relative_path": "imgMsg/dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/imgMsg/dd_Type",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/imgMsg/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneMsg",
+      "index": 7,
+      "source_line": 1193,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/CnM",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/CnM",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/CnM",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneMsg",
+      "index": 8,
+      "source_line": 1194,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/JpF",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/JpF",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/JpF",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneMsg",
+      "index": 9,
+      "source_line": 1195,
+      "getter": "GetInputTalkContent",
+      "relative_path": "multiLan/JpM",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/JpM",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "control": {
+            "path": "/SetPhoneMsg/multiLan/JpM",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneThinking",
+      "index": 1,
+      "source_line": 1228,
+      "getter": "GetDD",
+      "relative_path": "dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneThinking",
+          "control": {
+            "path": "/SetPhoneThinking/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneThinking",
+      "index": 2,
+      "source_line": 1229,
+      "getter": "GetInputFace",
+      "relative_path": "input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneThinking",
+          "control": {
+            "path": "/SetPhoneThinking/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPhoneThinking",
+      "index": 4,
+      "source_line": 1231,
+      "getter": "GetInputTalkContent",
+      "relative_path": "inputContentOS",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneThinking",
+          "control": {
+            "path": "/SetPhoneThinking/inputContentOS",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChoiceBegin",
+      "index": 2,
+      "source_line": 1346,
+      "getter": "GetDDIndex",
+      "relative_path": "groupId_mask/dd_Mask",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/groupId_mask/dd_Mask",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/groupId_mask/dd_Mask",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChoiceBegin",
+      "index": 5,
+      "source_line": 1354,
+      "getter": "GetDDIndex",
+      "relative_path": "type/dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/type/dd_Type",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/type/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChoiceBegin",
+      "index": 6,
+      "source_line": 1355,
+      "getter": "GetDDIndex",
+      "relative_path": "type/dd_MainRole",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/type/dd_MainRole",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/type/dd_MainRole",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChoiceBegin",
+      "index": 7,
+      "source_line": 1356,
+      "getter": "GetDD",
+      "relative_path": "face_emoji/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/face_emoji/dd_Body",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/face_emoji/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChoiceBegin",
+      "index": 8,
+      "source_line": 1357,
+      "getter": "GetInputFace",
+      "relative_path": "face_emoji/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/face_emoji/input_Face",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/face_emoji/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetChoiceBegin",
+      "index": 10,
+      "source_line": 1359,
+      "getter": "GetInputTalkContent",
+      "relative_path": "inputContentOS",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/inputContentOS",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "control": {
+            "path": "/SetChoiceBegin/inputContentOS",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMajorChoice",
+      "index": 23,
+      "source_line": 1648,
+      "getter": "GetDD",
+      "relative_path": "body_face_emoji/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoice",
+          "control": {
+            "path": "/SetMajorChoice/body_face_emoji/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMajorChoice",
+      "index": 24,
+      "source_line": 1649,
+      "getter": "GetInputFace",
+      "relative_path": "body_face_emoji/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoice",
+          "control": {
+            "path": "/SetMajorChoice/body_face_emoji/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetMajorChoice",
+      "index": 26,
+      "source_line": 1651,
+      "getter": "GetInputTalkContent",
+      "relative_path": "content_groupId/inputContentOS",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoice",
+          "control": {
+            "path": "/SetMajorChoice/content_groupId/inputContentOS",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPersonalityChoice",
+      "index": 3,
+      "source_line": 1758,
+      "getter": "GetInputTalkContent",
+      "relative_path": "input_Action_A",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "control": {
+            "path": "/SetPersonalityChoice/input_Action_A",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPersonalityChoice",
+      "index": 4,
+      "source_line": 1759,
+      "getter": "GetInputTalkContent",
+      "relative_path": "input_Action_B",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "control": {
+            "path": "/SetPersonalityChoice/input_Action_B",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPersonalityChoice",
+      "index": 5,
+      "source_line": 1760,
+      "getter": "GetInputTalkContent",
+      "relative_path": "input_Action_C",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "control": {
+            "path": "/SetPersonalityChoice/input_Action_C",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPersonalityChoice",
+      "index": 6,
+      "source_line": 1761,
+      "getter": "GetDD",
+      "relative_path": "body_face_emoji/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "control": {
+            "path": "/SetPersonalityChoice/body_face_emoji/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPersonalityChoice",
+      "index": 7,
+      "source_line": 1762,
+      "getter": "GetInputFace",
+      "relative_path": "body_face_emoji/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "control": {
+            "path": "/SetPersonalityChoice/body_face_emoji/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetPersonalityChoice",
+      "index": 9,
+      "source_line": 1764,
+      "getter": "GetInputTalkContent",
+      "relative_path": "content_groupId/inputContentOS",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "control": {
+            "path": "/SetPersonalityChoice/content_groupId/inputContentOS",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "IfTrue",
+      "index": 2,
+      "source_line": 1834,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfTrue",
+          "control": {
+            "path": "/IfTrue/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetAudio",
+      "index": 1,
+      "source_line": 1922,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Type",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetAudio",
+          "control": {
+            "path": "/SetAudio/dd_Type",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetAudio",
+      "index": 3,
+      "source_line": 1924,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetAudio",
+          "control": {
+            "path": "/SetAudio/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetAudio",
+      "index": 4,
+      "source_line": 1925,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetAudio",
+          "control": {
+            "path": "/SetAudio/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBGM",
+      "index": 1,
+      "source_line": 1958,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_PlayStopPauseResumeVol",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+          "control": {
+            "path": "/SetBGM/dd_PlayStopPauseResumeVol",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBGM",
+      "index": 3,
+      "source_line": 1960,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_TrackIndex",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+          "control": {
+            "path": "/SetBGM/dd_TrackIndex",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBGM",
+      "index": 5,
+      "source_line": 1962,
+      "getter": "GetDD",
+      "relative_path": "dd_FadeTime",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+          "control": {
+            "path": "/SetBGM/dd_FadeTime",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBGM",
+      "index": 6,
+      "source_line": 1963,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+          "control": {
+            "path": "/SetBGM/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetBGM",
+      "index": 7,
+      "source_line": 1964,
+      "getter": "GetTog",
+      "relative_path": "tog_Wait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+          "control": {
+            "path": "/SetBGM/tog_Wait",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetIntro",
+      "index": 1,
+      "source_line": 2030,
+      "getter": "GetResName",
+      "relative_path": "input_Icon",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetIntro",
+          "control": {
+            "path": "/SetIntro/input_Icon",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "SetIntro",
+      "index": 4,
+      "source_line": 2033,
+      "getter": "GetInputTalkContent",
+      "relative_path": "input_Content",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetIntro",
+          "control": {
+            "path": "/SetIntro/input_Content",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "Wait",
+      "index": 1,
+      "source_line": 2049,
+      "getter": "GetInputDuration",
+      "relative_path": "inputWait",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Wait",
+          "control": {
+            "path": "/Wait/inputWait",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "Comment",
+      "index": 1,
+      "source_line": 2139,
+      "getter": "GetInputTalkContent",
+      "relative_path": "inputContent",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Comment",
+          "control": {
+            "path": "/Comment/inputContent",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "NewCharIntro",
+      "index": 4,
+      "source_line": 2229,
+      "getter": "GetDD",
+      "relative_path": "body_face/dd_Body",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/body_face/dd_Body",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "NewCharIntro",
+      "index": 5,
+      "source_line": 2230,
+      "getter": "GetInputFace",
+      "relative_path": "body_face/input_Face",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/body_face/input_Face",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/body_face/input_Face",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "NewCharIntro",
+      "index": 6,
+      "source_line": 2231,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosX",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/input_PosX",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "NewCharIntro",
+      "index": 7,
+      "source_line": 2232,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_PosY",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/input_PosY",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "NewCharIntro",
+      "index": 8,
+      "source_line": 2233,
+      "getter": "GetInputNum",
+      "relative_path": "custom_data/input_Scale",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/input_Scale",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "NewCharIntro",
+      "index": 9,
+      "source_line": 2234,
+      "getter": "GetDDIndex",
+      "relative_path": "custom_data/dd_Anim",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/dd_Anim",
+            "type": "Dropdown"
+          }
+        },
+        {
+          "grid": "full_parameter",
+          "form_path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "control": {
+            "path": "/NewCharIntro/custom_data/dd_Anim",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 1,
+      "source_line": 2281,
+      "getter": "GetDDIndex",
+      "relative_path": "dd_Style",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/dd_Style",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 2,
+      "source_line": 2282,
+      "getter": "GetResName",
+      "relative_path": "input_EftResName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/input_EftResName",
+            "type": "InputField"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 3,
+      "source_line": 2283,
+      "getter": "GetDD",
+      "relative_path": "dd_EaseType",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/dd_EaseType",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 4,
+      "source_line": 2284,
+      "getter": "GetDD",
+      "relative_path": "dd_KeyName",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/dd_KeyName",
+            "type": "Dropdown"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 5,
+      "source_line": 2285,
+      "getter": "GetTog",
+      "relative_path": "tog_ClearAllChar",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/tog_ClearAllChar",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 6,
+      "source_line": 2286,
+      "getter": "GetTog",
+      "relative_path": "tog_ClearAllTalk",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/tog_ClearAllTalk",
+            "type": "Toggle"
+          }
+        }
+      ]
+    },
+    {
+      "command": "PlayVideo",
+      "index": 7,
+      "source_line": 2287,
+      "getter": "GetInputDuration",
+      "relative_path": "input_Duration",
+      "candidate_controls": [
+        {
+          "grid": "command_config",
+          "form_path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "control": {
+            "path": "/PlayVideo/input_Duration",
+            "type": "InputField"
+          }
+        }
+      ]
+    }
+  ],
+  "limits": "Line-pattern scan of direct assignments only; conditional branches, helper methods, nested or dynamic paths and multiple languages may be missed. Suffix matches are candidates, not proof of binding. Installed prefab and source may differ."
+}

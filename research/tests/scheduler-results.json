@@ -1,0 +1,45 @@
+{
+  "schema": "scheduler-check-v1",
+  "lua_version": "Lua 5.5",
+  "hashes": {
+    "/tmp/ss-lua-research/Lua/Game/UI/Avg/AvgPanel.lua": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "/tmp/ss-lua-research/Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua": "9102f19edfd3aee00fe56c4a83b1c8d62549d1be29a16fbaa87e60df8592112b",
+    "/tmp/ss-lua-research/Lua/Game/UI/Avg/_en/Config/CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2"
+  },
+  "cases": [
+    {
+      "name": "zero advances, positive arms timer, negative suspends after index increment",
+      "passed": true
+    },
+    {
+      "name": "zero explicit Wait suspends without creating timer",
+      "passed": true
+    },
+    {
+      "name": "jump target replaces incremented next index before dispatch",
+      "passed": true
+    },
+    {
+      "name": "reentrant RUN is rejected",
+      "passed": true
+    },
+    {
+      "name": "speed updates wait timer and RUN cancels existing wait",
+      "passed": true
+    },
+    {
+      "name": "Fleeting Glimmers 520–530: source transition and scheduler with stub scene handlers",
+      "passed": true
+    }
+  ],
+  "fixture_stub_trace": [
+    "SetBg",
+    "CtrlStage",
+    "CtrlBg",
+    "CtrlBg",
+    "CtrlStage",
+    "CtrlBg",
+    "CtrlBg"
+  ],
+  "limits": "Actual Lua RUN, Wait, Jump, speed and SetTrans execute with fake timers, animations, and scene handlers; timer passage, engine rendering, input, concurrency and installed build are not verified."
+}

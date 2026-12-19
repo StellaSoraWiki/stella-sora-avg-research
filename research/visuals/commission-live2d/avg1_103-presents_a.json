@@ -1,0 +1,59 @@
+{
+  "actor": "avg1_103",
+  "motion": "presents_a",
+  "hz": 60,
+  "info": {
+    "width": 6144,
+    "height": 6144,
+    "physics": true,
+    "textureCount": 2
+  },
+  "versions": {
+    "avg-core.min.js": "25ae938cb4fe282ce189b357bcc97e603d1e1f7ec78bf04150d401c23cdc792f",
+    "avg-pixi.min.js": "ce14152237354383ef19362e1d83cad5c62c6af70f6598c2bf54820af8e7eaf1",
+    "avg-cubism4.min.js": "af1267e6d52759b245766c578d905bfa025b532d5c3cc727c370957c4409e21b"
+  },
+  "browser": "160.0.8195.19",
+  "frames": [
+    {
+      "frame": 0,
+      "file": "avg1_103-presents_a-0000.png",
+      "sha256": "a9bd9499248c3f66ae6430bbfabb014c26e17ab65c03acea0e8da7c97260c505"
+    },
+    {
+      "frame": 30,
+      "file": "avg1_103-presents_a-0030.png",
+      "sha256": "e5b2b8516bcb902794eaed4bbf20c76c117f8f772c08f7023977eda29e2aa34e"
+    },
+    {
+      "frame": 60,
+      "file": "avg1_103-presents_a-0060.png",
+      "sha256": "14bef9dec499e6730894ba9585716dfe5fb259974cf3cb90daf9746ad0dde276"
+    },
+    {
+      "frame": 90,
+      "file": "avg1_103-presents_a-0090.png",
+      "sha256": "18b162ee9e229e3d37ccfd73cb85155242071766b2648e99ed7be2a89edcdea3"
+    },
+    {
+      "frame": 120,
+      "file": "avg1_103-presents_a-0120.png",
+      "sha256": "5d167b87b14f07dbf12ac8385abcf5626a20b3870516f15db7d343ddfedc1312"
+    },
+    {
+      "frame": 150,
+      "file": "avg1_103-presents_a-0150.png",
+      "sha256": "bb0cc20d442dad112196c86097f942a24dac2238b2da65df821eaabbd3d47d64"
+    },
+    {
+      "frame": 180,
+      "file": "avg1_103-presents_a-0180.png",
+      "sha256": "8ffd6461f2f98227620d162247abcbb3d105d529f56dd391986a9caca709195e"
+    },
+    {
+      "frame": 209,
+      "file": "avg1_103-presents_a-0209.png",
+      "sha256": "1be2c942093ef9cadc854a84ffa8391393a54a763f40c9a62a0d99e453e38564"
+    }
+  ]
+}

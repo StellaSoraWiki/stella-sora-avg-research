@@ -1,0 +1,722 @@
+{
+  "schema": "stage-size-source-probe-v1",
+  "source_sha256": "1df23cc00d60fddd45275caf9b9d0481352e128337ffe4d0b595894b68c92054",
+  "lua_version": "Lua 5.5",
+  "results": [
+    {
+      "synthetic_canvas": [
+        1440,
+        1080
+      ],
+      "editor": false,
+      "stages": [
+        {
+          "index": 1,
+          "preferred": null,
+          "size_in": null,
+          "size_out": null,
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 2,
+          "preferred": [
+            1440,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 3,
+          "preferred": [
+            1440,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 4,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            -1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            -2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 5,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 6,
+          "preferred": [
+            1440,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 7,
+          "preferred": [
+            1440,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        }
+      ]
+    },
+    {
+      "synthetic_canvas": [
+        1440,
+        1080
+      ],
+      "editor": true,
+      "stages": [
+        {
+          "index": 1,
+          "preferred": null,
+          "size_in": null,
+          "size_out": null,
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 2,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 3,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 4,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            -1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            -2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 5,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 6,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 7,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        }
+      ]
+    },
+    {
+      "synthetic_canvas": [
+        2160,
+        1080
+      ],
+      "editor": false,
+      "stages": [
+        {
+          "index": 1,
+          "preferred": null,
+          "size_in": null,
+          "size_out": null,
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 2,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 3,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 4,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            -1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            -2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 5,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 6,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 7,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        }
+      ]
+    },
+    {
+      "synthetic_canvas": [
+        2160,
+        1080
+      ],
+      "editor": true,
+      "stages": [
+        {
+          "index": 1,
+          "preferred": null,
+          "size_in": null,
+          "size_out": null,
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 2,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 3,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 4,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            -1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            -2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 5,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 6,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 7,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        }
+      ]
+    },
+    {
+      "synthetic_canvas": [
+        2400,
+        1080
+      ],
+      "editor": false,
+      "stages": [
+        {
+          "index": 1,
+          "preferred": null,
+          "size_in": null,
+          "size_out": null,
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 2,
+          "preferred": [
+            2400,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 3,
+          "preferred": [
+            2400,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 4,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            -1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            -2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 5,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 6,
+          "preferred": [
+            2400,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 7,
+          "preferred": [
+            2400,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        }
+      ]
+    },
+    {
+      "synthetic_canvas": [
+        2400,
+        1080
+      ],
+      "editor": true,
+      "stages": [
+        {
+          "index": 1,
+          "preferred": null,
+          "size_in": null,
+          "size_out": null,
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 2,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 3,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            1500,
+            2500
+          ],
+          "size_out": [
+            0,
+            2500
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 4,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            -1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            -2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 5,
+          "preferred": [
+            1200,
+            1080
+          ],
+          "size_in": null,
+          "size_out": null,
+          "pos_in": [
+            1115.467,
+            -186.3497
+          ],
+          "pos_out": [
+            2000,
+            -186.3497
+          ]
+        },
+        {
+          "index": 6,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        },
+        {
+          "index": 7,
+          "preferred": [
+            2160,
+            1080
+          ],
+          "size_in": [
+            2500,
+            400
+          ],
+          "size_out": [
+            2500,
+            0
+          ],
+          "pos_in": null,
+          "pos_out": null
+        }
+      ]
+    }
+  ],
+  "limits": "Synthetic canvas units, not actual viewport-derived canvas sizes; no Unity layout or pixel validation."
+}

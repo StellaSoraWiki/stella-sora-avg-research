@@ -1,0 +1,3 @@
+# Research entry point
+
+Read STATUS.md, research/index.md, and the relevant topic before acting. This workspace tracks research; do not treat a design note as authorization to build or publish a product. Separate observed facts, inference, and open questions. Cite a pinned source and locator for claims; record evidence in research/evidence/claims.jsonl when verified. Never assume the local game build and repository source are identical. Avoid claiming 1:1 fidelity without reference comparisons. Preserve original game files. Do not mark generated catalogs complete until tools have produced and validated them.

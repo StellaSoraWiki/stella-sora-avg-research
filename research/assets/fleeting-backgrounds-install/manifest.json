@@ -1,0 +1,28 @@
+{
+  "assets": {
+    "view_sea_daylight": {
+      "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-24.unity3d",
+      "bundle_sha256": "b09f067f6bc298c8e1d07af3005de19952f51cf72885c39b63aa53dca10e3289",
+      "path_id": -5851387661463726894,
+      "image": "/workspaces/t3-agent-salad/stella-sora-avg-research/research/assets/fleeting-backgrounds-install/view_sea_daylight.png",
+      "size": [
+        2540,
+        1800
+      ]
+    },
+    "beach_wasteland_daylight": {
+      "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-48.unity3d",
+      "bundle_sha256": "a2385fa806e1838c4dbf5c38bdc41ad71e6911f2f9ecfebc95896dca8cd00f0e",
+      "path_id": 4698326421101526390,
+      "image": "/workspaces/t3-agent-salad/stella-sora-avg-research/research/assets/fleeting-backgrounds-install/beach_wasteland_daylight.png",
+      "size": [
+        2540,
+        1800
+      ]
+    }
+  },
+  "errors": [],
+  "missing": [
+    "view_sea_underwater"
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+  "asset": "assets/assetbundles/ui/avg/fx/fx_avg_sunlight_flip.prefab",
+  "tree": {
+    "name": "fx_avg_sunlight_flip",
+    "active": true,
+    "components": [
+      {
+        "type": "Transform",
+        "path_id": 2877570991244479235
+      }
+    ],
+    "transform": {
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_AnchorMin": null,
+      "m_AnchorMax": null,
+      "m_Pivot": null,
+      "m_SizeDelta": null,
+      "m_AnchoredPosition": null
+    },
+    "children": [
+      {
+        "name": "3",
+        "active": true,
+        "components": [
+          {
+            "type": "Transform",
+            "path_id": -176648376201402640
+          },
+          {
+            "type": "ParticleSystem",
+            "path_id": -4619827216282184017
+          },
+          {
+            "type": "ParticleSystemRenderer",
+            "path_id": 6435500874659312569
+          }
+        ],
+        "transform": {
+          "m_LocalPosition": {
+            "x": 10.989999771118164,
+            "y": 5.800000190734863,
+            "z": 0.0
+          },
+          "m_LocalRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.4762282967567444,
+            "w": 0.8793217539787292
+          },
+          "m_LocalScale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          },
+          "m_AnchorMin": null,
+          "m_AnchorMax": null,
+          "m_Pivot": null,
+          "m_SizeDelta": null,
+          "m_AnchoredPosition": null
+        },
+        "children": [
+          {
+            "name": "2",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": -1530589609813088673
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -6841233538712391069
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": 7854818949046210910
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -3.4600000381469727,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "2",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": -398937169523916678
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -794042362951183085
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": -1337012559614333247
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -5.619999885559082,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "8",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": -941893977022862164
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": 4230384457035429822
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": 6246815141632942502
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -10.520000457763672,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "0",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": 7346388672493562394
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -9144009697923524582
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": -8212583558574377025
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -7.480000019073486,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "2",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": 283665734186732872
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -3605272923388269652
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": -1110926784740951615
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -5.809999942779541,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "5",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": -6852374972529989140
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -3245870637036768663
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": -1625018428458520083
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -10.970000267028809,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "2",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": -7225658410023087161
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -2140617312615908619
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": 8891139689458088882
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -12.010000228881836,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "2",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": 2373441655302826466
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": 627460576904963678
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": 7103266011336123579
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -12.420000076293945,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "8",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": 2153702054866056080
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": -1610693332962025762
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": 5313541524484968868
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -6.079999923706055,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "0",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": -7939463187725896577
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": 5766052772892986148
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": 1333181024225082410
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -9.0,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          },
+          {
+            "name": "2",
+            "active": true,
+            "components": [
+              {
+                "type": "Transform",
+                "path_id": 6937202131624239459
+              },
+              {
+                "type": "ParticleSystem",
+                "path_id": 4121524388101740351
+              },
+              {
+                "type": "ParticleSystemRenderer",
+                "path_id": -3351475692173746765
+              }
+            ],
+            "transform": {
+              "m_LocalPosition": {
+                "x": -0.3199999928474426,
+                "y": -6.710000038146973,
+                "z": 0.0
+              },
+              "m_LocalRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              },
+              "m_LocalScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "m_AnchorMin": null,
+              "m_AnchorMax": null,
+              "m_Pivot": null,
+              "m_SizeDelta": null,
+              "m_AnchoredPosition": null
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

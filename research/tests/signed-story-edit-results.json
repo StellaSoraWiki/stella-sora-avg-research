@@ -1,0 +1,16 @@
+{
+  "schema": "signed-story-edit-check-v1",
+  "fixture_sha256": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+  "row": 522,
+  "argument": 16,
+  "before": -40,
+  "after": -25.5,
+  "checks": [
+    "source span preservation",
+    "Lua value",
+    "subsequent edit",
+    "reject function call",
+    "reject embedded comment"
+  ],
+  "limits": "Lua 5.5 and selected cases only; game loader and full corpus unverified."
+}

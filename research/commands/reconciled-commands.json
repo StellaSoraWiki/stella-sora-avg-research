@@ -1,0 +1,4519 @@
+{
+  "method": "trusted Lua evaluation of definitions, explicit runtime bindings and config rows; editor methods located by text scan",
+  "lua_version": "Lua 5.5",
+  "repo_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "AvgCmdDefine.lua": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "AvgCmdEnum.lua": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
+    "AvgCmdParamOptionDefine.lua": "670a33a6a2aa626448541c3d272f7107433651f43dd56b5b99fc452fe3fb7233",
+    "AvgPanel.lua": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "Editor/CmdInfo.lua": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46"
+  },
+  "config_glob": "_*/Config/*.lua",
+  "config_files": 3356,
+  "config_failures": [],
+  "fixture_counts": {
+    "_en/Config/CG_disc4055.lua": {
+      "rows": 635,
+      "commands": {
+        "Clear": 1,
+        "Comment": 3,
+        "CtrlBg": 44,
+        "CtrlChar": 86,
+        "CtrlCharHead": 8,
+        "CtrlStage": 19,
+        "End": 1,
+        "SetAudio": 23,
+        "SetBGM": 18,
+        "SetBg": 21,
+        "SetChar": 10,
+        "SetCharHead": 9,
+        "SetFx": 6,
+        "SetGoOn": 28,
+        "SetIntro": 1,
+        "SetMainRoleTalk": 50,
+        "SetStage": 6,
+        "SetTalk": 117,
+        "SetTalkShake": 8,
+        "SetTrans": 22,
+        "Wait": 154
+      }
+    },
+    "_en/Config/DP_multi01.lua": {
+      "rows": 188,
+      "commands": {
+        "End": 1,
+        "SetCharL2D": 95,
+        "SetGroupId": 17,
+        "SetTalk": 75
+      }
+    }
+  },
+  "fleeting_slice_start_1_based": 357,
+  "commands": [
+    {
+      "name": "BadEnding_Check",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "BadEnding_Check"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2172,
+        "TbDataToCfgStr": 2176,
+        "ParseParam": 2180
+      },
+      "corpus_occurrences": 2,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "BadEnding_Mark",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "BadEnding_Mark"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2183,
+        "TbDataToCfgStr": 2187,
+        "ParseParam": 2191
+      },
+      "corpus_occurrences": 2,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "CheckBE",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "CheckBE"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2293,
+        "TbDataToCfgStr": 2308,
+        "ParseParam": 2312
+      },
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "CheckBECase",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "CheckBECase"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2319,
+        "TbDataToCfgStr": 2327,
+        "ParseParam": 2331
+      },
+      "corpus_occurrences": 20,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "CheckBEEnd",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "CheckBEEnd"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2336,
+        "TbDataToCfgStr": 2343,
+        "ParseParam": 2347
+      },
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "Clear",
+      "definition_line": 2715,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Clear"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2069,
+        "TbDataToCfgStr": 2092,
+        "ParseParam": 2096
+      },
+      "corpus_occurrences": 10227,
+      "fleeting_slice_occurrences": 1,
+      "definition": {
+        "category": 8,
+        "name": "清场",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "ClrChar",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 3,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "ClrTalk",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "ClearStage",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "ClearStage"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2116,
+        "TbDataToCfgStr": 2120,
+        "ParseParam": 2124
+      },
+      "corpus_occurrences": 0,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "Comment",
+      "definition_line": 2922,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Comment"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2127,
+        "TbDataToCfgStr": 2134,
+        "ParseParam": 2138
+      },
+      "corpus_occurrences": 488,
+      "fleeting_slice_occurrences": 3,
+      "definition": {
+        "category": 8,
+        "name": "备注",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "备注内容"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CtrlBg",
+      "definition_line": 74,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "CtrlBg"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 59,
+        "TbDataToCfgStr": 99,
+        "ParseParam": 109
+      },
+      "corpus_occurrences": 71749,
+      "fleeting_slice_occurrences": 33,
+      "definition": {
+        "category": 1,
+        "name": "控制背景",
+        "preview": true,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Stages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "中心点X"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "中心点Y"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "灰态"
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "透明"
+          },
+          {
+            "index": 9,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "明暗"
+          },
+          {
+            "index": 10,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "模糊"
+          },
+          {
+            "index": 11,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "BgShakeTypeKeys",
+            "label": null
+          },
+          {
+            "index": 12,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 13,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 14,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 15,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "BgFg",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "CtrlChar",
+      "definition_line": 807,
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "CtrlChar"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 547,
+        "TbDataToCfgStr": 595,
+        "ParseParam": 600
+      },
+      "corpus_occurrences": 396709,
+      "fleeting_slice_occurrences": 28,
+      "definition": {
+        "category": 2,
+        "name": "控制角色",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "站位顺序"
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 9,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "灰态"
+          },
+          {
+            "index": 10,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "明暗"
+          },
+          {
+            "index": 11,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "透明"
+          },
+          {
+            "index": 12,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharShakeTypeKeys",
+            "label": null
+          },
+          {
+            "index": 13,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharFadeEft",
+            "label": null
+          },
+          {
+            "index": 14,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 15,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "CharRot",
+            "label": null
+          },
+          {
+            "index": 16,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "Z轴转角"
+          },
+          {
+            "index": 17,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "ExitWileDone",
+            "label": null
+          },
+          {
+            "index": 18,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 19,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 20,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "模糊"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CtrlCharHead",
+      "definition_line": 1157,
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "CtrlCharHead"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 732,
+        "TbDataToCfgStr": 753,
+        "ParseParam": 757
+      },
+      "corpus_occurrences": 516,
+      "fleeting_slice_occurrences": 8,
+      "definition": {
+        "category": 2,
+        "name": "控制头像框",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "CharHeadFrameBg",
+            "label": null
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 7,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "CtrlL2D",
+      "definition_line": 1269,
+      "runtime_binding": {
+        "controller": "Avg_2_L2DCtrl",
+        "handler": "CtrlL2D"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 796,
+        "TbDataToCfgStr": 815,
+        "ParseParam": 819
+      },
+      "corpus_occurrences": 1460,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 2,
+        "name": "控制L2D",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "动画名"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "角色语音"
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 6,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "CtrlStage",
+      "definition_line": 232,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "CtrlStage"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 158,
+        "TbDataToCfgStr": 192,
+        "ParseParam": 197
+      },
+      "corpus_occurrences": 97432,
+      "fleeting_slice_occurrences": 10,
+      "definition": {
+        "category": 1,
+        "name": "控制舞台",
+        "preview": true,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Stages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "中心点X"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "中心点Y"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "灰态"
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "明暗"
+          },
+          {
+            "index": 9,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "模糊"
+          },
+          {
+            "index": 10,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "BgShakeTypeKeys",
+            "label": null
+          },
+          {
+            "index": 11,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 12,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 13,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "End",
+      "definition_line": 2943,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "End"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2161,
+        "TbDataToCfgStr": 2165,
+        "ParseParam": 2169
+      },
+      "corpus_occurrences": 3366,
+      "fleeting_slice_occurrences": 1,
+      "definition": {
+        "category": 8,
+        "name": "<color=red>结束</color>",
+        "preview": false,
+        "allow": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "params": []
+      }
+    },
+    {
+      "name": "EndIf",
+      "definition_line": 2498,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "EndIf"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1840,
+        "TbDataToCfgStr": 1847,
+        "ParseParam": 1851
+      },
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "结束如果",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "'如果'指令的组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GetEvidence",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "GetEvidence"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1655,
+        "TbDataToCfgStr": 1662,
+        "ParseParam": 1666
+      },
+      "corpus_occurrences": 15,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "IfTrue",
+      "definition_line": 2449,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfTrue"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1817,
+        "TbDataToCfgStr": 1828,
+        "ParseParam": 1832
+      },
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "如果",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "'如果'指令的组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceMP",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "演出配置AvgId"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "选项的组Id"
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "最近一次选择"
+          }
+        ]
+      }
+    },
+    {
+      "name": "IfUnlock",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfUnlock"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1855,
+        "TbDataToCfgStr": 1863,
+        "ParseParam": 1867
+      },
+      "corpus_occurrences": 95,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "IfUnlockElse",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfUnlockElse"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1872,
+        "TbDataToCfgStr": 1879,
+        "ParseParam": 1883
+      },
+      "corpus_occurrences": 80,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "IfUnlockEnd",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfUnlockEnd"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1887,
+        "TbDataToCfgStr": 1894,
+        "ParseParam": 1898
+      },
+      "corpus_occurrences": 85,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "JUMP_AVG_ID",
+      "definition_line": 2818,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "JUMP_AVG_ID"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2142,
+        "TbDataToCfgStr": 2151,
+        "ParseParam": 2155
+      },
+      "corpus_occurrences": 92,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 8,
+        "name": "AVG ID跳转",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "跳转至 AVG Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "跳转至指令 Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Jump",
+      "definition_line": 2694,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Jump"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2052,
+        "TbDataToCfgStr": 2059,
+        "ParseParam": 2063
+      },
+      "corpus_occurrences": 35,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 8,
+        "name": "跳转",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "跳转至id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NewCharIntro",
+      "definition_line": 2845,
+      "runtime_binding": {
+        "controller": "Avg_6_MenuCtrl",
+        "handler": "NewCharIntro"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2194,
+        "TbDataToCfgStr": 2219,
+        "ParseParam": 2225
+      },
+      "corpus_occurrences": 222,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 8,
+        "name": "新角登场",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "名字"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "称号"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 9,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "NewCharAnim",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "PlayCharAnim",
+      "definition_line": 961,
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "PlayCharAnim"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 624,
+        "TbDataToCfgStr": 641,
+        "ParseParam": 645
+      },
+      "corpus_occurrences": 840,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 2,
+        "name": "角色动画",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "动画名"
+          },
+          {
+            "index": 3,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "ExitWileDone",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 5,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "PlayGradient2Anim",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "PlayGradient2Anim"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 857,
+        "TbDataToCfgStr": 874,
+        "ParseParam": 878
+      },
+      "corpus_occurrences": 575,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "PlayVideo",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "PlayVideo"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2252,
+        "TbDataToCfgStr": 2276,
+        "ParseParam": 2280
+      },
+      "corpus_occurrences": 30,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "SetAudio",
+      "definition_line": 2519,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "SetAudio"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1902,
+        "TbDataToCfgStr": 1917,
+        "ParseParam": 1921
+      },
+      "corpus_occurrences": 134844,
+      "fleeting_slice_occurrences": 8,
+      "definition": {
+        "category": 7,
+        "name": "音效",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Audio",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "音效名"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 4,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetBGM",
+      "definition_line": 2561,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "SetBGM"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1928,
+        "TbDataToCfgStr": 1953,
+        "ParseParam": 1957
+      },
+      "corpus_occurrences": 41217,
+      "fleeting_slice_occurrences": 6,
+      "definition": {
+        "category": 7,
+        "name": "BGM",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "BGM_Play",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "BgmVol",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "BGM_Track",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "BGM"
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "BgmFadeTime",
+            "label": null
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 7,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetBg",
+      "definition_line": 9,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetBg"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 21,
+        "TbDataToCfgStr": 44,
+        "ParseParam": 48
+      },
+      "corpus_occurrences": 60997,
+      "fleeting_slice_occurrences": 15,
+      "definition": {
+        "category": 1,
+        "name": "切换背景",
+        "preview": true,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Stages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 7,
+            "options": "BgCgFgResName",
+            "label": "新图名字"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 7,
+            "options": "BgEffectResName",
+            "label": "旧图淡出效果图"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 6,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 7,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "TransKeys",
+            "label": null
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "BgFg",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetBubble",
+      "definition_line": 1750,
+      "runtime_binding": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1030,
+        "TbDataToCfgStr": 1068,
+        "ParseParam": 1076
+      },
+      "corpus_occurrences": 2475,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 5,
+        "name": "气泡对话",
+        "preview": false,
+        "allow": [
+          2
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "LR",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "角色语音名"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetBubbleUIType",
+      "definition_line": 1734,
+      "runtime_binding": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1089,
+        "TbDataToCfgStr": 1096,
+        "ParseParam": 1100
+      },
+      "corpus_occurrences": 820,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 5,
+        "name": "气泡样式",
+        "preview": false,
+        "allow": [
+          2
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "BubbleType",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetCameraAperture",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetCameraAperture"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1104,
+        "TbDataToCfgStr": 1111,
+        "ParseParam": 1115
+      },
+      "corpus_occurrences": 180,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "SetChar",
+      "definition_line": 674,
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "SetChar"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 467,
+        "TbDataToCfgStr": 513,
+        "ParseParam": 518
+      },
+      "corpus_occurrences": 83665,
+      "fleeting_slice_occurrences": 3,
+      "definition": {
+        "category": 2,
+        "name": "设置角色",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "InOut",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Stages",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEnterExitKeys",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 6,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 7,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "站位顺序"
+          },
+          {
+            "index": 9,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 10,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 11,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 12,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "灰态"
+          },
+          {
+            "index": 13,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "明暗"
+          },
+          {
+            "index": 14,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "透明"
+          },
+          {
+            "index": 15,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 16,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 17,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "模糊"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetCharHead",
+      "definition_line": 1010,
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "SetCharHead"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 653,
+        "TbDataToCfgStr": 701,
+        "ParseParam": 706
+      },
+      "corpus_occurrences": 15789,
+      "fleeting_slice_occurrences": 5,
+      "definition": {
+        "category": 2,
+        "name": "设置头像框",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "InOut",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "CharHeadFramePos",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 6,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 7,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 8,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 9,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 10,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "CharHeadFrameBg",
+            "label": null
+          },
+          {
+            "index": 11,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 12,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 13,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 14,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "灰态"
+          },
+          {
+            "index": 15,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "明暗"
+          },
+          {
+            "index": 16,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "透明"
+          },
+          {
+            "index": 17,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 18,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 19,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "模糊"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetCharL2D",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "Avg_2_L2DCtrl",
+        "handler": "SetCharL2D"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 828,
+        "TbDataToCfgStr": 845,
+        "ParseParam": 849
+      },
+      "corpus_occurrences": 2514,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "SetChoiceBegin",
+      "definition_line": 1794,
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceBegin"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1234,
+        "TbDataToCfgStr": 1316,
+        "ParseParam": 1344
+      },
+      "corpus_occurrences": 2891,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "选项开始",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Mask_",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 2
+                },
+                {
+                  "key": 2,
+                  "value": 0
+                },
+                {
+                  "key": 3,
+                  "value": 1
+                },
+                {
+                  "key": 4,
+                  "value": {
+                    "lua_table_entries": [
+                      {
+                        "key": 1,
+                        "value": "无条件"
+                      },
+                      {
+                        "key": 2,
+                        "value": "选过上一个"
+                      },
+                      {
+                        "key": 3,
+                        "value": "选过所有"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "default": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 2
+                },
+                {
+                  "key": 2,
+                  "value": 0
+                },
+                {
+                  "key": 3,
+                  "value": 1
+                },
+                {
+                  "key": 4,
+                  "value": {
+                    "lua_table_entries": [
+                      {
+                        "key": 1,
+                        "value": "无条件"
+                      },
+                      {
+                        "key": 2,
+                        "value": "选过上一个"
+                      },
+                      {
+                        "key": 3,
+                        "value": "选过所有"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "widget_type": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 2
+                },
+                {
+                  "key": 2,
+                  "value": 0
+                },
+                {
+                  "key": 3,
+                  "value": 1
+                },
+                {
+                  "key": 4,
+                  "value": {
+                    "lua_table_entries": [
+                      {
+                        "key": 1,
+                        "value": "无条件"
+                      },
+                      {
+                        "key": 2,
+                        "value": "选过上一个"
+                      },
+                      {
+                        "key": 3,
+                        "value": "选过所有"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "options": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 2
+                },
+                {
+                  "key": 2,
+                  "value": 0
+                },
+                {
+                  "key": 3,
+                  "value": 1
+                },
+                {
+                  "key": 4,
+                  "value": {
+                    "lua_table_entries": [
+                      {
+                        "key": 1,
+                        "value": "无条件"
+                      },
+                      {
+                        "key": 2,
+                        "value": "选过上一个"
+                      },
+                      {
+                        "key": 3,
+                        "value": "选过所有"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 3
+                },
+                {
+                  "key": 2,
+                  "value": ""
+                },
+                {
+                  "key": 3,
+                  "value": 3
+                },
+                {
+                  "key": 5,
+                  "value": "选项 A 的内容..."
+                }
+              ]
+            },
+            "default": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 3
+                },
+                {
+                  "key": 2,
+                  "value": ""
+                },
+                {
+                  "key": 3,
+                  "value": 3
+                },
+                {
+                  "key": 5,
+                  "value": "选项 B 的内容..."
+                }
+              ]
+            },
+            "widget_type": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 3
+                },
+                {
+                  "key": 2,
+                  "value": ""
+                },
+                {
+                  "key": 3,
+                  "value": 3
+                },
+                {
+                  "key": 5,
+                  "value": "选项 C 的内容..."
+                }
+              ]
+            },
+            "options": {
+              "lua_table_entries": [
+                {
+                  "key": 1,
+                  "value": 3
+                },
+                {
+                  "key": 2,
+                  "value": ""
+                },
+                {
+                  "key": 3,
+                  "value": 3
+                },
+                {
+                  "key": 5,
+                  "value": "选项 D 的内容..."
+                }
+              ]
+            },
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceSide",
+            "label": null
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceRole",
+            "label": null
+          },
+          {
+            "index": 7,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 8,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 9,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 10,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetChoiceEnd",
+      "definition_line": 2001,
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceEnd"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1424,
+        "TbDataToCfgStr": 1431,
+        "ParseParam": 1435
+      },
+      "corpus_occurrences": 2896,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "选项结束",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetChoiceJumpTo",
+      "definition_line": 1924,
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceJumpTo"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1373,
+        "TbDataToCfgStr": 1382,
+        "ParseParam": 1386
+      },
+      "corpus_occurrences": 2951,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "选项跳转",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "选项索引"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetChoiceRollback",
+      "definition_line": 1952,
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceRollback"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1392,
+        "TbDataToCfgStr": 1400,
+        "ParseParam": 1404
+      },
+      "corpus_occurrences": 0,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "选项返回",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceRet",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetChoiceRollover",
+      "definition_line": 1980,
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceRollover"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1409,
+        "TbDataToCfgStr": 1416,
+        "ParseParam": 1420
+      },
+      "corpus_occurrences": 1554,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "选项跳出",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetFilm",
+      "definition_line": 479,
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "SetFilm"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 314,
+        "TbDataToCfgStr": 329,
+        "ParseParam": 333
+      },
+      "corpus_occurrences": 7053,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 1,
+        "name": "电影模式",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "InOut",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 4,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetFrontObj",
+      "definition_line": 416,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetFrontObj"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 276,
+        "TbDataToCfgStr": 299,
+        "ParseParam": 303
+      },
+      "corpus_occurrences": 9239,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 1,
+        "name": "前景物件",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "NewDel",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Mask_",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "图片名字"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 7,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetFx",
+      "definition_line": 332,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetFx"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 214,
+        "TbDataToCfgStr": 244,
+        "ParseParam": 254
+      },
+      "corpus_occurrences": 33036,
+      "fleeting_slice_occurrences": 4,
+      "definition": {
+        "category": 1,
+        "name": "舞台特效",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Stages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 7,
+            "options": "FxNames",
+            "label": "特效资源名"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "NewDel",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "FxPos",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点X"
+          },
+          {
+            "index": 6,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "坐标点Y"
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "缩放"
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 9,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 10,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "OnOffPP_",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetGoOn",
+      "definition_line": 1423,
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetGoOn"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 973,
+        "TbDataToCfgStr": 977,
+        "ParseParam": 981
+      },
+      "corpus_occurrences": 72929,
+      "fleeting_slice_occurrences": 5,
+      "definition": {
+        "category": 3,
+        "name": "续播对话",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": []
+      }
+    },
+    {
+      "name": "SetGroupId",
+      "definition_line": 2757,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "SetGroupId"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2237,
+        "TbDataToCfgStr": 2244,
+        "ParseParam": 2248
+      },
+      "corpus_occurrences": 4525,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 5,
+        "name": "气泡组",
+        "preview": false,
+        "allow": [
+          2,
+          5,
+          7
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetHeartBeat",
+      "definition_line": 598,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetHeartBeat"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 409,
+        "TbDataToCfgStr": 424,
+        "ParseParam": 428
+      },
+      "corpus_occurrences": 633,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 1,
+        "name": "反色心跳",
+        "preview": false,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Stages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "中心点X"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": null,
+            "widget_type": 4,
+            "options": null,
+            "label": "中心点Y"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 0.75,
+            "widget_type": null,
+            "options": null,
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetIntro",
+      "definition_line": 2777,
+      "runtime_binding": {
+        "controller": "Avg_6_MenuCtrl",
+        "handler": "SetIntro"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2005,
+        "TbDataToCfgStr": 2022,
+        "ParseParam": 2029
+      },
+      "corpus_occurrences": 2682,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 8,
+        "name": "设置梗概",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "图标资源名"
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "标题：第一话"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "名字：邂逅"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "梗概内容"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetL2D",
+      "definition_line": 1220,
+      "runtime_binding": {
+        "controller": "Avg_2_L2DCtrl",
+        "handler": "SetL2D"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 767,
+        "TbDataToCfgStr": 784,
+        "ParseParam": 788
+      },
+      "corpus_occurrences": 430,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 2,
+        "name": "设置L2D",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "NewDel",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 5,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetMainRoleTalk",
+      "definition_line": 1436,
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetMainRoleTalk"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 984,
+        "TbDataToCfgStr": 1009,
+        "ParseParam": 1013
+      },
+      "corpus_occurrences": 112229,
+      "fleeting_slice_occurrences": 8,
+      "definition": {
+        "category": 3,
+        "name": "主角说想-控制头像",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "MainRoleHead",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Mask",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_1",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 6,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharShakeTypeKeys",
+            "label": null
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 8,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetMajorChoice",
+      "definition_line": 2022,
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoice"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1520,
+        "TbDataToCfgStr": 1597,
+        "ParseParam": 1616
+      },
+      "corpus_occurrences": 95,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "路线选项",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "选项A图标"
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceBG",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "A标题"
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "A描述"
+          },
+          {
+            "index": 6,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "解锁条件Id"
+          },
+          {
+            "index": 7,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "证据Id"
+          },
+          {
+            "index": 8,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ForceMajorDisable",
+            "label": null
+          },
+          {
+            "index": 9,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "选项B图标"
+          },
+          {
+            "index": 10,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceBG",
+            "label": null
+          },
+          {
+            "index": 11,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "B标题"
+          },
+          {
+            "index": 12,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "B描述"
+          },
+          {
+            "index": 13,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "解锁条件Id"
+          },
+          {
+            "index": 14,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "证据Id"
+          },
+          {
+            "index": 15,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ForceMajorDisable",
+            "label": null
+          },
+          {
+            "index": 16,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "选项C图标"
+          },
+          {
+            "index": 17,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ChoiceBG",
+            "label": null
+          },
+          {
+            "index": 18,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "C标题"
+          },
+          {
+            "index": 19,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "C描述"
+          },
+          {
+            "index": 20,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "解锁条件Id"
+          },
+          {
+            "index": 21,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "证据Id"
+          },
+          {
+            "index": 22,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ForceMajorDisable",
+            "label": null
+          },
+          {
+            "index": 23,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 24,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 25,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 26,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          },
+          {
+            "index": 27,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "语音资源"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetMajorChoiceEnd",
+      "definition_line": 2274,
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoiceEnd"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1704,
+        "TbDataToCfgStr": 1711,
+        "ParseParam": 1715
+      },
+      "corpus_occurrences": 90,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "路线选项结束",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetMajorChoiceJumpTo",
+      "definition_line": 2225,
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoiceJumpTo"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1670,
+        "TbDataToCfgStr": 1679,
+        "ParseParam": 1683
+      },
+      "corpus_occurrences": 270,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "路线选项跳转",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "选项索引"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetMajorChoiceRollover",
+      "definition_line": 2253,
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoiceRollover"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1689,
+        "TbDataToCfgStr": 1696,
+        "ParseParam": 1700
+      },
+      "corpus_occurrences": 265,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "路线选项跳出",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPP",
+      "definition_line": 635,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetPP"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 435,
+        "TbDataToCfgStr": 443,
+        "ParseParam": 447
+      },
+      "corpus_occurrences": 44,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 1,
+        "name": "分镜后期",
+        "preview": false,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "SubStages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "OnOffPP",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPPGlobal",
+      "definition_line": 658,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetPPGlobal"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 452,
+        "TbDataToCfgStr": 459,
+        "ParseParam": 463
+      },
+      "corpus_occurrences": 170,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 1,
+        "name": "全局应用后期",
+        "preview": false,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "PPApplyAll",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPersonalityChoice",
+      "definition_line": 2295,
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoice"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1719,
+        "TbDataToCfgStr": 1746,
+        "ParseParam": 1755
+      },
+      "corpus_occurrences": 140,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "性格选项",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "倍率系数"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "直觉选项的行为文字"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "分析选项的行为文字"
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "混沌选项的行为文字"
+          },
+          {
+            "index": 6,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 7,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 8,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 9,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          },
+          {
+            "index": 10,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "语音资源"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPersonalityChoiceEnd",
+      "definition_line": 2428,
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoiceEnd"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1802,
+        "TbDataToCfgStr": 1809,
+        "ParseParam": 1813
+      },
+      "corpus_occurrences": 140,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "性格选项结束",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPersonalityChoiceJumpTo",
+      "definition_line": 2379,
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoiceJumpTo"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1768,
+        "TbDataToCfgStr": 1777,
+        "ParseParam": 1781
+      },
+      "corpus_occurrences": 420,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "性格选项跳转",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "选项索引"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPersonalityChoiceRollover",
+      "definition_line": 2407,
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoiceRollover"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1787,
+        "TbDataToCfgStr": 1794,
+        "ParseParam": 1798
+      },
+      "corpus_occurrences": 405,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 6,
+        "name": "性格选项跳出",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPhone",
+      "definition_line": 1506,
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhone"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1119,
+        "TbDataToCfgStr": 1129,
+        "ParseParam": 1133
+      },
+      "corpus_occurrences": 864,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 4,
+        "name": "手机动画",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "PhoneAnim",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "ClrHistoryMsg",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 6,
+            "options": "AvgContacts",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPhoneMsg",
+      "definition_line": 1541,
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsg"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1140,
+        "TbDataToCfgStr": 1179,
+        "ParseParam": 1187
+      },
+      "corpus_occurrences": 62190,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 4,
+        "name": "手机消息",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "MsgType",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 1,
+            "options": "PicEmoji",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "角色语音"
+          },
+          {
+            "index": 6,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "WaitAudioDone",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPhoneMsgChoiceBegin",
+      "definition_line": 1640,
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsgChoiceBegin"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1439,
+        "TbDataToCfgStr": 1467,
+        "ParseParam": 1478
+      },
+      "corpus_occurrences": 1826,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 4,
+        "name": "手机选项开始",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "选项 A 的内容..."
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "选项 B 的内容..."
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "选项 C 的内容..."
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPhoneMsgChoiceEnd",
+      "definition_line": 1683,
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsgChoiceEnd"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1505,
+        "TbDataToCfgStr": 1512,
+        "ParseParam": 1516
+      },
+      "corpus_occurrences": 1812,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 4,
+        "name": "手机选项结束",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPhoneMsgChoiceJumpTo",
+      "definition_line": 1705,
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsgChoiceJumpTo"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1486,
+        "TbDataToCfgStr": 1495,
+        "ParseParam": 1499
+      },
+      "corpus_occurrences": 3912,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 4,
+        "name": "手机选项跳转",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "组Id"
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 4,
+            "options": null,
+            "label": "选项索引"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPhoneThinking",
+      "definition_line": 1598,
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneThinking"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1205,
+        "TbDataToCfgStr": 1221,
+        "ParseParam": 1227
+      },
+      "corpus_occurrences": 10,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 4,
+        "name": "手机思考",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharPose_0",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "002",
+            "widget_type": 3,
+            "options": null,
+            "label": "脸"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "CharEmoji",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetSceneHeading",
+      "definition_line": 2624,
+      "runtime_binding": {
+        "controller": "Avg_6_MenuCtrl",
+        "handler": "SetSceneHeading"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 1971,
+        "TbDataToCfgStr": 1988,
+        "ParseParam": 1997
+      },
+      "corpus_occurrences": 2599,
+      "fleeting_slice_occurrences": 0,
+      "definition": {
+        "category": 8,
+        "name": "时间地点",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "时间"
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "月份"
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "日期"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "主要地点"
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "次要地点"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetStage",
+      "definition_line": 188,
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetStage"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 129,
+        "TbDataToCfgStr": 146,
+        "ParseParam": 150
+      },
+      "corpus_occurrences": 13070,
+      "fleeting_slice_occurrences": 6,
+      "definition": {
+        "category": 1,
+        "name": "设置舞台",
+        "preview": true,
+        "allow": [
+          1,
+          4
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "SubStages",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "SubStageInOutAnim",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 5,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetTalk",
+      "definition_line": 1325,
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetTalk"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 886,
+        "TbDataToCfgStr": 921,
+        "ParseParam": 930
+      },
+      "corpus_occurrences": 277105,
+      "fleeting_slice_occurrences": 63,
+      "definition": {
+        "category": 3,
+        "name": "对话",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "TalkType",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 5,
+            "options": "AvgCharacter",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "说话内容"
+          },
+          {
+            "index": 4,
+            "type": 2,
+            "default": 1,
+            "widget_type": 1,
+            "options": "ClrPageType",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 3,
+            "default": "",
+            "widget_type": 3,
+            "options": null,
+            "label": "角色语音"
+          },
+          {
+            "index": 6,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "WaitAudioDone",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetTalkShake",
+      "definition_line": 1381,
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetTalkShake"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 947,
+        "TbDataToCfgStr": 962,
+        "ParseParam": 966
+      },
+      "corpus_occurrences": 6159,
+      "fleeting_slice_occurrences": 2,
+      "definition": {
+        "category": 3,
+        "name": "抖动对话框",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "TalkFrameType",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "BgShakeTypeKeys",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 4,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetTrans",
+      "definition_line": 521,
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "SetTrans"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 340,
+        "TbDataToCfgStr": 367,
+        "ParseParam": 371
+      },
+      "corpus_occurrences": 72694,
+      "fleeting_slice_occurrences": 10,
+      "definition": {
+        "category": 1,
+        "name": "转场",
+        "preview": true,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "Trans",
+            "label": null
+          },
+          {
+            "index": 2,
+            "type": 2,
+            "default": 0,
+            "widget_type": 1,
+            "options": "TransStyle",
+            "label": null
+          },
+          {
+            "index": 3,
+            "type": 3,
+            "default": "",
+            "widget_type": 7,
+            "options": "BgEffectResName",
+            "label": "转场效果图"
+          },
+          {
+            "index": 4,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "Eases",
+            "label": null
+          },
+          {
+            "index": 5,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "ClrChar",
+            "label": null
+          },
+          {
+            "index": 6,
+            "type": 1,
+            "default": false,
+            "widget_type": 1,
+            "options": "ClrTalk",
+            "label": null
+          },
+          {
+            "index": 7,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          },
+          {
+            "index": 8,
+            "type": 1,
+            "default": true,
+            "widget_type": 1,
+            "options": "Wait",
+            "label": null
+          },
+          {
+            "index": 9,
+            "type": 3,
+            "default": "",
+            "widget_type": 2,
+            "options": "TransKeys",
+            "label": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetWordTrans",
+      "definition_line": null,
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "SetWordTrans"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 385,
+        "TbDataToCfgStr": 398,
+        "ParseParam": 403
+      },
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0
+    },
+    {
+      "name": "Wait",
+      "definition_line": 2673,
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Wait"
+      },
+      "editor_method_lines": {
+        "VisualizedCmd": 2037,
+        "TbDataToCfgStr": 2044,
+        "ParseParam": 2048
+      },
+      "corpus_occurrences": 410635,
+      "fleeting_slice_occurrences": 60,
+      "definition": {
+        "category": 8,
+        "name": "等待",
+        "preview": false,
+        "allow": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "params": [
+          {
+            "index": 1,
+            "type": 2,
+            "default": 1,
+            "widget_type": 4,
+            "options": null,
+            "label": "耗时"
+          }
+        ]
+      }
+    }
+  ]
+}

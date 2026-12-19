@@ -1,0 +1,206 @@
+{
+  "schema": "portrait-switch-probe-v1",
+  "source": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+  "source_sha256": "5def56cced77b35bfbb102be26d6f28eb4fd0d33a913b709ffc5c4a4f2b02d81",
+  "lua_version": "Lua 5.5",
+  "limitations": "Unity renderers, tweens and asset loading are stubs; only method control flow is probed.",
+  "cases": [
+    {
+      "case": "no_change",
+      "body": "a",
+      "face": "002",
+      "events": []
+    },
+    {
+      "case": "same_face",
+      "body": "a",
+      "face": "002",
+      "events": []
+    },
+    {
+      "case": "face_change_positive",
+      "body": "a",
+      "face": "003",
+      "events": [
+        {
+          "kind": "load",
+          "id": "avg1_160",
+          "body": "a",
+          "face": "003"
+        },
+        {
+          "kind": "color",
+          "target": "faceA",
+          "value": "normal"
+        },
+        {
+          "kind": "sprite",
+          "target": "faceA",
+          "value": "old:faceB"
+        },
+        {
+          "kind": "tween",
+          "target": "faceA",
+          "value": "invisible",
+          "duration": 0.33
+        },
+        {
+          "kind": "ease",
+          "target": "faceA",
+          "value": "InSine"
+        },
+        {
+          "kind": "color",
+          "target": "faceB",
+          "value": "invisible"
+        },
+        {
+          "kind": "sprite",
+          "target": "faceB",
+          "value": "face:003"
+        },
+        {
+          "kind": "tween",
+          "target": "faceB",
+          "value": "normal",
+          "duration": 0.33
+        },
+        {
+          "kind": "ease",
+          "target": "faceB",
+          "value": "OutSine"
+        },
+        {
+          "kind": "sprite",
+          "target": "black",
+          "value": "black"
+        }
+      ]
+    },
+    {
+      "case": "face_change_zero",
+      "body": "a",
+      "face": "003",
+      "events": [
+        {
+          "kind": "load",
+          "id": "avg1_160",
+          "body": "a",
+          "face": "003"
+        },
+        {
+          "kind": "sprite",
+          "target": "faceB",
+          "value": "face:003"
+        },
+        {
+          "kind": "sprite",
+          "target": "black",
+          "value": "black"
+        }
+      ]
+    },
+    {
+      "case": "body_change_default_face",
+      "body": "b",
+      "face": "002",
+      "events": [
+        {
+          "kind": "load",
+          "id": "avg1_160",
+          "body": "b",
+          "face": "002"
+        },
+        {
+          "kind": "color",
+          "target": "bodyA",
+          "value": "normal"
+        },
+        {
+          "kind": "sprite",
+          "target": "bodyA",
+          "value": "old:bodyB"
+        },
+        {
+          "kind": "tween",
+          "target": "bodyA",
+          "value": "invisible",
+          "duration": 0.33
+        },
+        {
+          "kind": "ease",
+          "target": "bodyA",
+          "value": "InSine"
+        },
+        {
+          "kind": "color",
+          "target": "bodyB",
+          "value": "invisible"
+        },
+        {
+          "kind": "sprite",
+          "target": "bodyB",
+          "value": "body:b"
+        },
+        {
+          "kind": "tween",
+          "target": "bodyB",
+          "value": "normal",
+          "duration": 0.33
+        },
+        {
+          "kind": "ease",
+          "target": "bodyB",
+          "value": "OutSine"
+        },
+        {
+          "kind": "color",
+          "target": "faceA",
+          "value": "normal"
+        },
+        {
+          "kind": "sprite",
+          "target": "faceA",
+          "value": "old:faceB"
+        },
+        {
+          "kind": "tween",
+          "target": "faceA",
+          "value": "invisible",
+          "duration": 0.33
+        },
+        {
+          "kind": "ease",
+          "target": "faceA",
+          "value": "InSine"
+        },
+        {
+          "kind": "color",
+          "target": "faceB",
+          "value": "invisible"
+        },
+        {
+          "kind": "sprite",
+          "target": "faceB",
+          "value": "face:002"
+        },
+        {
+          "kind": "tween",
+          "target": "faceB",
+          "value": "normal",
+          "duration": 0.33
+        },
+        {
+          "kind": "ease",
+          "target": "faceB",
+          "value": "OutSine"
+        },
+        {
+          "kind": "sprite",
+          "target": "black",
+          "value": "black"
+        }
+      ]
+    }
+  ]
+}

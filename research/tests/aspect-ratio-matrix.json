@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "status": "planned; no paired in-game and recreation captures available",
+  "viewports": [
+    {"id": "4x3", "width_px": 1440, "height_px": 1080, "ratio": "4:3"},
+    {"id": "authored_reference", "width_px": 2160, "height_px": 1080, "ratio": "2:1", "evidence": "Avg_4_Talk CanvasScaler reference resolution, not proof of global game default"},
+    {"id": "20x9", "width_px": 2400, "height_px": 1080, "ratio": "20:9"}
+  ],
+  "fixtures": [
+    {"id": "fleeting_glimmers", "source": "Lua/Game/UI/Avg/_en/Config/CG_disc4055.lua", "coverage": "replay prior state; render from source ordinal 356 zero-based through End; checkpoint narrative and scene transitions"},
+    {"id": "commission_group_1", "source": "Lua/Game/UI/Avg/_en/Config/DP_multi01.lua", "head": "DP", "group": "1", "coverage": "full selected group, including both characters and dialogue modes 6 and 7"}
+  ],
+  "required_outputs_per_checkpoint_and_viewport": ["game_reference", "recreation", "aligned_difference", "capture_metadata"],
+  "editor_coverage": "Repeat applicable viewport checks for the editor separately once its actual canvas configuration and supported sizes are established.",
+  "support_evidence": "User reports that the game accepts all three viewport aspect ratios across devices; captures and exact adaptation remain to be verified.",
+  "limits": "Specific pixel dimensions and displayed adaptation remain to be measured in the installed build."
+}

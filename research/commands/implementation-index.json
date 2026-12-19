@@ -1,0 +1,2925 @@
+{
+  "schema": "avg-command-implementation-index-v1",
+  "repo_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "catalog_sha256": "fd511b78ff7b76ec9450fc58410e86bb09e073ebff8e3813a0af9cfc02ed62eb",
+  "forms_sha256": "73f4f6057f68607377c622ade33a0a9dfe614a72d619f2fd9bd5a2f810031e07",
+  "counts": {
+    "method_found": 70,
+    "not_bound_in_main_player": 2
+  },
+  "commands": [
+    {
+      "name": "BadEnding_Check",
+      "corpus_occurrences": 2,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2172,
+        "TbDataToCfgStr": 2176,
+        "ParseParam": 2180
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "BadEnding_Check"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:BadEnding_Check",
+        "start_line": 1226,
+        "end_line": 1241,
+        "function_sha256": "bd8473bc560025bff4467f7e01b52cb3a447fa4cefb1c29f8185e73ac19c9cbb",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/BadEnding_Check",
+          "has_parse_component": false,
+          "control_count": 0
+        }
+      ]
+    },
+    {
+      "name": "BadEnding_Mark",
+      "corpus_occurrences": 2,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2183,
+        "TbDataToCfgStr": 2187,
+        "ParseParam": 2191
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "BadEnding_Mark"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:BadEnding_Mark",
+        "start_line": 1243,
+        "end_line": 1245,
+        "function_sha256": "29b09f7d0fb0e76f9c9cc91c7f319bd7469e746c81c8d0ef74ac8066cd9191ac",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/BadEnding_Mark",
+          "has_parse_component": false,
+          "control_count": 0
+        }
+      ]
+    },
+    {
+      "name": "CheckBE",
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2293,
+        "TbDataToCfgStr": 2308,
+        "ParseParam": 2312
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "CheckBE"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:CheckBE",
+        "start_line": 1004,
+        "end_line": 1024,
+        "function_sha256": "2a02f4b07f9dd04ac5049f799ea8333ae80ef301380145b0e7b3341be9deb380",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CheckBE",
+          "has_parse_component": true,
+          "control_count": 4
+        }
+      ]
+    },
+    {
+      "name": "CheckBECase",
+      "corpus_occurrences": 20,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2319,
+        "TbDataToCfgStr": 2327,
+        "ParseParam": 2331
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "CheckBECase"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:CheckBECase",
+        "start_line": 1026,
+        "end_line": 1033,
+        "function_sha256": "2ff88f419f7391f378e519e5c98d1589c65eda5eadb82eebb83517035f820d63",
+        "lexical_tbParam_indices": [
+          1,
+          2
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CheckBECase",
+          "has_parse_component": true,
+          "control_count": 2
+        }
+      ]
+    },
+    {
+      "name": "CheckBEEnd",
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2336,
+        "TbDataToCfgStr": 2343,
+        "ParseParam": 2347
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "CheckBEEnd"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:CheckBEEnd",
+        "start_line": 1035,
+        "end_line": 1037,
+        "function_sha256": "e1596565a4152190d483f9b8fd0f3b993805eeb509e3377f9b49b17643943ca2",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CheckBEEnd",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "Clear",
+      "corpus_occurrences": 10227,
+      "fleeting_slice_occurrences": 1,
+      "definition_line": 2715,
+      "editor_method_lines": {
+        "VisualizedCmd": 2069,
+        "TbDataToCfgStr": 2092,
+        "ParseParam": 2096
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Clear"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:Clear",
+        "start_line": 1169,
+        "end_line": 1185,
+        "function_sha256": "af643e6218f3e70c2f24e243bfdee682e94c721e61e7cc3fb4dbee26c195f085",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Clear",
+          "has_parse_component": true,
+          "control_count": 4
+        }
+      ]
+    },
+    {
+      "name": "ClearStage",
+      "corpus_occurrences": 0,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2116,
+        "TbDataToCfgStr": 2120,
+        "ParseParam": 2124
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "ClearStage"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:ClearStage",
+        "start_line": 1187,
+        "end_line": 1213,
+        "function_sha256": "2c036a73cd303ca421ecf6c0764d5eef842faa6e4b692cba753de56f9da75216",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": []
+    },
+    {
+      "name": "Comment",
+      "corpus_occurrences": 488,
+      "fleeting_slice_occurrences": 3,
+      "definition_line": 2922,
+      "editor_method_lines": {
+        "VisualizedCmd": 2127,
+        "TbDataToCfgStr": 2134,
+        "ParseParam": 2138
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Comment"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:Comment",
+        "start_line": 842,
+        "end_line": 844,
+        "function_sha256": "ed8e1e21ad62d2eb7ac26d587784a6c30ce2296c3c337553326dbdff15a98a5a",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Comment",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "CtrlBg",
+      "corpus_occurrences": 71749,
+      "fleeting_slice_occurrences": 33,
+      "definition_line": 74,
+      "editor_method_lines": {
+        "VisualizedCmd": 59,
+        "TbDataToCfgStr": 99,
+        "ParseParam": 109
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "CtrlBg"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:CtrlBg",
+        "start_line": 458,
+        "end_line": 460,
+        "function_sha256": "92a1dbe768b8e24b0b98b4c3b8bff24ad7e5e6e261d7c2f73b6a09838c16e0f1",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": [
+          "_RemapCmdProcFunc"
+        ]
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+          "has_parse_component": true,
+          "control_count": 20
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+          "has_parse_component": true,
+          "control_count": 20
+        }
+      ]
+    },
+    {
+      "name": "CtrlChar",
+      "corpus_occurrences": 396709,
+      "fleeting_slice_occurrences": 28,
+      "definition_line": 807,
+      "editor_method_lines": {
+        "VisualizedCmd": 547,
+        "TbDataToCfgStr": 595,
+        "ParseParam": 600
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "CtrlChar"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+        "symbol": "Avg_2_CharCtrl:CtrlChar",
+        "start_line": 963,
+        "end_line": 1037,
+        "function_sha256": "b9d3865a109f0392f86c4dde6e40da742a047924e4f3b5b6e39119f2bd1ddd27",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+          "has_parse_component": true,
+          "control_count": 27
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+          "has_parse_component": true,
+          "control_count": 27
+        }
+      ]
+    },
+    {
+      "name": "CtrlCharHead",
+      "corpus_occurrences": 516,
+      "fleeting_slice_occurrences": 8,
+      "definition_line": 1157,
+      "editor_method_lines": {
+        "VisualizedCmd": 732,
+        "TbDataToCfgStr": 753,
+        "ParseParam": 757
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "CtrlCharHead"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+        "symbol": "Avg_2_CharCtrl:CtrlCharHead",
+        "start_line": 1200,
+        "end_line": 1222,
+        "function_sha256": "6a107d4a11ee9744bd89914f53b30375fc287b8860cfe7fee770241240ea3f8e",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+          "has_parse_component": true,
+          "control_count": 9
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+          "has_parse_component": true,
+          "control_count": 9
+        }
+      ]
+    },
+    {
+      "name": "CtrlL2D",
+      "corpus_occurrences": 1460,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1269,
+      "editor_method_lines": {
+        "VisualizedCmd": 796,
+        "TbDataToCfgStr": 815,
+        "ParseParam": 819
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_L2DCtrl",
+        "handler": "CtrlL2D"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+        "symbol": "Avg_2_L2DCtrl:CtrlL2D",
+        "start_line": 74,
+        "end_line": 87,
+        "function_sha256": "efef88048e982fcc88ed82578e1d51a59a7c9a1691c7f6406dd76494f88d07fd",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlL2D",
+          "has_parse_component": true,
+          "control_count": 8
+        }
+      ]
+    },
+    {
+      "name": "CtrlStage",
+      "corpus_occurrences": 97432,
+      "fleeting_slice_occurrences": 10,
+      "definition_line": 232,
+      "editor_method_lines": {
+        "VisualizedCmd": 158,
+        "TbDataToCfgStr": 192,
+        "ParseParam": 197
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "CtrlStage"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:CtrlStage",
+        "start_line": 684,
+        "end_line": 756,
+        "function_sha256": "7ce3040ec13e93800f394f66553dfb3fda4b835b72ec330af0a00dad9f731f32",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+          "has_parse_component": true,
+          "control_count": 16
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+          "has_parse_component": true,
+          "control_count": 16
+        }
+      ]
+    },
+    {
+      "name": "End",
+      "corpus_occurrences": 3366,
+      "fleeting_slice_occurrences": 1,
+      "definition_line": 2943,
+      "editor_method_lines": {
+        "VisualizedCmd": 2161,
+        "TbDataToCfgStr": 2165,
+        "ParseParam": 2169
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "End"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:End",
+        "start_line": 782,
+        "end_line": 805,
+        "function_sha256": "83a4e9f44d569d26686e36923ee2780c53539230b6bf8994442cf4ee998b6669",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/End",
+          "has_parse_component": false,
+          "control_count": 0
+        }
+      ]
+    },
+    {
+      "name": "EndIf",
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2498,
+      "editor_method_lines": {
+        "VisualizedCmd": 1840,
+        "TbDataToCfgStr": 1847,
+        "ParseParam": 1851
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "EndIf"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:EndIf",
+        "start_line": 969,
+        "end_line": 971,
+        "function_sha256": "996a1174df7664f0ff6c63e00916c87ef61326d2feebd40a112cd42576923f36",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/EndIf",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "GetEvidence",
+      "corpus_occurrences": 15,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1655,
+        "TbDataToCfgStr": 1662,
+        "ParseParam": 1666
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "GetEvidence"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+        "symbol": "Avg_7_MajorChoiceCtrl:GetEvidence",
+        "start_line": 576,
+        "end_line": 582,
+        "function_sha256": "94723ce16cfc4f485da78edddef6d4c72d331ae4dd7d4a1e279daff6834e5829",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/GetEvidence",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "IfTrue",
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2449,
+      "editor_method_lines": {
+        "VisualizedCmd": 1817,
+        "TbDataToCfgStr": 1828,
+        "ParseParam": 1832
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfTrue"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:IfTrue",
+        "start_line": 926,
+        "end_line": 967,
+        "function_sha256": "b293a8fb1d6704c904a7484b9c548617418eae0035a3fe0399cdfca1f25eb2e1",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfTrue",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "IfUnlock",
+      "corpus_occurrences": 95,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1855,
+        "TbDataToCfgStr": 1863,
+        "ParseParam": 1867
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfUnlock"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:IfUnlock",
+        "start_line": 973,
+        "end_line": 987,
+        "function_sha256": "8851e01939db5b2e7f6545b6396637f813a86dcccbe9f7444abd5d607971d0bd",
+        "lexical_tbParam_indices": [
+          1,
+          2
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfUnlock",
+          "has_parse_component": true,
+          "control_count": 2
+        }
+      ]
+    },
+    {
+      "name": "IfUnlockElse",
+      "corpus_occurrences": 80,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1872,
+        "TbDataToCfgStr": 1879,
+        "ParseParam": 1883
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfUnlockElse"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:IfUnlockElse",
+        "start_line": 989,
+        "end_line": 998,
+        "function_sha256": "a042d6d42ef96c61a5ac8614a782a506d01944fbe4ccfec5b1bb0e6674d7cad2",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfUnlockElse",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "IfUnlockEnd",
+      "corpus_occurrences": 85,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1887,
+        "TbDataToCfgStr": 1894,
+        "ParseParam": 1898
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "IfUnlockEnd"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:IfUnlockEnd",
+        "start_line": 1000,
+        "end_line": 1002,
+        "function_sha256": "c86fc25d122c14894df448eaf0d342884cca326e4e7c64cef7d38dd55d8695b5",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfUnlockEnd",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "JUMP_AVG_ID",
+      "corpus_occurrences": 92,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2818,
+      "editor_method_lines": {
+        "VisualizedCmd": 2142,
+        "TbDataToCfgStr": 2151,
+        "ParseParam": 2155
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "JUMP_AVG_ID"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:JUMP_AVG_ID",
+        "start_line": 1247,
+        "end_line": 1284,
+        "function_sha256": "01e904c6541c4987f0db0123d60135e951ffa81e5bebf91d57fead0dd34ebe53",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/JUMP_AVG_ID",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "Jump",
+      "corpus_occurrences": 35,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2694,
+      "editor_method_lines": {
+        "VisualizedCmd": 2052,
+        "TbDataToCfgStr": 2059,
+        "ParseParam": 2063
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Jump"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:Jump",
+        "start_line": 818,
+        "end_line": 822,
+        "function_sha256": "7e42f4ebb11b429e76d4fc1cd3f15990a88c9bc0e0a36ec0aa554bf75b98877f",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Jump",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "NewCharIntro",
+      "corpus_occurrences": 222,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2845,
+      "editor_method_lines": {
+        "VisualizedCmd": 2194,
+        "TbDataToCfgStr": 2219,
+        "ParseParam": 2225
+      },
+      "runtime_binding": {
+        "controller": "Avg_6_MenuCtrl",
+        "handler": "NewCharIntro"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+        "symbol": "Avg_6_MenuCtrl:NewCharIntro",
+        "start_line": 587,
+        "end_line": 623,
+        "function_sha256": "20c7d7cdb304ead1814cce38e36aa8bdb2c80b7486f5f3b9c23bf211f1ce6537",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+          "has_parse_component": true,
+          "control_count": 12
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+          "has_parse_component": true,
+          "control_count": 12
+        }
+      ]
+    },
+    {
+      "name": "PlayCharAnim",
+      "corpus_occurrences": 840,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 961,
+      "editor_method_lines": {
+        "VisualizedCmd": 624,
+        "TbDataToCfgStr": 641,
+        "ParseParam": 645
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "PlayCharAnim"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+        "symbol": "Avg_2_CharCtrl:PlayCharAnim",
+        "start_line": 1039,
+        "end_line": 1063,
+        "function_sha256": "4e2ba8189ab7bfd48fe9530d3c686c18c24789329bbf5449371a8ab6fe2711b1",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayCharAnim",
+          "has_parse_component": true,
+          "control_count": 6
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayCharAnim",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "PlayGradient2Anim",
+      "corpus_occurrences": 575,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 857,
+        "TbDataToCfgStr": 874,
+        "ParseParam": 878
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "PlayGradient2Anim"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+        "symbol": "Avg_2_CharCtrl:PlayGradient2Anim",
+        "start_line": 1065,
+        "end_line": 1085,
+        "function_sha256": "a1063451165ab76998f82aa1f40a19e34bb5b7430d05a41bfb953896d014c46b",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayGradient2Anim",
+          "has_parse_component": true,
+          "control_count": 6
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayGradient2Anim",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "PlayVideo",
+      "corpus_occurrences": 30,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 2252,
+        "TbDataToCfgStr": 2276,
+        "ParseParam": 2280
+      },
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "PlayVideo"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+        "symbol": "Avg_3_TransitionCtrl:PlayVideo",
+        "start_line": 345,
+        "end_line": 373,
+        "function_sha256": "2568e034feb59407a2a8b642712836baf7765a39ada3332e3b77b5c144629d19",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+          "has_parse_component": true,
+          "control_count": 12
+        }
+      ]
+    },
+    {
+      "name": "SetAudio",
+      "corpus_occurrences": 134844,
+      "fleeting_slice_occurrences": 8,
+      "definition_line": 2519,
+      "editor_method_lines": {
+        "VisualizedCmd": 1902,
+        "TbDataToCfgStr": 1917,
+        "ParseParam": 1921
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "SetAudio"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:SetAudio",
+        "start_line": 1085,
+        "end_line": 1112,
+        "function_sha256": "063d95ff22a8cc113499231d8cf33836d2998ec3b26446bea91291af8de1bf5e",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetAudio",
+          "has_parse_component": true,
+          "control_count": 5
+        }
+      ]
+    },
+    {
+      "name": "SetBGM",
+      "corpus_occurrences": 41217,
+      "fleeting_slice_occurrences": 6,
+      "definition_line": 2561,
+      "editor_method_lines": {
+        "VisualizedCmd": 1928,
+        "TbDataToCfgStr": 1953,
+        "ParseParam": 1957
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "SetBGM"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:SetBGM",
+        "start_line": 1039,
+        "end_line": 1083,
+        "function_sha256": "31a747825b04f2fe5c57003c1624dec0200b3d7aa5329bdec502f927191bb996",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+          "has_parse_component": true,
+          "control_count": 11
+        }
+      ]
+    },
+    {
+      "name": "SetBg",
+      "corpus_occurrences": 60997,
+      "fleeting_slice_occurrences": 15,
+      "definition_line": 9,
+      "editor_method_lines": {
+        "VisualizedCmd": 21,
+        "TbDataToCfgStr": 44,
+        "ParseParam": 48
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetBg"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetBg",
+        "start_line": 450,
+        "end_line": 456,
+        "function_sha256": "3e79aa31ad1cdc56e38cfb0075b4be9f79e879dc0f1186e07be1d4360864b1bf",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": [
+          "_RemapCmdProcFunc"
+        ]
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+          "has_parse_component": true,
+          "control_count": 14
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+          "has_parse_component": true,
+          "control_count": 14
+        }
+      ]
+    },
+    {
+      "name": "SetBubble",
+      "corpus_occurrences": 2475,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1750,
+      "editor_method_lines": {
+        "VisualizedCmd": 1030,
+        "TbDataToCfgStr": 1068,
+        "ParseParam": 1076
+      },
+      "runtime_binding": null,
+      "runtime_handler": null,
+      "separate_bubble_player_evidence": [
+        {
+          "path": "Lua/Game/UI/AvgBubble/AvgBubblePanel.lua",
+          "symbol": "AvgBubblePanel:ParseAvgBubbleConfig",
+          "start_line": 40,
+          "end_line": 71
+        },
+        {
+          "path": "Lua/Game/UI/AvgBubble/AvgBubbleCtrl.lua",
+          "symbol": "AvgBubbleCtrl:PopupBubble",
+          "start_line": 188,
+          "end_line": 213
+        }
+      ],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+          "has_parse_component": true,
+          "control_count": 13
+        }
+      ]
+    },
+    {
+      "name": "SetBubbleUIType",
+      "corpus_occurrences": 820,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1734,
+      "editor_method_lines": {
+        "VisualizedCmd": 1089,
+        "TbDataToCfgStr": 1096,
+        "ParseParam": 1100
+      },
+      "runtime_binding": null,
+      "runtime_handler": null,
+      "separate_bubble_player_evidence": [
+        {
+          "path": "Lua/Game/UI/AvgBubble/AvgBubblePanel.lua",
+          "symbol": "AvgBubblePanel:ParseAvgBubbleConfig",
+          "start_line": 40,
+          "end_line": 71
+        },
+        {
+          "path": "Lua/Game/UI/AvgBubble/AvgBubbleCtrl.lua",
+          "symbol": "AvgBubbleCtrl:PopupBubble",
+          "start_line": 188,
+          "end_line": 213
+        }
+      ],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubbleUIType",
+          "has_parse_component": true,
+          "control_count": 2
+        }
+      ]
+    },
+    {
+      "name": "SetCameraAperture",
+      "corpus_occurrences": 180,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 1104,
+        "TbDataToCfgStr": 1111,
+        "ParseParam": 1115
+      },
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetCameraAperture"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+        "symbol": "Avg_4_TalkCtrl:SetCameraAperture",
+        "start_line": 1352,
+        "end_line": 1360,
+        "function_sha256": "8b4ca671f4240c7793526ae35dc36addd8b04d5614dd881d66cfa15304f683aa",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCameraAperture",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetChar",
+      "corpus_occurrences": 83665,
+      "fleeting_slice_occurrences": 3,
+      "definition_line": 674,
+      "editor_method_lines": {
+        "VisualizedCmd": 467,
+        "TbDataToCfgStr": 513,
+        "ParseParam": 518
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "SetChar"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+        "symbol": "Avg_2_CharCtrl:SetChar",
+        "start_line": 815,
+        "end_line": 961,
+        "function_sha256": "b1479934baa3e43706f95ac8c51eddcf0bb26dd092bf3dcd3994b498594d5240",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+          "has_parse_component": true,
+          "control_count": 23
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+          "has_parse_component": true,
+          "control_count": 23
+        }
+      ]
+    },
+    {
+      "name": "SetCharHead",
+      "corpus_occurrences": 15789,
+      "fleeting_slice_occurrences": 5,
+      "definition_line": 1010,
+      "editor_method_lines": {
+        "VisualizedCmd": 653,
+        "TbDataToCfgStr": 701,
+        "ParseParam": 706
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_CharCtrl",
+        "handler": "SetCharHead"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_CharCtrl.lua",
+        "symbol": "Avg_2_CharCtrl:SetCharHead",
+        "start_line": 1140,
+        "end_line": 1198,
+        "function_sha256": "cec89deabe1b83cecec9132da109ef69227044dd5cb1475146552282c360fb62",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+          "has_parse_component": true,
+          "control_count": 25
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+          "has_parse_component": true,
+          "control_count": 25
+        }
+      ]
+    },
+    {
+      "name": "SetCharL2D",
+      "corpus_occurrences": 2514,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 828,
+        "TbDataToCfgStr": 845,
+        "ParseParam": 849
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_L2DCtrl",
+        "handler": "SetCharL2D"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+        "symbol": "Avg_2_L2DCtrl:SetCharL2D",
+        "start_line": 165,
+        "end_line": 275,
+        "function_sha256": "9d4faccdd4bfb6e452f5e45c7d2d3cb6651726069c1e5a1439a529a1bcf8302a",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharL2D",
+          "has_parse_component": true,
+          "control_count": 8
+        }
+      ]
+    },
+    {
+      "name": "SetChoiceBegin",
+      "corpus_occurrences": 2891,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1794,
+      "editor_method_lines": {
+        "VisualizedCmd": 1234,
+        "TbDataToCfgStr": 1316,
+        "ParseParam": 1344
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceBegin"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+        "symbol": "Avg_7_ChoiceCtrl:SetChoiceBegin",
+        "start_line": 316,
+        "end_line": 414,
+        "function_sha256": "3a50117e1da7e9a10b09c132ae11b29349df7119e86c61fcdb91faaf5ed4e770",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+          "has_parse_component": true,
+          "control_count": 37
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+          "has_parse_component": true,
+          "control_count": 37
+        }
+      ]
+    },
+    {
+      "name": "SetChoiceEnd",
+      "corpus_occurrences": 2896,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2001,
+      "editor_method_lines": {
+        "VisualizedCmd": 1424,
+        "TbDataToCfgStr": 1431,
+        "ParseParam": 1435
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceEnd"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+        "symbol": "Avg_7_ChoiceCtrl:SetChoiceEnd",
+        "start_line": 443,
+        "end_line": 445,
+        "function_sha256": "1817369f8491f3c78556045351513cc88c8596a3d9598cf3a2db3b0c6946606f",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceEnd",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetChoiceJumpTo",
+      "corpus_occurrences": 2951,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1924,
+      "editor_method_lines": {
+        "VisualizedCmd": 1373,
+        "TbDataToCfgStr": 1382,
+        "ParseParam": 1386
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceJumpTo"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+        "symbol": "Avg_7_ChoiceCtrl:SetChoiceJumpTo",
+        "start_line": 416,
+        "end_line": 420,
+        "function_sha256": "ee95cdf83e0f2537677be37516a456fe7531c0099ca651cb756834bf282284e8",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceJumpTo",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "SetChoiceRollback",
+      "corpus_occurrences": 0,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1952,
+      "editor_method_lines": {
+        "VisualizedCmd": 1392,
+        "TbDataToCfgStr": 1400,
+        "ParseParam": 1404
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceRollback"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+        "symbol": "Avg_7_ChoiceCtrl:SetChoiceRollback",
+        "start_line": 422,
+        "end_line": 436,
+        "function_sha256": "b21a8102be6fdfb007613347da7f4a43a50a517d13d553010772d35d1bdc67e2",
+        "lexical_tbParam_indices": [
+          1,
+          2
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceRollback",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "SetChoiceRollover",
+      "corpus_occurrences": 1554,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1980,
+      "editor_method_lines": {
+        "VisualizedCmd": 1409,
+        "TbDataToCfgStr": 1416,
+        "ParseParam": 1420
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_ChoiceCtrl",
+        "handler": "SetChoiceRollover"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_ChoiceCtrl.lua",
+        "symbol": "Avg_7_ChoiceCtrl:SetChoiceRollover",
+        "start_line": 438,
+        "end_line": 441,
+        "function_sha256": "483b6b75cb2710a66e2edb3e3f9cf1f228dc5c4b3bd0884b381040191f1be269",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceRollover",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetFilm",
+      "corpus_occurrences": 7053,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 479,
+      "editor_method_lines": {
+        "VisualizedCmd": 314,
+        "TbDataToCfgStr": 329,
+        "ParseParam": 333
+      },
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "SetFilm"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+        "symbol": "Avg_3_TransitionCtrl:SetFilm",
+        "start_line": 131,
+        "end_line": 158,
+        "function_sha256": "645c90c157885977f33d6bc36b254b3315ed64eb31cc56555bb298352a766a25",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFilm",
+          "has_parse_component": true,
+          "control_count": 6
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFilm",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "SetFrontObj",
+      "corpus_occurrences": 9239,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 416,
+      "editor_method_lines": {
+        "VisualizedCmd": 276,
+        "TbDataToCfgStr": 299,
+        "ParseParam": 303
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetFrontObj"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetFrontObj",
+        "start_line": 466,
+        "end_line": 522,
+        "function_sha256": "3ee020ddd0baa50bae4c9fe985620421c8b0cc88c7330cacf7fe0e3d58f742a7",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+          "has_parse_component": true,
+          "control_count": 9
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+          "has_parse_component": true,
+          "control_count": 9
+        }
+      ]
+    },
+    {
+      "name": "SetFx",
+      "corpus_occurrences": 33036,
+      "fleeting_slice_occurrences": 4,
+      "definition_line": 332,
+      "editor_method_lines": {
+        "VisualizedCmd": 214,
+        "TbDataToCfgStr": 244,
+        "ParseParam": 254
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetFx"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetFx",
+        "start_line": 462,
+        "end_line": 464,
+        "function_sha256": "a115baa45c46e4105e75ffa349384d6f5e7aaa7a2054c06a7f24627a30b7a234",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": [
+          "_RemapCmdProcFunc"
+        ]
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+          "has_parse_component": true,
+          "control_count": 15
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+          "has_parse_component": true,
+          "control_count": 15
+        }
+      ]
+    },
+    {
+      "name": "SetGoOn",
+      "corpus_occurrences": 72929,
+      "fleeting_slice_occurrences": 5,
+      "definition_line": 1423,
+      "editor_method_lines": {
+        "VisualizedCmd": 973,
+        "TbDataToCfgStr": 977,
+        "ParseParam": 981
+      },
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetGoOn"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+        "symbol": "Avg_4_TalkCtrl:SetGoOn",
+        "start_line": 1302,
+        "end_line": 1309,
+        "function_sha256": "603c29e84a9bc4ba8177d4783d30056bc21d296c791bbbb85018a243f0677dcf",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetGoOn",
+          "has_parse_component": true,
+          "control_count": 0
+        }
+      ]
+    },
+    {
+      "name": "SetGroupId",
+      "corpus_occurrences": 4525,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2757,
+      "editor_method_lines": {
+        "VisualizedCmd": 2237,
+        "TbDataToCfgStr": 2244,
+        "ParseParam": 2248
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "SetGroupId"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:SetGroupId",
+        "start_line": 838,
+        "end_line": 840,
+        "function_sha256": "46b36c821658f14f8c54012b35377012e64d90698ec993d0054e7f1c324172d0",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetGroupId",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetHeartBeat",
+      "corpus_occurrences": 633,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 598,
+      "editor_method_lines": {
+        "VisualizedCmd": 409,
+        "TbDataToCfgStr": 424,
+        "ParseParam": 428
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetHeartBeat"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetHeartBeat",
+        "start_line": 524,
+        "end_line": 569,
+        "function_sha256": "9cdf67b3e6cb8213a85ef243d8101ab8f999341439b85e230bafd160ae694c6d",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetHeartBeat",
+          "has_parse_component": true,
+          "control_count": 5
+        }
+      ]
+    },
+    {
+      "name": "SetIntro",
+      "corpus_occurrences": 2682,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2777,
+      "editor_method_lines": {
+        "VisualizedCmd": 2005,
+        "TbDataToCfgStr": 2022,
+        "ParseParam": 2029
+      },
+      "runtime_binding": {
+        "controller": "Avg_6_MenuCtrl",
+        "handler": "SetIntro"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+        "symbol": "Avg_6_MenuCtrl:SetIntro",
+        "start_line": 512,
+        "end_line": 518,
+        "function_sha256": "9b55a3e66d64ffcafb13709a9cacfe21cfe34702a761ae1b20ce317a71a9f70a",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetIntro",
+          "has_parse_component": true,
+          "control_count": 9
+        }
+      ]
+    },
+    {
+      "name": "SetL2D",
+      "corpus_occurrences": 430,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1220,
+      "editor_method_lines": {
+        "VisualizedCmd": 767,
+        "TbDataToCfgStr": 784,
+        "ParseParam": 788
+      },
+      "runtime_binding": {
+        "controller": "Avg_2_L2DCtrl",
+        "handler": "SetL2D"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+        "symbol": "Avg_2_L2DCtrl:SetL2D",
+        "start_line": 34,
+        "end_line": 72,
+        "function_sha256": "09767f0e602ecc3ffe017408f84695847f1481f8a9088d2a2822a6a3afbd9070",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetL2D",
+          "has_parse_component": true,
+          "control_count": 8
+        }
+      ]
+    },
+    {
+      "name": "SetMainRoleTalk",
+      "corpus_occurrences": 112229,
+      "fleeting_slice_occurrences": 8,
+      "definition_line": 1436,
+      "editor_method_lines": {
+        "VisualizedCmd": 984,
+        "TbDataToCfgStr": 1009,
+        "ParseParam": 1013
+      },
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetMainRoleTalk"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+        "symbol": "Avg_4_TalkCtrl:SetMainRoleTalk",
+        "start_line": 1311,
+        "end_line": 1350,
+        "function_sha256": "5a9294a14d8dd214fd144644e1c2991e13397be6c639962a7488210bfc101291",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+          "has_parse_component": true,
+          "control_count": 15
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+          "has_parse_component": true,
+          "control_count": 15
+        }
+      ]
+    },
+    {
+      "name": "SetMajorChoice",
+      "corpus_occurrences": 95,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2022,
+      "editor_method_lines": {
+        "VisualizedCmd": 1520,
+        "TbDataToCfgStr": 1597,
+        "ParseParam": 1616
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoice"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+        "symbol": "Avg_7_MajorChoiceCtrl:SetMajorChoice",
+        "start_line": 287,
+        "end_line": 552,
+        "function_sha256": "289aca5488f7a4e3d90c020c06f9574c51d9fcce07259c7c722e735312d88bdb",
+        "lexical_tbParam_indices": [
+          1,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoice",
+          "has_parse_component": true,
+          "control_count": 44
+        }
+      ]
+    },
+    {
+      "name": "SetMajorChoiceEnd",
+      "corpus_occurrences": 90,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2274,
+      "editor_method_lines": {
+        "VisualizedCmd": 1704,
+        "TbDataToCfgStr": 1711,
+        "ParseParam": 1715
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoiceEnd"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+        "symbol": "Avg_7_MajorChoiceCtrl:SetMajorChoiceEnd",
+        "start_line": 572,
+        "end_line": 574,
+        "function_sha256": "247b700c37eed318a6d12c7989069e310cab27ba1a420fc661e2b73ac0acf4ce",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoiceEnd",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetMajorChoiceJumpTo",
+      "corpus_occurrences": 270,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2225,
+      "editor_method_lines": {
+        "VisualizedCmd": 1670,
+        "TbDataToCfgStr": 1679,
+        "ParseParam": 1683
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoiceJumpTo"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+        "symbol": "Avg_7_MajorChoiceCtrl:SetMajorChoiceJumpTo",
+        "start_line": 554,
+        "end_line": 565,
+        "function_sha256": "01223b6a6234e4b648ac9f58670582d0b38964e3a149f05a04b3b2a5d8678a88",
+        "lexical_tbParam_indices": [
+          1,
+          2
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoiceJumpTo",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "SetMajorChoiceRollover",
+      "corpus_occurrences": 265,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2253,
+      "editor_method_lines": {
+        "VisualizedCmd": 1689,
+        "TbDataToCfgStr": 1696,
+        "ParseParam": 1700
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_MajorChoiceCtrl",
+        "handler": "SetMajorChoiceRollover"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_MajorChoiceCtrl.lua",
+        "symbol": "Avg_7_MajorChoiceCtrl:SetMajorChoiceRollover",
+        "start_line": 567,
+        "end_line": 570,
+        "function_sha256": "5b297cafcaeb03a174efb3c42e569f7904f4b16755972667da32e845b82baf4d",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoiceRollover",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetPP",
+      "corpus_occurrences": 44,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 635,
+      "editor_method_lines": {
+        "VisualizedCmd": 435,
+        "TbDataToCfgStr": 443,
+        "ParseParam": 447
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetPP"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetPP",
+        "start_line": 571,
+        "end_line": 574,
+        "function_sha256": "b8f29dea283620607585f00d2253778bbef7182104f1728682ac19badc436f42",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": [
+          "_RemapCmdProcFunc"
+        ]
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPP",
+          "has_parse_component": true,
+          "control_count": 4
+        }
+      ]
+    },
+    {
+      "name": "SetPPGlobal",
+      "corpus_occurrences": 170,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 658,
+      "editor_method_lines": {
+        "VisualizedCmd": 452,
+        "TbDataToCfgStr": 459,
+        "ParseParam": 463
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetPPGlobal"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetPPGlobal",
+        "start_line": 576,
+        "end_line": 594,
+        "function_sha256": "b7604a0cd3ea268252d14a522a41cf7c07a6dbfabb6cabbeb554f1d9f7c80782",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPPGlobal",
+          "has_parse_component": true,
+          "control_count": 2
+        }
+      ]
+    },
+    {
+      "name": "SetPersonalityChoice",
+      "corpus_occurrences": 140,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2295,
+      "editor_method_lines": {
+        "VisualizedCmd": 1719,
+        "TbDataToCfgStr": 1746,
+        "ParseParam": 1755
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoice"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+        "symbol": "Avg_7_PersonalityChoiceCtrl:SetPersonalityChoice",
+        "start_line": 212,
+        "end_line": 315,
+        "function_sha256": "4b2b6b40ddfb38af93b59c6556990168cb3ccdd7301334ba3463d092edf8c95a",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+          "has_parse_component": true,
+          "control_count": 12
+        }
+      ]
+    },
+    {
+      "name": "SetPersonalityChoiceEnd",
+      "corpus_occurrences": 140,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2428,
+      "editor_method_lines": {
+        "VisualizedCmd": 1802,
+        "TbDataToCfgStr": 1809,
+        "ParseParam": 1813
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoiceEnd"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+        "symbol": "Avg_7_PersonalityChoiceCtrl:SetPersonalityChoiceEnd",
+        "start_line": 349,
+        "end_line": 351,
+        "function_sha256": "55af09ef559b92b075dc7ad9794bbff7bb93dfda212c066589d56a26e97329f8",
+        "lexical_tbParam_indices": [],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoiceEnd",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetPersonalityChoiceJumpTo",
+      "corpus_occurrences": 420,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2379,
+      "editor_method_lines": {
+        "VisualizedCmd": 1768,
+        "TbDataToCfgStr": 1777,
+        "ParseParam": 1781
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoiceJumpTo"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+        "symbol": "Avg_7_PersonalityChoiceCtrl:SetPersonalityChoiceJumpTo",
+        "start_line": 336,
+        "end_line": 342,
+        "function_sha256": "56cf31b077a18f9c36f3407e8047c13ce0cd620ec57d3a3b7d563849748d12e2",
+        "lexical_tbParam_indices": [
+          1,
+          2
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoiceJumpTo",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "SetPersonalityChoiceRollover",
+      "corpus_occurrences": 405,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2407,
+      "editor_method_lines": {
+        "VisualizedCmd": 1787,
+        "TbDataToCfgStr": 1794,
+        "ParseParam": 1798
+      },
+      "runtime_binding": {
+        "controller": "Avg_7_PersonalityChoiceCtrl",
+        "handler": "SetPersonalityChoiceRollover"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua",
+        "symbol": "Avg_7_PersonalityChoiceCtrl:SetPersonalityChoiceRollover",
+        "start_line": 344,
+        "end_line": 347,
+        "function_sha256": "01cba4503786c9b6d71eb9d2b99ffa2dce4ec5a92092818fb63e028450e283de",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoiceRollover",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetPhone",
+      "corpus_occurrences": 864,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1506,
+      "editor_method_lines": {
+        "VisualizedCmd": 1119,
+        "TbDataToCfgStr": 1129,
+        "ParseParam": 1133
+      },
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhone"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+        "symbol": "Avg_5_PhoneCtrl:SetPhone",
+        "start_line": 1017,
+        "end_line": 1065,
+        "function_sha256": "66cd57528de60d47015287a7885377bbf0f83775188d345452ec68fa97431575",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhone",
+          "has_parse_component": true,
+          "control_count": 6
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhone",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "SetPhoneMsg",
+      "corpus_occurrences": 62190,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1541,
+      "editor_method_lines": {
+        "VisualizedCmd": 1140,
+        "TbDataToCfgStr": 1179,
+        "ParseParam": 1187
+      },
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsg"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+        "symbol": "Avg_5_PhoneCtrl:SetPhoneMsg",
+        "start_line": 1067,
+        "end_line": 1169,
+        "function_sha256": "f54af8da589737151bd4612044dc01687bb548c4e6a99e2519de9c4824b13917",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+          "has_parse_component": true,
+          "control_count": 14
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+          "has_parse_component": true,
+          "control_count": 14
+        }
+      ]
+    },
+    {
+      "name": "SetPhoneMsgChoiceBegin",
+      "corpus_occurrences": 1826,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1640,
+      "editor_method_lines": {
+        "VisualizedCmd": 1439,
+        "TbDataToCfgStr": 1467,
+        "ParseParam": 1478
+      },
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsgChoiceBegin"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+        "symbol": "Avg_5_PhoneCtrl:SetPhoneMsgChoiceBegin",
+        "start_line": 1223,
+        "end_line": 1289,
+        "function_sha256": "c717231f021538cc975ab7867dcc3a66bf4251173d1ab86d22d6545d3db6874f",
+        "lexical_tbParam_indices": [
+          1,
+          8
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsgChoiceBegin",
+          "has_parse_component": true,
+          "control_count": 11
+        }
+      ]
+    },
+    {
+      "name": "SetPhoneMsgChoiceEnd",
+      "corpus_occurrences": 1812,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1683,
+      "editor_method_lines": {
+        "VisualizedCmd": 1505,
+        "TbDataToCfgStr": 1512,
+        "ParseParam": 1516
+      },
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsgChoiceEnd"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+        "symbol": "Avg_5_PhoneCtrl:SetPhoneMsgChoiceEnd",
+        "start_line": 1317,
+        "end_line": 1321,
+        "function_sha256": "63a13d81ea997596f5e06aa81324ebc851fbe1ae3033be10c6eb668bb39ea976",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsgChoiceEnd",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    },
+    {
+      "name": "SetPhoneMsgChoiceJumpTo",
+      "corpus_occurrences": 3912,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1705,
+      "editor_method_lines": {
+        "VisualizedCmd": 1486,
+        "TbDataToCfgStr": 1495,
+        "ParseParam": 1499
+      },
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneMsgChoiceJumpTo"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+        "symbol": "Avg_5_PhoneCtrl:SetPhoneMsgChoiceJumpTo",
+        "start_line": 1291,
+        "end_line": 1315,
+        "function_sha256": "aac7ef67e782983a433bb29044ca771263df2cf3bf28617273139501e684417f",
+        "lexical_tbParam_indices": [
+          1,
+          2
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsgChoiceJumpTo",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "SetPhoneThinking",
+      "corpus_occurrences": 10,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 1598,
+      "editor_method_lines": {
+        "VisualizedCmd": 1205,
+        "TbDataToCfgStr": 1221,
+        "ParseParam": 1227
+      },
+      "runtime_binding": {
+        "controller": "Avg_5_PhoneCtrl",
+        "handler": "SetPhoneThinking"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+        "symbol": "Avg_5_PhoneCtrl:SetPhoneThinking",
+        "start_line": 1171,
+        "end_line": 1194,
+        "function_sha256": "13d9f5a8da1402632bcfd2b560f9fd35dc99874569de1fedb0d900f3620e8cee",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneThinking",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "SetSceneHeading",
+      "corpus_occurrences": 2599,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": 2624,
+      "editor_method_lines": {
+        "VisualizedCmd": 1971,
+        "TbDataToCfgStr": 1988,
+        "ParseParam": 1997
+      },
+      "runtime_binding": {
+        "controller": "Avg_6_MenuCtrl",
+        "handler": "SetSceneHeading"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+        "symbol": "Avg_6_MenuCtrl:SetSceneHeading",
+        "start_line": 491,
+        "end_line": 504,
+        "function_sha256": "898965ada467d8650aa6098277a01c4ee20cbbf0dbabf01da5536c8486d9d510",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetSceneHeading",
+          "has_parse_component": true,
+          "control_count": 5
+        }
+      ]
+    },
+    {
+      "name": "SetStage",
+      "corpus_occurrences": 13070,
+      "fleeting_slice_occurrences": 6,
+      "definition_line": 188,
+      "editor_method_lines": {
+        "VisualizedCmd": 129,
+        "TbDataToCfgStr": 146,
+        "ParseParam": 150
+      },
+      "runtime_binding": {
+        "controller": "Avg_0_Stage",
+        "handler": "SetStage"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_0_Stage.lua",
+        "symbol": "Avg_0_Stage:SetStage",
+        "start_line": 596,
+        "end_line": 671,
+        "function_sha256": "b9140e9d1d4bfd80c865cb7c567399adda3935593194e452c7fca7273822de01",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+          "has_parse_component": true,
+          "control_count": 8
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+          "has_parse_component": true,
+          "control_count": 8
+        }
+      ]
+    },
+    {
+      "name": "SetTalk",
+      "corpus_occurrences": 277105,
+      "fleeting_slice_occurrences": 63,
+      "definition_line": 1325,
+      "editor_method_lines": {
+        "VisualizedCmd": 886,
+        "TbDataToCfgStr": 921,
+        "ParseParam": 930
+      },
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetTalk"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+        "symbol": "Avg_4_TalkCtrl:SetTalk",
+        "start_line": 1026,
+        "end_line": 1265,
+        "function_sha256": "6f5085e6b480318e27077b6397ed0b3543b9fbfcf5ad87c7f350f980e7198937",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+          "has_parse_component": true,
+          "control_count": 12
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+          "has_parse_component": true,
+          "control_count": 12
+        }
+      ]
+    },
+    {
+      "name": "SetTalkShake",
+      "corpus_occurrences": 6159,
+      "fleeting_slice_occurrences": 2,
+      "definition_line": 1381,
+      "editor_method_lines": {
+        "VisualizedCmd": 947,
+        "TbDataToCfgStr": 962,
+        "ParseParam": 966
+      },
+      "runtime_binding": {
+        "controller": "Avg_4_TalkCtrl",
+        "handler": "SetTalkShake"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+        "symbol": "Avg_4_TalkCtrl:SetTalkShake",
+        "start_line": 1267,
+        "end_line": 1300,
+        "function_sha256": "66e6dbf342cf53738a3a309bdfc078c9728521ac1a3176e10582f44f169361a7",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalkShake",
+          "has_parse_component": true,
+          "control_count": 6
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalkShake",
+          "has_parse_component": true,
+          "control_count": 6
+        }
+      ]
+    },
+    {
+      "name": "SetTrans",
+      "corpus_occurrences": 72694,
+      "fleeting_slice_occurrences": 10,
+      "definition_line": 521,
+      "editor_method_lines": {
+        "VisualizedCmd": 340,
+        "TbDataToCfgStr": 367,
+        "ParseParam": 371
+      },
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "SetTrans"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+        "symbol": "Avg_3_TransitionCtrl:SetTrans",
+        "start_line": 160,
+        "end_line": 294,
+        "function_sha256": "8b72a9e791ac796a599c32e00d51390ac1618846cb2cdc89d28bd2c2d0a0e211",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+          "has_parse_component": true,
+          "control_count": 14
+        },
+        {
+          "grid": "full_parameter",
+          "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+          "has_parse_component": true,
+          "control_count": 14
+        }
+      ]
+    },
+    {
+      "name": "SetWordTrans",
+      "corpus_occurrences": 5,
+      "fleeting_slice_occurrences": 0,
+      "definition_line": null,
+      "editor_method_lines": {
+        "VisualizedCmd": 385,
+        "TbDataToCfgStr": 398,
+        "ParseParam": 403
+      },
+      "runtime_binding": {
+        "controller": "Avg_3_TransitionCtrl",
+        "handler": "SetWordTrans"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+        "symbol": "Avg_3_TransitionCtrl:SetWordTrans",
+        "start_line": 312,
+        "end_line": 339,
+        "function_sha256": "cf9d20f66a3f95f3c2ded495718f7de835e3a520fe78531b41de11a4bc71cdec",
+        "lexical_tbParam_indices": [
+          1,
+          2,
+          3
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetWordTrans",
+          "has_parse_component": true,
+          "control_count": 3
+        }
+      ]
+    },
+    {
+      "name": "Wait",
+      "corpus_occurrences": 410635,
+      "fleeting_slice_occurrences": 60,
+      "definition_line": 2673,
+      "editor_method_lines": {
+        "VisualizedCmd": 2037,
+        "TbDataToCfgStr": 2044,
+        "ParseParam": 2048
+      },
+      "runtime_binding": {
+        "controller": "AvgPanel",
+        "handler": "Wait"
+      },
+      "runtime_handler": {
+        "status": "method_found",
+        "path": "Lua/Game/UI/Avg/AvgPanel.lua",
+        "symbol": "AvgPanel:Wait",
+        "start_line": 824,
+        "end_line": 831,
+        "function_sha256": "d01a77cb5122e91b6f3bda91a3b75bd65b04be5aae748747053e3bab78cf3b57",
+        "lexical_tbParam_indices": [
+          1
+        ],
+        "lexical_forwarded_tbParam_calls": []
+      },
+      "separate_bubble_player_evidence": [],
+      "editor_forms": [
+        {
+          "grid": "command_config",
+          "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Wait",
+          "has_parse_component": true,
+          "control_count": 1
+        }
+      ]
+    }
+  ],
+  "limits": "Static syntax locations, lexical parameter references and prefab-name joins; not behavior, completeness, reachability, engine fidelity or installed/source version equivalence. Bubble paths are separate-player evidence, not main dispatch bindings."
+}

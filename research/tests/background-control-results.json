@@ -1,0 +1,33 @@
+{
+  "schema": "background-control-check-v1",
+  "source_sha256": "8dfc006d738817f806f9bbc3277db12cfae891a91dc874edbed2032064adde94",
+  "story_sha256": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+  "lua_version": "Lua 5.5",
+  "cases": [
+    {
+      "case": "instant pivot preserves visual position before optional axis override",
+      "passed": true
+    },
+    {
+      "case": "position and rotation tween with blocking duration",
+      "passed": true
+    },
+    {
+      "case": "foreground blur starts without blocking",
+      "passed": true
+    },
+    {
+      "case": "brightness preserves alpha",
+      "passed": true
+    },
+    {
+      "case": "wait duration is returned even without any changed property",
+      "passed": true
+    },
+    {
+      "case": "Fleeting Glimmers rows 522\u2013523 source parameters and stage forwarding",
+      "passed": true
+    }
+  ],
+  "limits": "Pinned CtrlBg executes with mocked Unity/tween calls; no tween interpolation, engine state, layout, actual wait scheduling, game build or pixels checked."
+}

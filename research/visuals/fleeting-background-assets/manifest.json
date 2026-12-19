@@ -1,0 +1,163 @@
+{
+  "schema": "asset-contact-sheet-v1",
+  "input": "research/assets/fleeting-images",
+  "title": "Fleeting Glimmers: background candidates",
+  "layout": {
+    "columns": 3,
+    "rows": 3,
+    "cell_width": 600,
+    "cell_height": 400
+  },
+  "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+  "pages": [
+    {
+      "file": "page-001.png",
+      "sha256": "df9ab199bfa06b5cb72a13bbef7f76b4b56a5a4156eade901897b62d8fab85ee",
+      "size": [
+        1800,
+        1260
+      ]
+    },
+    {
+      "file": "page-002.png",
+      "sha256": "2e6948197d343a138d06d7eb641ef46f33ebd8f47b4b8bdc34814d8fef48119d",
+      "size": [
+        1800,
+        1260
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "input": "0f1d729ac275/beach_daylight.png",
+      "sha256": "d5f0d050f73049f764f4e62f4f5818c03dd28934c3d3c20698c51300b04bbd9d",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 1
+    },
+    {
+      "input": "2fc597b54067/beach_daylight.png",
+      "sha256": "d5f0d050f73049f764f4e62f4f5818c03dd28934c3d3c20698c51300b04bbd9d",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 2
+    },
+    {
+      "input": "573d0e1429ba/white.png",
+      "sha256": "d474bc02f2c711ec841ec80e900a679156592b5a594473fa918bd734df0e7a0a",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 3
+    },
+    {
+      "input": "5df07b5e66d8/view_sea_daylight.png",
+      "sha256": "21260b37723246993df942332b63e77ac988715d47cfe27ea8f42add1b22247a",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 4
+    },
+    {
+      "input": "659730df2822/sky_night_b.png",
+      "sha256": "8b638523d024f3095da26b79a70824a134ccfbd1f4585f6fd2b510cf4756adc5",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 5
+    },
+    {
+      "input": "7bfed5740dc0/4055_B.png",
+      "sha256": "4e29cd75ec15c6f00b4d55226d4b666464dc78cf2ad19118bf65ddebddb91cb0",
+      "original_size": [
+        2400,
+        1700
+      ],
+      "page": 1,
+      "cell": 6
+    },
+    {
+      "input": "7cb01999ae73/4055_B.png",
+      "sha256": "4e29cd75ec15c6f00b4d55226d4b666464dc78cf2ad19118bf65ddebddb91cb0",
+      "original_size": [
+        2400,
+        1700
+      ],
+      "page": 1,
+      "cell": 7
+    },
+    {
+      "input": "8ab532313ef4/sky_dusk_b.png",
+      "sha256": "b0e80c8cff6199059039a34e92a3b8aab88d94d2f0ea8451f714fc85d10eab85",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 8
+    },
+    {
+      "input": "8d5d67e53519/story_event_10_003.png",
+      "sha256": "4e3749c0a60beeae1aa95fd7d9bca1fef1ae018044cd61ec4f63f63375651514",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 1,
+      "cell": 9
+    },
+    {
+      "input": "a2385fa806e1/beach_wasteland_daylight.png",
+      "sha256": "afdb64fba1a06d34bd4f378bf130e256c6e506787c04b706f5072bb48d441655",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 2,
+      "cell": 1
+    },
+    {
+      "input": "b09f067f6bc2/view_sea_daylight.png",
+      "sha256": "21260b37723246993df942332b63e77ac988715d47cfe27ea8f42add1b22247a",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 2,
+      "cell": 2
+    },
+    {
+      "input": "cf6103a5f753/BG_Black.png",
+      "sha256": "3bdd06f161715f9f837792902b003be091caeef15e653df909fbbcf80daa3cc6",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 2,
+      "cell": 3
+    },
+    {
+      "input": "ed299d4d80aa/sky_night_b.png",
+      "sha256": "8b638523d024f3095da26b79a70824a134ccfbd1f4585f6fd2b510cf4756adc5",
+      "original_size": [
+        2540,
+        1800
+      ],
+      "page": 2,
+      "cell": 4
+    }
+  ],
+  "interpretation": "Extracted source assets on a checkerboard; not a game screenshot or runtime presentation."
+}

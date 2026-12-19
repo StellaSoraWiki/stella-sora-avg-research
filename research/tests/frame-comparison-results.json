@@ -1,0 +1,10 @@
+{
+  "schema": "frame-comparison-test-v1",
+  "cases": [
+    "identical",
+    "one RGB and alpha difference",
+    "reject dimension mismatch",
+    "reject input overwrite"
+  ],
+  "limits": "Synthetic pixels only; no original-game or recreation frame is tested."
+}

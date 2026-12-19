@@ -1,0 +1,334 @@
+{
+  "schema": "story-image-discovery-v1",
+  "inventory_sha256": "7911521007dcb6e04bca8319887f7c227d1ad6bec8ab0b432562b63a900b59f8",
+  "bundle_globs": [
+    "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-*.unity3d",
+    "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-*.unity3d",
+    "/srv/StellaSora/Persistent_Store/AssetBundles/disc_4055.unity3d",
+    "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/disc_4055.unity3d"
+  ],
+  "bundle_count": 402,
+  "errors": [],
+  "assets": {
+    "Disc/4055/4055_B": [
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/disc_4055.unity3d",
+        "bundle_sha256": "7bfed5740dc03741b8c91c4ddb521027518a09428c59f5f7f75e8f3aa2a476c6",
+        "container": "assets/assetbundles/disc/4055/4055_b.png",
+        "path_id": 5773496582615294920,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/disc_4055.unity3d",
+        "bundle_sha256": "7bfed5740dc03741b8c91c4ddb521027518a09428c59f5f7f75e8f3aa2a476c6",
+        "container": "assets/assetbundles/disc/4055/4055_b.png",
+        "path_id": -1364413695316248780,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/7bfed5740dc0/4055_B.png",
+        "size": [
+          2400,
+          1700
+        ],
+        "image_sha256": "4e29cd75ec15c6f00b4d55226d4b666464dc78cf2ad19118bf65ddebddb91cb0"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/disc_4055.unity3d",
+        "bundle_sha256": "7cb01999ae73dd8292e4d760d3f37e32b1665c76b5033fad89cfcc73cc12b0c6",
+        "container": "assets/assetbundles/disc/4055/4055_b.png",
+        "path_id": 5773496582615294920,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/disc_4055.unity3d",
+        "bundle_sha256": "7cb01999ae73dd8292e4d760d3f37e32b1665c76b5033fad89cfcc73cc12b0c6",
+        "container": "assets/assetbundles/disc/4055/4055_b.png",
+        "path_id": -1364413695316248780,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/7cb01999ae73/4055_B.png",
+        "size": [
+          2400,
+          1700
+        ],
+        "image_sha256": "4e29cd75ec15c6f00b4d55226d4b666464dc78cf2ad19118bf65ddebddb91cb0"
+      }
+    ],
+    "ImageAvg/AvgBg/BG_Black": [
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-ed.unity3d",
+        "bundle_sha256": "cf6103a5f75334ff09c468e4874602772663096d5f35d19b8529e5e7c6eaba8d",
+        "container": "assets/assetbundles/imageavg/avgbg/bg_black.png",
+        "path_id": -6694743749019198475,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-ed.unity3d",
+        "bundle_sha256": "cf6103a5f75334ff09c468e4874602772663096d5f35d19b8529e5e7c6eaba8d",
+        "container": "assets/assetbundles/imageavg/avgbg/bg_black.png",
+        "path_id": -3013158326332571736,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/cf6103a5f753/BG_Black.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "3bdd06f161715f9f837792902b003be091caeef15e653df909fbbcf80daa3cc6"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-ed.unity3d",
+        "bundle_sha256": "cf6103a5f75334ff09c468e4874602772663096d5f35d19b8529e5e7c6eaba8d",
+        "container": "assets/assetbundles/imageavg/avgbg/bg_black.png",
+        "path_id": -6694743749019198475,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-ed.unity3d",
+        "bundle_sha256": "cf6103a5f75334ff09c468e4874602772663096d5f35d19b8529e5e7c6eaba8d",
+        "container": "assets/assetbundles/imageavg/avgbg/bg_black.png",
+        "path_id": -3013158326332571736,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/cf6103a5f753/BG_Black.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "3bdd06f161715f9f837792902b003be091caeef15e653df909fbbcf80daa3cc6"
+      }
+    ],
+    "ImageAvg/AvgBg/beach_daylight": [
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-89.unity3d",
+        "bundle_sha256": "0f1d729ac275f20c59361837f7d07e340929e61c71d835779a900ad3307d30a7",
+        "container": "assets/assetbundles/imageavg/avgbg/beach_daylight.png",
+        "path_id": -2982817692416087584,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-89.unity3d",
+        "bundle_sha256": "0f1d729ac275f20c59361837f7d07e340929e61c71d835779a900ad3307d30a7",
+        "container": "assets/assetbundles/imageavg/avgbg/beach_daylight.png",
+        "path_id": 6672682386464512278,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/0f1d729ac275/beach_daylight.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "d5f0d050f73049f764f4e62f4f5818c03dd28934c3d3c20698c51300b04bbd9d"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-89.unity3d",
+        "bundle_sha256": "2fc597b540678c91126af6bcf5ef5f2deceabe13b8a35b7fef0b55606cdc7145",
+        "container": "assets/assetbundles/imageavg/avgbg/beach_daylight.png",
+        "path_id": -2982817692416087584,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-89.unity3d",
+        "bundle_sha256": "2fc597b540678c91126af6bcf5ef5f2deceabe13b8a35b7fef0b55606cdc7145",
+        "container": "assets/assetbundles/imageavg/avgbg/beach_daylight.png",
+        "path_id": 6672682386464512278,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/2fc597b54067/beach_daylight.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "d5f0d050f73049f764f4e62f4f5818c03dd28934c3d3c20698c51300b04bbd9d"
+      }
+    ],
+    "ImageAvg/AvgBg/beach_wasteland_daylight": [
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-48.unity3d",
+        "bundle_sha256": "a2385fa806e1838c4dbf5c38bdc41ad71e6911f2f9ecfebc95896dca8cd00f0e",
+        "container": "assets/assetbundles/imageavg/avgbg/beach_wasteland_daylight.png",
+        "path_id": 4698326421101526390,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-48.unity3d",
+        "bundle_sha256": "a2385fa806e1838c4dbf5c38bdc41ad71e6911f2f9ecfebc95896dca8cd00f0e",
+        "container": "assets/assetbundles/imageavg/avgbg/beach_wasteland_daylight.png",
+        "path_id": 8063000822514669893,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/a2385fa806e1/beach_wasteland_daylight.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "afdb64fba1a06d34bd4f378bf130e256c6e506787c04b706f5072bb48d441655"
+      }
+    ],
+    "ImageAvg/AvgBg/sky_dusk_b": [
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-6f.unity3d",
+        "bundle_sha256": "8ab532313ef4c207a97056498c00cd8c844522b0e0aa78c9f442ffbd96cb04e5",
+        "container": "assets/assetbundles/imageavg/avgbg/sky_dusk_b.png",
+        "path_id": 7167509404232657191,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-6f.unity3d",
+        "bundle_sha256": "8ab532313ef4c207a97056498c00cd8c844522b0e0aa78c9f442ffbd96cb04e5",
+        "container": "assets/assetbundles/imageavg/avgbg/sky_dusk_b.png",
+        "path_id": 7454444873526498085,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/8ab532313ef4/sky_dusk_b.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "b0e80c8cff6199059039a34e92a3b8aab88d94d2f0ea8451f714fc85d10eab85"
+      }
+    ],
+    "ImageAvg/AvgBg/sky_night_b": [
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-cf.unity3d",
+        "bundle_sha256": "659730df2822fdbc1f06d5fa55241f30334c6f13ca81540d32765eb015ca00eb",
+        "container": "assets/assetbundles/imageavg/avgbg/sky_night_b.png",
+        "path_id": -8817549494040342804,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-cf.unity3d",
+        "bundle_sha256": "659730df2822fdbc1f06d5fa55241f30334c6f13ca81540d32765eb015ca00eb",
+        "container": "assets/assetbundles/imageavg/avgbg/sky_night_b.png",
+        "path_id": 3488041457136546521,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/659730df2822/sky_night_b.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "8b638523d024f3095da26b79a70824a134ccfbd1f4585f6fd2b510cf4756adc5"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-cf.unity3d",
+        "bundle_sha256": "ed299d4d80aaeb7ced947395119e5da32448305f5f4817cdc631fcf487992022",
+        "container": "assets/assetbundles/imageavg/avgbg/sky_night_b.png",
+        "path_id": -8817549494040342804,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-cf.unity3d",
+        "bundle_sha256": "ed299d4d80aaeb7ced947395119e5da32448305f5f4817cdc631fcf487992022",
+        "container": "assets/assetbundles/imageavg/avgbg/sky_night_b.png",
+        "path_id": 3488041457136546521,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/ed299d4d80aa/sky_night_b.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "8b638523d024f3095da26b79a70824a134ccfbd1f4585f6fd2b510cf4756adc5"
+      }
+    ],
+    "ImageAvg/AvgBg/view_sea_daylight": [
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-24.unity3d",
+        "bundle_sha256": "5df07b5e66d876fe09e0e19820bee1281837fe2d7dfa66057b27aee454fee764",
+        "container": "assets/assetbundles/imageavg/avgbg/view_sea_daylight.png",
+        "path_id": -5851387661463726894,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-24.unity3d",
+        "bundle_sha256": "5df07b5e66d876fe09e0e19820bee1281837fe2d7dfa66057b27aee454fee764",
+        "container": "assets/assetbundles/imageavg/avgbg/view_sea_daylight.png",
+        "path_id": -2162599258486272272,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/5df07b5e66d8/view_sea_daylight.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "21260b37723246993df942332b63e77ac988715d47cfe27ea8f42add1b22247a"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-24.unity3d",
+        "bundle_sha256": "b09f067f6bc298c8e1d07af3005de19952f51cf72885c39b63aa53dca10e3289",
+        "container": "assets/assetbundles/imageavg/avgbg/view_sea_daylight.png",
+        "path_id": -5851387661463726894,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-24.unity3d",
+        "bundle_sha256": "b09f067f6bc298c8e1d07af3005de19952f51cf72885c39b63aa53dca10e3289",
+        "container": "assets/assetbundles/imageavg/avgbg/view_sea_daylight.png",
+        "path_id": -2162599258486272272,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/b09f067f6bc2/view_sea_daylight.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "21260b37723246993df942332b63e77ac988715d47cfe27ea8f42add1b22247a"
+      }
+    ],
+    "ImageAvg/AvgBg/white": [
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-5a.unity3d",
+        "bundle_sha256": "573d0e1429bacea1123f12c460639b6deddd8f85c9717e2421ca81eda96d2f7d",
+        "container": "assets/assetbundles/imageavg/avgbg/white.png",
+        "path_id": 2784977415613566351,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-5a.unity3d",
+        "bundle_sha256": "573d0e1429bacea1123f12c460639b6deddd8f85c9717e2421ca81eda96d2f7d",
+        "container": "assets/assetbundles/imageavg/avgbg/white.png",
+        "path_id": 101274720238091853,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/573d0e1429ba/white.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "d474bc02f2c711ec841ec80e900a679156592b5a594473fa918bd734df0e7a0a"
+      }
+    ],
+    "ImageAvg/AvgCG/story_event_10_003": [
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-a2.unity3d",
+        "bundle_sha256": "8d5d67e53519835c106c51b06b0dc45ac73269191ec54b3fcedf22307c5070c7",
+        "container": "assets/assetbundles/imageavg/avgcg/story_event_10_003.png",
+        "path_id": 2290743426568283428,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/imageavg-a2.unity3d",
+        "bundle_sha256": "8d5d67e53519835c106c51b06b0dc45ac73269191ec54b3fcedf22307c5070c7",
+        "container": "assets/assetbundles/imageavg/avgcg/story_event_10_003.png",
+        "path_id": 3389745350498942043,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/8d5d67e53519/story_event_10_003.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "4e3749c0a60beeae1aa95fd7d9bca1fef1ae018044cd61ec4f63f63375651514"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-a2.unity3d",
+        "bundle_sha256": "8d5d67e53519835c106c51b06b0dc45ac73269191ec54b3fcedf22307c5070c7",
+        "container": "assets/assetbundles/imageavg/avgcg/story_event_10_003.png",
+        "path_id": 2290743426568283428,
+        "type": "Texture2D"
+      },
+      {
+        "bundle": "/srv/StellaSora/StellaSora_Data/StreamingAssets/InstallResource/imageavg-a2.unity3d",
+        "bundle_sha256": "8d5d67e53519835c106c51b06b0dc45ac73269191ec54b3fcedf22307c5070c7",
+        "container": "assets/assetbundles/imageavg/avgcg/story_event_10_003.png",
+        "path_id": 3389745350498942043,
+        "type": "Sprite",
+        "extracted": "research/assets/fleeting-images/8d5d67e53519/story_event_10_003.png",
+        "size": [
+          2540,
+          1800
+        ],
+        "image_sha256": "4e3749c0a60beeae1aa95fd7d9bca1fef1ae018044cd61ec4f63f63375651514"
+      }
+    ]
+  },
+  "missing": [],
+  "limits": "Only explicitly globbed bundles scanned; path matching is case-insensitive. Not proof of runtime bundle selection or rendered appearance."
+}

@@ -1,0 +1,2587 @@
+{
+  "schema": "live2d-pointer-inventory-v1",
+  "bundles": [
+    {
+      "path": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_103.unity3d",
+      "sha256": "04eb26ce4188858958d6fe2a49ed0bbec33660a36fd7b048104120b17840428c",
+      "serialized_files": [
+        {
+          "cab": "CAB-f10befe568a4b8a859c4f1da152fa907",
+          "externals": [
+            "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950",
+            "archive:/CAB-e5fc7a25e9a94a712de99f5b6bbb82a6/CAB-e5fc7a25e9a94a712de99f5b6bbb82a6",
+            "Library/unity default resources",
+            "archive:/CAB-a5c6f64b0f71c2418ea00a6209c13913/CAB-a5c6f64b0f71c2418ea00a6209c13913",
+            "archive:/CAB-fb1f343b11b40156f929a5081f29a507/CAB-fb1f343b11b40156f929a5081f29a507"
+          ],
+          "components": [
+            {
+              "path_id": -411373201404038697,
+              "script": "L2DAnimPlayer",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": 7892279010785536159,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 3210294023544953441,
+                  "external": null
+                },
+                {
+                  "field": "mc",
+                  "file_id": 0,
+                  "path_id": 3831355775094039872,
+                  "external": null
+                },
+                {
+                  "field": "clips[0]",
+                  "file_id": 1,
+                  "path_id": 3185559824870702821,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[1]",
+                  "file_id": 1,
+                  "path_id": -8110970596095438195,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[2]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[3]",
+                  "file_id": 1,
+                  "path_id": 4037737458211144006,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[4]",
+                  "file_id": 1,
+                  "path_id": 9096418081080056370,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[5]",
+                  "file_id": 1,
+                  "path_id": 7168218120449972262,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[6]",
+                  "file_id": 1,
+                  "path_id": -7571612469487700966,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[7]",
+                  "file_id": 1,
+                  "path_id": -9067555907854064446,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[8]",
+                  "file_id": 1,
+                  "path_id": -6667467295989240236,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[9]",
+                  "file_id": 1,
+                  "path_id": 1188527794165490137,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[0]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[1]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[2]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[3]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[4]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[5]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[6]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[7]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[8]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[9]",
+                  "file_id": 1,
+                  "path_id": -4941797441404130027,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                }
+              ],
+              "animation_events": [
+                {
+                  "animLen": 2.5,
+                  "events": []
+                },
+                {
+                  "animLen": 2.5,
+                  "events": []
+                },
+                {
+                  "animLen": 5.982999801635742,
+                  "events": []
+                },
+                {
+                  "animLen": 3.5,
+                  "events": []
+                },
+                {
+                  "animLen": 3.5,
+                  "events": []
+                },
+                {
+                  "animLen": 3.1670000553131104,
+                  "events": []
+                },
+                {
+                  "animLen": 3.25,
+                  "events": []
+                },
+                {
+                  "animLen": 3.5,
+                  "events": []
+                },
+                {
+                  "animLen": 2.8329999446868896,
+                  "events": []
+                },
+                {
+                  "animLen": 1.75,
+                  "events": []
+                }
+              ]
+            },
+            {
+              "path_id": 1387921846023661429,
+              "script": "CubismModel",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": 1722988639053616113,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 5966066910558021715,
+                  "external": null
+                },
+                {
+                  "field": "_moc",
+                  "file_id": 1,
+                  "path_id": -8682222173291125835,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                }
+              ]
+            },
+            {
+              "path_id": 3450138115575861485,
+              "script": "L2DAnimPlayer",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": 1722988639053616113,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 3210294023544953441,
+                  "external": null
+                },
+                {
+                  "field": "mc",
+                  "file_id": 0,
+                  "path_id": -1949509547075754508,
+                  "external": null
+                },
+                {
+                  "field": "clips[0]",
+                  "file_id": 1,
+                  "path_id": 4119623975910281477,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[1]",
+                  "file_id": 1,
+                  "path_id": -7436932311590146806,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[2]",
+                  "file_id": 1,
+                  "path_id": -2116956365944737498,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[3]",
+                  "file_id": 1,
+                  "path_id": -8436322138508643219,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[4]",
+                  "file_id": 1,
+                  "path_id": -993332360878875342,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[5]",
+                  "file_id": 1,
+                  "path_id": -1149748437967060790,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[6]",
+                  "file_id": 1,
+                  "path_id": 2512737106502528804,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[7]",
+                  "file_id": 1,
+                  "path_id": -7368199535354785418,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[8]",
+                  "file_id": 1,
+                  "path_id": 4489724509430174713,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[9]",
+                  "file_id": 1,
+                  "path_id": 7403293013810352519,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[10]",
+                  "file_id": 1,
+                  "path_id": 824063914737953918,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[11]",
+                  "file_id": 1,
+                  "path_id": -3846684678131688657,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[12]",
+                  "file_id": 1,
+                  "path_id": -316788124715952729,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[13]",
+                  "file_id": 1,
+                  "path_id": -2041049026623238535,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[14]",
+                  "file_id": 1,
+                  "path_id": -6808342364429174448,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[15]",
+                  "file_id": 1,
+                  "path_id": -57212320844344423,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[16]",
+                  "file_id": 1,
+                  "path_id": 764415483539048571,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[17]",
+                  "file_id": 1,
+                  "path_id": 7265406244731581238,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[18]",
+                  "file_id": 1,
+                  "path_id": 4721739964328080350,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[19]",
+                  "file_id": 1,
+                  "path_id": -7388861345514620526,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[20]",
+                  "file_id": 1,
+                  "path_id": 2928768775077791534,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[21]",
+                  "file_id": 1,
+                  "path_id": -6219066089209345539,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[22]",
+                  "file_id": 1,
+                  "path_id": -366260212787968519,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[23]",
+                  "file_id": 1,
+                  "path_id": -8480089983974516995,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[24]",
+                  "file_id": 1,
+                  "path_id": 6290253928949716354,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[25]",
+                  "file_id": 1,
+                  "path_id": 402241137648172839,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[26]",
+                  "file_id": 1,
+                  "path_id": -3967466951196432013,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[27]",
+                  "file_id": 1,
+                  "path_id": -8042751685474346594,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "clips[28]",
+                  "file_id": 1,
+                  "path_id": 7679000650548557824,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[0]",
+                  "file_id": 1,
+                  "path_id": -2116956365944737498,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[1]",
+                  "file_id": 1,
+                  "path_id": -7436932311590146806,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[2]",
+                  "file_id": 1,
+                  "path_id": -2116956365944737498,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[3]",
+                  "file_id": 1,
+                  "path_id": -8436322138508643219,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[4]",
+                  "file_id": 1,
+                  "path_id": -993332360878875342,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[5]",
+                  "file_id": 1,
+                  "path_id": -1149748437967060790,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[6]",
+                  "file_id": 1,
+                  "path_id": 2512737106502528804,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[7]",
+                  "file_id": 1,
+                  "path_id": -7368199535354785418,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[8]",
+                  "file_id": 1,
+                  "path_id": 4489724509430174713,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[9]",
+                  "file_id": 1,
+                  "path_id": 7403293013810352519,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[10]",
+                  "file_id": 1,
+                  "path_id": 824063914737953918,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[11]",
+                  "file_id": 1,
+                  "path_id": -3846684678131688657,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[12]",
+                  "file_id": 1,
+                  "path_id": -316788124715952729,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[13]",
+                  "file_id": 1,
+                  "path_id": -2041049026623238535,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[14]",
+                  "file_id": 1,
+                  "path_id": -6808342364429174448,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[15]",
+                  "file_id": 1,
+                  "path_id": -2116956365944737498,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[16]",
+                  "file_id": 1,
+                  "path_id": -2116956365944737498,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[17]",
+                  "file_id": 1,
+                  "path_id": -8436322138508643219,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[18]",
+                  "file_id": 1,
+                  "path_id": -993332360878875342,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[19]",
+                  "file_id": 1,
+                  "path_id": -1149748437967060790,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[20]",
+                  "file_id": 1,
+                  "path_id": 2512737106502528804,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[21]",
+                  "file_id": 1,
+                  "path_id": -7368199535354785418,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[22]",
+                  "file_id": 1,
+                  "path_id": 4489724509430174713,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[23]",
+                  "file_id": 1,
+                  "path_id": 7403293013810352519,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[24]",
+                  "file_id": 1,
+                  "path_id": 824063914737953918,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[25]",
+                  "file_id": 1,
+                  "path_id": -3846684678131688657,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[26]",
+                  "file_id": 1,
+                  "path_id": -316788124715952729,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[27]",
+                  "file_id": 1,
+                  "path_id": -2041049026623238535,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                },
+                {
+                  "field": "endClips[28]",
+                  "file_id": 1,
+                  "path_id": -6808342364429174448,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                }
+              ],
+              "animation_events": [
+                {
+                  "animLen": 8.5,
+                  "events": []
+                },
+                {
+                  "animLen": 0.019999999552965164,
+                  "events": []
+                },
+                {
+                  "animLen": 5.982999801635742,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 2.9830000400543213,
+                  "events": []
+                },
+                {
+                  "animLen": 8.416999816894531,
+                  "events": []
+                },
+                {
+                  "animLen": 11.5,
+                  "events": []
+                },
+                {
+                  "animLen": 11.649999618530273,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1415546
+                    },
+                    {
+                      "timeStamp": 2.6670000553131104,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.833000183105469,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.7170000076293945,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.0,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.583000183105469,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.583000183105469,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 14.583000183105469,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1415506
+                    },
+                    {
+                      "timeStamp": 1.2999999523162842,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.382999897003174,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.767000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.166999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.666999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.399999618530273,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 13.5,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1456038
+                    },
+                    {
+                      "timeStamp": 1.0329999923706055,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 1.850000023841858,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.75,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.617000102996826,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.517000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.916999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.0,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.967000007629395,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.383000373840332,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.282999992370605,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 13.449999809265137,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 21.91699981689453,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1455908
+                    },
+                    {
+                      "timeStamp": 1.7000000476837158,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.566999912261963,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.449999809265137,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.833000183105469,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.633000373840332,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.916999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.333000183105469,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.532999992370605,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 18.16699981689453,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 21.132999420166016,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 21.867000579833984,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 28.66699981689453,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1415586
+                    },
+                    {
+                      "timeStamp": 2.5329999923706055,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.5329999923706055,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.25,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.800000190734863,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.350000381469727,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 13.166999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.5,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.666999816894531,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 17.399999618530273,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 20.049999237060547,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 23.649999618530273,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 25.649999618530273,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 27.25,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 28.5,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 29.91699981689453,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1456168
+                    },
+                    {
+                      "timeStamp": 1.899999976158142,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.5999999046325684,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.982999801635742,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.267000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.866999626159668,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.432999610900879,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.699999809265137,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 16.799999237060547,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 18.316999435424805,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 20.5,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 23.617000579833984,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 25.632999420166016,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 28.382999420166016,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 29.867000579833984,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 14.366999626159668,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1455718
+                    },
+                    {
+                      "timeStamp": 0.9169999957084656,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 2.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.6670000553131104,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.0329999923706055,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.666999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.482999801635742,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.050000190734863,
+                      "eventName": "done",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.366999626159668,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 13.666999816894531,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1455618
+                    },
+                    {
+                      "timeStamp": 0.8999999761581421,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 1.9830000400543213,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.5,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.933000087738037,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.0,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.850000381469727,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 13.416999816894531,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 12.833000183105469,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1455948
+                    },
+                    {
+                      "timeStamp": 6.583000183105469,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.800000190734863,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.333000183105469,
+                      "eventName": "done",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.833000183105469,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 14.166999816894531,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1456208
+                    },
+                    {
+                      "timeStamp": 7.767000198364258,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.25,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.083000183105469,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 10.75,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1415346
+                    },
+                    {
+                      "timeStamp": 2.3329999446868896,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.416999816894531,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.583000183105469,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.633000373840332,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 14.666999816894531,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -1455688
+                    },
+                    {
+                      "timeStamp": 2.75,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.666999816894531,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.083000183105469,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.366999626159668,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "path_id": 4224359102699708606,
+              "script": "Actor2DOffsetData",
+              "name": "avg1_103",
+              "references": [
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 390002313732553486,
+                  "external": null
+                }
+              ]
+            },
+            {
+              "path_id": 6997103758729267223,
+              "script": "CubismModel",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": 7892279010785536159,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 5966066910558021715,
+                  "external": null
+                },
+                {
+                  "field": "_moc",
+                  "file_id": 1,
+                  "path_id": -4235200863451094700,
+                  "external": "archive:/CAB-2885c351ffe6519409f27bd2699d0950/CAB-2885c351ffe6519409f27bd2699d0950"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/srv/StellaSora/Persistent_Store/AssetBundles/char_avg_2d_avg1_111.unity3d",
+      "sha256": "467523f6a3cf86338de33af751ce82e7bfe0b78391f00a2fe6ff137d127bf145",
+      "serialized_files": [
+        {
+          "cab": "CAB-1fceefbaf49d282c732fed623594b43a",
+          "externals": [
+            "archive:/CAB-a5c6f64b0f71c2418ea00a6209c13913/CAB-a5c6f64b0f71c2418ea00a6209c13913",
+            "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f",
+            "archive:/CAB-e5fc7a25e9a94a712de99f5b6bbb82a6/CAB-e5fc7a25e9a94a712de99f5b6bbb82a6",
+            "archive:/CAB-fb1f343b11b40156f929a5081f29a507/CAB-fb1f343b11b40156f929a5081f29a507"
+          ],
+          "components": [
+            {
+              "path_id": -4698457663233112808,
+              "script": "L2DAnimPlayer",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": 5245967808542270411,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 3210294023544953441,
+                  "external": null
+                },
+                {
+                  "field": "mc",
+                  "file_id": 0,
+                  "path_id": -3189950563025301799,
+                  "external": null
+                },
+                {
+                  "field": "clips[0]",
+                  "file_id": 2,
+                  "path_id": 4694180605620378531,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[1]",
+                  "file_id": 2,
+                  "path_id": -1205120882481438774,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[2]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[3]",
+                  "file_id": 2,
+                  "path_id": -1301623198573503616,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[4]",
+                  "file_id": 2,
+                  "path_id": -1444707854495277981,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[5]",
+                  "file_id": 2,
+                  "path_id": -8010758153042938225,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[6]",
+                  "file_id": 2,
+                  "path_id": -7831807007559212263,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[7]",
+                  "file_id": 2,
+                  "path_id": -3538345440945718972,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[8]",
+                  "file_id": 2,
+                  "path_id": 4776659124148893664,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[9]",
+                  "file_id": 2,
+                  "path_id": -3963828031525105573,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[0]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[1]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[2]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[3]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[4]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[5]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[6]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[7]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[8]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[9]",
+                  "file_id": 2,
+                  "path_id": -7625857569746101833,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                }
+              ],
+              "animation_events": [
+                {
+                  "animLen": 3.0,
+                  "events": []
+                },
+                {
+                  "animLen": 3.0,
+                  "events": []
+                },
+                {
+                  "animLen": 5.982999801635742,
+                  "events": []
+                },
+                {
+                  "animLen": 3.0,
+                  "events": []
+                },
+                {
+                  "animLen": 3.0,
+                  "events": []
+                },
+                {
+                  "animLen": 3.0,
+                  "events": []
+                },
+                {
+                  "animLen": 3.8329999446868896,
+                  "events": []
+                },
+                {
+                  "animLen": 4.0,
+                  "events": []
+                },
+                {
+                  "animLen": 3.0,
+                  "events": []
+                },
+                {
+                  "animLen": 1.75,
+                  "events": []
+                }
+              ]
+            },
+            {
+              "path_id": -4045240464078203231,
+              "script": "CubismModel",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": 5245967808542270411,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 5966066910558021715,
+                  "external": null
+                },
+                {
+                  "field": "_moc",
+                  "file_id": 2,
+                  "path_id": 5303639824776257948,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                }
+              ]
+            },
+            {
+              "path_id": 3896493080214149408,
+              "script": "L2DAnimPlayer",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": -1242287458175018365,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 3210294023544953441,
+                  "external": null
+                },
+                {
+                  "field": "mc",
+                  "file_id": 0,
+                  "path_id": -2766934548580893577,
+                  "external": null
+                },
+                {
+                  "field": "clips[0]",
+                  "file_id": 2,
+                  "path_id": 5303469661766402492,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[1]",
+                  "file_id": 2,
+                  "path_id": 8026138627625879411,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[2]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[3]",
+                  "file_id": 2,
+                  "path_id": -7521210316836810078,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[4]",
+                  "file_id": 2,
+                  "path_id": -8190047528542360157,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[5]",
+                  "file_id": 2,
+                  "path_id": -3079551074976889455,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[6]",
+                  "file_id": 2,
+                  "path_id": -5817785243616175290,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[7]",
+                  "file_id": 2,
+                  "path_id": 5376521961048877493,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[8]",
+                  "file_id": 2,
+                  "path_id": -3107836358538126927,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[9]",
+                  "file_id": 2,
+                  "path_id": 1424891167546080619,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[10]",
+                  "file_id": 2,
+                  "path_id": -3964301478197894476,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[11]",
+                  "file_id": 2,
+                  "path_id": -3053989203738123665,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[12]",
+                  "file_id": 2,
+                  "path_id": 9029325520293683876,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[13]",
+                  "file_id": 2,
+                  "path_id": 5797731708622178573,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[14]",
+                  "file_id": 2,
+                  "path_id": 4554979103777893673,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[15]",
+                  "file_id": 2,
+                  "path_id": -3205619914911923200,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[16]",
+                  "file_id": 2,
+                  "path_id": -6815168111562855900,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[17]",
+                  "file_id": 2,
+                  "path_id": -4529197856432592523,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[18]",
+                  "file_id": 2,
+                  "path_id": -1183602906967877886,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[19]",
+                  "file_id": 2,
+                  "path_id": 5510340393334656487,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[20]",
+                  "file_id": 2,
+                  "path_id": 2173667157881880828,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[21]",
+                  "file_id": 2,
+                  "path_id": 3598971616710404713,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "clips[22]",
+                  "file_id": 2,
+                  "path_id": 6745757331150386160,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[0]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[1]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[2]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[3]",
+                  "file_id": 2,
+                  "path_id": -7521210316836810078,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[4]",
+                  "file_id": 2,
+                  "path_id": -8190047528542360157,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[5]",
+                  "file_id": 2,
+                  "path_id": -3079551074976889455,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[6]",
+                  "file_id": 2,
+                  "path_id": -5817785243616175290,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[7]",
+                  "file_id": 2,
+                  "path_id": 5376521961048877493,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[8]",
+                  "file_id": 2,
+                  "path_id": -3107836358538126927,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[9]",
+                  "file_id": 2,
+                  "path_id": 1424891167546080619,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[10]",
+                  "file_id": 2,
+                  "path_id": -3964301478197894476,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[11]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[12]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[13]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[14]",
+                  "file_id": 2,
+                  "path_id": -66674542655734947,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[15]",
+                  "file_id": 2,
+                  "path_id": -7521210316836810078,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[16]",
+                  "file_id": 2,
+                  "path_id": -8190047528542360157,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[17]",
+                  "file_id": 2,
+                  "path_id": -3079551074976889455,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[18]",
+                  "file_id": 2,
+                  "path_id": -5817785243616175290,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[19]",
+                  "file_id": 2,
+                  "path_id": 5376521961048877493,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[20]",
+                  "file_id": 2,
+                  "path_id": -3107836358538126927,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[21]",
+                  "file_id": 2,
+                  "path_id": 1424891167546080619,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                },
+                {
+                  "field": "endClips[22]",
+                  "file_id": 2,
+                  "path_id": -3964301478197894476,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                }
+              ],
+              "animation_events": [
+                {
+                  "animLen": 2.0169999599456787,
+                  "events": []
+                },
+                {
+                  "animLen": 4.900000095367432,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 5.9670000076293945,
+                  "events": []
+                },
+                {
+                  "animLen": 8.717000007629395,
+                  "events": []
+                },
+                {
+                  "animLen": 8.083000183105469,
+                  "events": []
+                },
+                {
+                  "animLen": 8.717000007629395,
+                  "events": []
+                },
+                {
+                  "animLen": 8.083000183105469,
+                  "events": []
+                },
+                {
+                  "animLen": 12.0,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2071768
+                    },
+                    {
+                      "timeStamp": 0.44999998807907104,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 1.1670000553131104,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.300000190734863,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.132999897003174,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.449999809265137,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.767000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.883000373840332,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 15.416999816894531,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2071648
+                    },
+                    {
+                      "timeStamp": 1.2000000476837158,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.867000102996826,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.767000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.982999801635742,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.967000007629395,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.699999809265137,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.949999809265137,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 27.0,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2071728
+                    },
+                    {
+                      "timeStamp": 3.867000102996826,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.849999904632568,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.583000183105469,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.7170000076293945,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.5,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 13.682999610900879,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 17.017000198364258,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 17.549999237060547,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 18.91699981689453,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 22.049999237060547,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 24.617000579833984,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 26.367000579833984,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 29.267000198364258,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2092550
+                    },
+                    {
+                      "timeStamp": 1.4670000076293945,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.583000183105469,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 7.333000183105469,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.267000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.649999618530273,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.166999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.182999610900879,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 16.316999435424805,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 19.617000579833984,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 23.017000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 26.183000564575195,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 28.933000564575195,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 18.0,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2092510
+                    },
+                    {
+                      "timeStamp": 0.5669999718666077,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 1.3329999446868896,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 2.3499999046325684,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.017000198364258,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.400000095367432,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.149999618530273,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.166999816894531,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.067000389099121,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 13.932999610900879,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.350000381469727,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.032999992370605,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.583000183105469,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 16.5,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 31.33300018310547,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2071808
+                    },
+                    {
+                      "timeStamp": 2.316999912261963,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 4.767000198364258,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.25,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.550000190734863,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.416999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 13.25,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.017000198364258,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.583000183105469,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 20.433000564575195,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 23.232999801635742,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 25.08300018310547,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 28.183000564575195,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 31.183000564575195,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 27.41699981689453,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2092590
+                    },
+                    {
+                      "timeStamp": 1.25,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 3.9000000953674316,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.017000198364258,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 6.699999809265137,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.666999816894531,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 9.399999618530273,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.100000381469727,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 11.25,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.699999809265137,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.25,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 15.883000373840332,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 16.816999435424805,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 18.649999618530273,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 19.732999801635742,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 24.367000579833984,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 26.08300018310547,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                },
+                {
+                  "animLen": 30.0,
+                  "events": [
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 0.0,
+                      "eventName": "",
+                      "data": -2071608
+                    },
+                    {
+                      "timeStamp": 0.3499999940395355,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 2.200000047683716,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 2.6500000953674316,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 5.482999801635742,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 8.550000190734863,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 10.699999809265137,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.232999801635742,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 12.833000183105469,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 14.366999626159668,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 17.600000381469727,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 20.16699981689453,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 20.716999053955078,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 23.66699981689453,
+                      "eventName": "end",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 24.0,
+                      "eventName": "start",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 27.41699981689453,
+                      "eventName": "next",
+                      "data": 0
+                    },
+                    {
+                      "timeStamp": 29.700000762939453,
+                      "eventName": "done",
+                      "data": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "path_id": 3948170908116548058,
+              "script": "CubismModel",
+              "name": "",
+              "references": [
+                {
+                  "field": "m_GameObject",
+                  "file_id": 0,
+                  "path_id": -1242287458175018365,
+                  "external": null
+                },
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 5966066910558021715,
+                  "external": null
+                },
+                {
+                  "field": "_moc",
+                  "file_id": 2,
+                  "path_id": 2029719518126958692,
+                  "external": "archive:/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f/CAB-55413cd7fb3f2fc189ee31b0be5dcd4f"
+                }
+              ]
+            },
+            {
+              "path_id": 4173355260114316365,
+              "script": "Actor2DOffsetData",
+              "name": "avg1_111",
+              "references": [
+                {
+                  "field": "m_Script",
+                  "file_id": 0,
+                  "path_id": 390002313732553486,
+                  "external": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": "Component occurrence does not establish prefab ancestry; external pointers require CAB and path ID resolution. Animation behavior and rendering are not established."
+}

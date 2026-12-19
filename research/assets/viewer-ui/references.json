@@ -1,0 +1,857 @@
+{
+ "fonts": [
+  {
+   "dep": "font",
+   "path_id": -7246733466230957966,
+   "file_id": 5,
+   "uses": [
+    "Avg_3_Transition/AVProVideoGUI/canvas_group_a/----UI----/VideoSubtitles/tmpSubtitles [TextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/rubyTMP_ContentElement [RubyTextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/imgTalkNameBg/txtName_Talk [TextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/rubyTmp_Talk_backup [RubyTextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/sv_Talk/Viewport/Content/rubyTmp_Talk [RubyTextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/rubyTmp_SayThink_backup [RubyTextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/sv_SayThink/Viewport/Content/rubyTmp_SayThink [RubyTextMeshProUGUI.m_fontAsset]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/imgTalkNameBg_1L/txtName_Dialog_1L [TextMeshProUGUI.m_fontAsset]"
+   ],
+   "use_count": 145,
+   "object_type": "MonoBehaviour",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf.asset",
+   "name": "MiSans-Semibold SDF",
+   "m_FaceInfo": "<UnknownObject<FaceInfo> m_FaceIndex=0, m_FamilyName='MiSans', m_StyleName='Semibold', m_PointSize=54, m_Scale=1.0, m_UnitsPerEM=1000, m_LineHeight=71.60400390625, m_AscentLine=56.375999450683594, m_CapLine=43.0, m_MeanLine=31.0, m_Baseline=0.0, m_DescentLine=-15.227999687194824, m_SuperscriptOffset=56.375999450683594, m_SuperscriptSize=0.5, m_SubscriptOffset=-15.227999687194824, m_SubscriptSize=0.5, m_UnderlineOffset=-5.400000095367432, m_UnderlineThickness=2.700000047683716, m_StrikethroughOff"
+  },
+  {
+   "dep": "font",
+   "path_id": 5800294992901513155,
+   "file_id": 5,
+   "uses": [
+    "Avg_3_Transition/goWordTrans/Pcontrol/L/imgdb/tmpWordTrans_L [TextMeshProUGUI.m_fontAsset]",
+    "Avg_3_Transition/goWordTrans/Pcontrol/R/imgdb/tmpWordTrans_R [TextMeshProUGUI.m_fontAsset]",
+    "Avg_5_Phone/----main_role----/db_avg_phonethink/rtmp_os [RubyTextMeshProUGUI.m_fontAsset]"
+   ],
+   "use_count": 3,
+   "object_type": "MonoBehaviour",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-bold sdf.asset",
+   "name": "MiSans-Bold SDF",
+   "m_FaceInfo": "<UnknownObject<FaceInfo> m_FaceIndex=0, m_FamilyName='MiSans', m_StyleName='Bold', m_PointSize=70, m_Scale=1.0, m_UnitsPerEM=1000, m_LineHeight=92.81999969482422, m_AscentLine=73.08000183105469, m_CapLine=56.0, m_MeanLine=41.0, m_Baseline=0.0, m_DescentLine=-19.739999771118164, m_SuperscriptOffset=73.08000183105469, m_SuperscriptSize=0.5, m_SubscriptOffset=-19.739999771118164, m_SubscriptSize=0.5, m_UnderlineOffset=-7.0, m_UnderlineThickness=3.5, m_StrikethroughOffset=16.399999618530273, m_Strik"
+  }
+ ],
+ "materials": [
+  {
+   "dep": "font",
+   "path_id": -1565847525668807038,
+   "file_id": 5,
+   "uses": [
+    "Avg_3_Transition/goWordTrans/Pcontrol/L/imgdb/tmpWordTrans_L [TextMeshProUGUI.m_sharedMaterial]",
+    "Avg_3_Transition/goWordTrans/Pcontrol/R/imgdb/tmpWordTrans_R [TextMeshProUGUI.m_sharedMaterial]",
+    "Avg_5_Phone/----main_role----/db_avg_phonethink/rtmp_os [RubyTextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 3,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-bold sdf.asset",
+   "name": "MiSans-Bold SDF Material",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": 3039605131867672570
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "font",
+   "path_id": -6254392890090397652,
+   "file_id": 5,
+   "uses": [
+    "Avg_4_Talk/rubyTMP_ContentElement [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/imgTalkNameBg/txtName_Talk [TextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/rubyTmp_Talk_backup [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/sv_Talk/Viewport/Content/rubyTmp_Talk [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/rubyTmp_SayThink_backup [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/sv_SayThink/Viewport/Content/rubyTmp_SayThink [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/imgTalkNameBg_1L/txtName_Dialog_1L [TextMeshProUGUI.m_sharedMaterial]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/rubyTmp_1L_backup [RubyTextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 133,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf.asset",
+   "name": "MiSans-Semibold Atlas Material",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": -582846149257212533
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "font",
+   "path_id": -658780629045612072,
+   "file_id": 5,
+   "uses": [
+    "Avg_7_MajorChoice/----card----/A/Choice_1/goDefault_1/tmpTitle_1 [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_7_MajorChoice/----card----/A/Choice_1/goDefault_1/goMatch_1/tmpMatch_1 [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_7_MajorChoice/----card----/B/Choice_1/goDefault_1/tmpTitle_1 [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_7_MajorChoice/----card----/B/Choice_1/goDefault_1/goMatch_1/tmpMatch_1 [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_7_MajorChoice/----card----/C/Choice_1/goDefault_1/tmpTitle_1 [RubyTextMeshProUGUI.m_sharedMaterial]",
+    "Avg_7_MajorChoice/----card----/C/Choice_1/goDefault_1/goMatch_1/tmpMatch_1 [RubyTextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 6,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf_b.mat",
+   "name": "MiSans-Semibold SDF_b",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": -9155214179205432183
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "font",
+   "path_id": -7949835094283431139,
+   "file_id": 5,
+   "uses": [
+    "Avg_3_Transition/AVProVideoGUI/canvas_group_a/----UI----/VideoSubtitles/tmpSubtitles [TextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 1,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf_k.mat",
+   "name": "MiSans-Semibold SDF_k",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": -9155214179205432183
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "font",
+   "path_id": -8478798007009817622,
+   "file_id": 5,
+   "uses": [
+    "Avg_6_Menu/----NewCharIntro----/animUI/tmpRoleName [TextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 1,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf_a.mat",
+   "name": "MiSans-Semibold SDF_a",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": -9155214179205432183
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "font",
+   "path_id": 1794734544397856185,
+   "file_id": 5,
+   "uses": [
+    "Avg_6_Menu/----SafeAreaRoot----/ActionBar/goAction/txtAction [TextMeshProUGUI.m_sharedMaterial]",
+    "Avg_8_Log/goWindow/goContent/ActionBar/goAction/txtAction [TextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 2,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf_ah.mat",
+   "name": "MiSans-Semibold SDF_ah",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": -9155214179205432183
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "font",
+   "path_id": 9054354996123004259,
+   "file_id": 5,
+   "uses": [
+    "Avg_6_Menu/----Intro----/t_window/imgTitleMask/txtWindowTitle [TextMeshProUGUI.m_sharedMaterial]",
+    "Avg_8_Log/goWindow/imgTitleMask/txtWindowTitle [TextMeshProUGUI.m_sharedMaterial]"
+   ],
+   "use_count": 2,
+   "object_type": "Material",
+   "container": "assets/assetbundles/fonts/cn/sdf/misans-semibold sdf_w.mat",
+   "name": "MiSans-Semibold SDF_w",
+   "shader_ptr": {
+    "file_id": 1,
+    "path_id": -9155214179205432183
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 4039424400793851350,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3/imgbg/imgbg_1 [Image.m_Material]"
+   ],
+   "use_count": 1,
+   "object_type": "Material",
+   "container": "assets/assetbundles/ui/avg/fx/materials/fx_avg_7_personalitychoice_personality.mat",
+   "name": "fx_Avg_7_PersonalityChoice_personality",
+   "shader_ptr": {
+    "file_id": 3,
+    "path_id": 3787728543560883539
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 7116862925127449125,
+   "file_id": 0,
+   "uses": [
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/--Head_Mask-- [Image.m_Material]"
+   ],
+   "use_count": 1,
+   "object_type": "Material",
+   "container": "assets/assetbundles/ui/avg/fx/materials/fx_db_avg_head_mask.mat",
+   "name": "fx_db_avg_Head_Mask",
+   "shader_ptr": {
+    "file_id": 3,
+    "path_id": 1372875641962628117
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 755806772120904746,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_6/Halo_1 [Image.m_Material]",
+    "Avg_3_Transition/AvgTrans_6/Halo_2 [Image.m_Material]",
+    "Avg_3_Transition/AvgTrans_6/Halo_3 [Image.m_Material]",
+    "Avg_3_Transition/AvgTrans_6/Halo_4 [Image.m_Material]",
+    "Avg_3_Transition/AvgTrans_6/Halo_5 [Image.m_Material]",
+    "Avg_3_Transition/AvgTrans_6/Halo_6 [Image.m_Material]"
+   ],
+   "use_count": 6,
+   "object_type": "Material",
+   "container": "assets/assetbundles/ui/avg/animtrans/materials/fx_avg_style_6_ring.mat",
+   "name": "fx_avg_style_6_ring",
+   "shader_ptr": {
+    "file_id": 3,
+    "path_id": -628404964824674071
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 8148869598011112051,
+   "file_id": 0,
+   "uses": [
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/imgCotentBG [Image.m_Material]"
+   ],
+   "use_count": 1,
+   "object_type": "Material",
+   "container": "assets/assetbundles/ui/avg/fx/materials/fx_db_avg_chat_white.mat",
+   "name": "fx_db_avg_chat_white",
+   "shader_ptr": {
+    "file_id": 3,
+    "path_id": 1372875641962628117
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": -2060254959314078010,
+   "file_id": 4,
+   "uses": [
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/imgTalkNameBg [Image.m_Material]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/imgTalkNameBg_1L [Image.m_Material]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1R----/imgTalkNameBg_1R [Image.m_Material]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_2L----/imgTalkNameBg_2L [Image.m_Material]",
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_2R----/imgTalkNameBg_2R [Image.m_Material]"
+   ],
+   "use_count": 5,
+   "object_type": "Material",
+   "container": "assets/assetbundles/ui/commonex/fx/materials/common_avgtalknamebg.mat",
+   "name": "Common_AvgTalkNameBg",
+   "shader_ptr": {
+    "file_id": 4,
+    "path_id": -7250785370026553716
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": -5051984814580497665,
+   "file_id": 4,
+   "uses": [
+    "Avg_0_Stage/----StageRoot----/Stage_1/anim_1/mask/shake_1/rt/rawImg_1 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_1/anim_1/mask/shake_1/rtHeartBeat/rawImgHeartBeat_1 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_2/anim_2/mask/anchor/shake_2/rt/rawImg_2 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_2/anim_2/mask/anchor/shake_2/rtHeartBeat/rawImgHeartBeat_2 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_3/anim_3/mask/anchor/shake_3/rt/rawImg_3 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_3/anim_3/mask/anchor/shake_3/rtHeartBeat/rawImgHeartBeat_3 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_4/anim_4/mask/anchor/shake_4/rt/rawImg_4 [RawImage.m_Material]",
+    "Avg_0_Stage/----StageRoot----/Stage_4/anim_4/mask/anchor/shake_4/rtHeartBeat/rawImgHeartBeat_4 [RawImage.m_Material]"
+   ],
+   "use_count": 14,
+   "object_type": "Material",
+   "container": "assets/assetbundles/ui/commonex/template/materials/offscene_rawimage_notransparent_mat.mat",
+   "name": "OffScene_RawImage_NoTransparent_Mat",
+   "shader_ptr": {
+    "file_id": 4,
+    "path_id": -2863990311681862950
+   },
+   "shader_dep": "shader",
+   "shader_name": ""
+  }
+ ],
+ "animator_controllers": [
+  {
+   "dep": "ui_avg",
+   "path_id": -1077918862796932070,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_MajorChoice/----card----/A/Choice_1 [Animator.m_Controller]",
+    "Avg_7_MajorChoice/----card----/B/Choice_1 [Animator.m_Controller]",
+    "Avg_7_MajorChoice/----card----/C/Choice_1 [Animator.m_Controller]",
+    "Avg_7_MajorChoice/----card----/D/Choice_1 [Animator.m_Controller]",
+    "Avg_7_PersonalityChoice/----card----/A/Choice_1 [Animator.m_Controller]",
+    "Avg_7_PersonalityChoice/----card----/B/Choice_1 [Animator.m_Controller]",
+    "Avg_7_PersonalityChoice/----card----/C/Choice_1 [Animator.m_Controller]"
+   ],
+   "use_count": 7,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acmajorchoice_card.controller",
+   "name": "acMajorChoice_Card"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -1757562823020006000,
+   "file_id": 0,
+   "uses": [
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/avg_5_phone_title.controller",
+   "name": "avg_5_phone_title"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -1869926082218588112,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_MajorChoice/----tips---- [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/animmajorchoice_title.controller",
+   "name": "animMajorChoice_Title"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -2054765352018124229,
+   "file_id": 0,
+   "uses": [
+    "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_4/rtFrameOffset/rtFramePos [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/char_head_framert_frameposl.controller",
+   "name": "char_head_framert_FramePosL"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -2252629739378823537,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_4 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_4.controller",
+   "name": "style_4"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -271009692374317785,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_5 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_5.controller",
+   "name": "style_5"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -2866655345441584142,
+   "file_id": 0,
+   "uses": [
+    "Avg_0_Stage/----StageRoot----/Stage_1/anim_1 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_2/anim_2 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_3/anim_3 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_4/anim_4 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_5/anim_5 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_6/anim_6 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_7/anim_7 [Animator.m_Controller]"
+   ],
+   "use_count": 7,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acstageinout.controller",
+   "name": "acStageInOut"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -3401659918108563659,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_2 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_2.controller",
+   "name": "style_2"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -3533503126191268500,
+   "file_id": 0,
+   "uses": [
+    "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_1/rtFrameOffset/rtFramePos [Animator.m_Controller]",
+    "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_2/rtFrameOffset/rtFramePos [Animator.m_Controller]",
+    "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_3/rtFrameOffset/rtFramePos [Animator.m_Controller]"
+   ],
+   "use_count": 3,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/char_head_framert_framepos.controller",
+   "name": "char_head_framert_FramePos"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -3630596057471507787,
+   "file_id": 0,
+   "uses": [
+    "Avg_6_Menu/----NewCharIntro---- [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acnewcharintro.controller",
+   "name": "acNewCharIntro"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -3978209623525489243,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_Choice/----main_role_choice---- [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acchoicemainrole.controller",
+   "name": "acChoiceMainRole"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -4979277599692889325,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_MajorChoice/----bg_role---- [Animator.m_Controller]",
+    "Avg_7_PersonalityChoice/----bg_role---- [Animator.m_Controller]"
+   ],
+   "use_count": 2,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acmajorchoice_bg.controller",
+   "name": "acMajorChoice_Bg"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -5449538087853429825,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_3 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_3.controller",
+   "name": "style_3"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -6159758930766990327,
+   "file_id": 0,
+   "uses": [
+    "Avg_2_CHAR/t_char/t_instance/shake [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/charanim/ac_char.controller",
+   "name": "ac_Char"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -772809057119130378,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_6 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_6.controller",
+   "name": "style_6"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -8263645311005515509,
+   "file_id": 0,
+   "uses": [
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgChatBg [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemLeft/imgChatBg [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemRight/imgChatBg [Animator.m_Controller]"
+   ],
+   "use_count": 3,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/select_wait.controller",
+   "name": "Select_wait"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -8452513294697651622,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/personality_2.controller",
+   "name": "personality_2"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -8483407027144749452,
+   "file_id": 0,
+   "uses": [
+    "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_5/rtFrameOffset/rtFramePos [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/char_head_framert_frameposr.controller",
+   "name": "char_head_framert_FramePosR"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": -8948757309494436464,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/t_personality_1 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/personality_1.controller",
+   "name": "personality_1"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 1496208900683419192,
+   "file_id": 0,
+   "uses": [
+    "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink---- [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/contentbg_switch.controller",
+   "name": "ContentBg_Switch"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 4011893133452425582,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/goWordTrans [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/wordtrans.controller",
+   "name": "wordTrans"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 4527185939648859188,
+   "file_id": 0,
+   "uses": [
+    "Avg_5_Phone/rtImgMsgDetail [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acphoneimagemsg.controller",
+   "name": "acPhoneImageMsg"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 4550705282041690912,
+   "file_id": 0,
+   "uses": [
+    "Avg_5_Phone/----main_role---- [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acphonethinking.controller",
+   "name": "acPhoneThinking"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 5484199917557841118,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/personality_3.controller",
+   "name": "personality_3"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 5635734935114522035,
+   "file_id": 0,
+   "uses": [
+    "Avg_6_Menu/----SafeAreaRoot----/----TimeHeading---- [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/menu_time.controller",
+   "name": "Menu_Time"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 6041188627948002867,
+   "file_id": 0,
+   "uses": [
+    "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/imgbgRoot [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/personality_2_imgbg.controller",
+   "name": "personality_2_imgbg"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 74698322308833538,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_3/Car [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_car.controller",
+   "name": "style_car"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 7554107553577011653,
+   "file_id": 0,
+   "uses": [
+    "Avg_3_Transition/AvgTrans_1 [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animtrans/anim/style_1.controller",
+   "name": "style_1"
+  },
+  {
+   "dep": "ui_avg",
+   "path_id": 7913735306369449619,
+   "file_id": 0,
+   "uses": [
+    "Avg_0_Stage/----StageRoot----/Stage_1/anim_1/mask/shake_1 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_2/anim_2/mask/anchor/shake_2 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_3/anim_3/mask/anchor/shake_3 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_4/anim_4/mask/anchor/shake_4 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_5/anim_5/mask/anchor/shake_5 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_6/anim_6/mask/anchor/shake_6 [Animator.m_Controller]",
+    "Avg_0_Stage/----StageRoot----/Stage_7/anim_7/mask/anchor/shake_7 [Animator.m_Controller]"
+   ],
+   "use_count": 7,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/avg/animations/acstageheartbeat.controller",
+   "name": "acStageHeartBeat"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": -3368356143101329387,
+   "file_id": 4,
+   "uses": [
+    "Avg_4_Talk/rtWaiting_White/goWaitingAnim_White [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/acwaiting_white.controller",
+   "name": "acWaiting_White"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": -5736521738690596331,
+   "file_id": 4,
+   "uses": [
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection1/btnSelection/AnimRoot/goSelect/imgSelect [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection2/btnSelection/AnimRoot/goSelect/imgSelect [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection3/btnSelection/AnimRoot/goSelect/imgSelect [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection1/btnSelection/AnimRoot/goSelect/imgSelect [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection2/btnSelection/AnimRoot/goSelect/imgSelect [Animator.m_Controller]",
+    "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection3/btnSelection/AnimRoot/goSelect/imgSelect [Animator.m_Controller]",
+    "Avg_7_Choice/----root----/--M--/rubyTmp_Layout_M_1/anim_root_M_1/goSelect_M_1/imgSelect [Animator.m_Controller]",
+    "Avg_7_Choice/----root----/--M--/rubyTmp_Layout_M_2/anim_root_M_2/goSelect_M_2/imgSelect [Animator.m_Controller]"
+   ],
+   "use_count": 18,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/common_selectarrow.controller",
+   "name": "common_selectarrow"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": -7838353002109182997,
+   "file_id": 4,
+   "uses": [
+    "Avg_5_Phone/rtImgMsgDetail/t_fullscreen_blur_blue [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/t_fullscreen_blur_01.controller",
+   "name": "t_fullscreen_blur_01"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": 2111112499222164273,
+   "file_id": 4,
+   "uses": [
+    "Avg_6_Menu/----Intro----/t_window/btnConfirm2/AnimRoot/goCoin [Animator.m_Controller]",
+    "Avg_8_Log/goWindow/btnConfirm1/AnimRoot/goCoin [Animator.m_Controller]",
+    "Avg_8_Log/goWindow/btnConfirm2/AnimRoot/goCoin [Animator.m_Controller]"
+   ],
+   "use_count": 3,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/common_powerbubble.controller",
+   "name": "common_powerbubble"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": 3916725782311684106,
+   "file_id": 4,
+   "uses": [
+    "Avg_4_Talk/rtWaiting/goWaitingAnim [Animator.m_Controller]"
+   ],
+   "use_count": 1,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/acwaiting.controller",
+   "name": "acWaiting"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": 4926133531871596952,
+   "file_id": 4,
+   "uses": [
+    "Avg_7_MajorChoice/----card----/btnConfirm/AnimRoot [Animator.m_Controller]",
+    "Avg_7_PersonalityChoice/----card----/btnConfirm/AnimRoot [Animator.m_Controller]"
+   ],
+   "use_count": 2,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/btnconfirm.controller",
+   "name": "btnConfirm"
+  },
+  {
+   "dep": "ui_commonex",
+   "path_id": 5109912414407299254,
+   "file_id": 4,
+   "uses": [
+    "Avg_6_Menu/----Intro----/t_window [Animator.m_Controller]",
+    "Avg_8_Log/goWindow [Animator.m_Controller]"
+   ],
+   "use_count": 2,
+   "object_type": "AnimatorController",
+   "container": "assets/assetbundles/ui/commonex/anim/t_window_04.controller",
+   "name": "t_window_04"
+  }
+ ],
+ "rawimage_textures": [],
+ "externals_ui_avg": {
+  "1": "CAB-a5c6f64b0f71c2418ea00a6209c13913",
+  "2": "unity default resources",
+  "3": "CAB-e5fc7a25e9a94a712de99f5b6bbb82a6",
+  "4": "CAB-ff6839bdaa0a08f6894d50a977c8fe86",
+  "5": "CAB-f874315c3b89a64dd6e39e5d4f0305e5",
+  "6": "CAB-7e74fa5eb9aaddb2d3cf824138442f6d",
+  "7": "CAB-b8d650867f587a966ebe3722ddb2fee8",
+  "8": "CAB-d5ae2b5aa3edc0f73b4bb6b1ae125a53",
+  "9": "CAB-ed6747d08718f8018ecb8bb243c91696",
+  "10": "CAB-14b2cbe92963c04aad356e6c5aaa3146",
+  "11": "CAB-a7b1a7633f9f4628d9c9b18a09df7f93",
+  "12": "CAB-0be8465b40467e31b9ace90ecfe08541",
+  "13": "unity_builtin_extra",
+  "14": "CAB-0fbc03dabf3ed0d709393703c7f00c5f",
+  "15": "CAB-aaa9a9a9fc12bf220952d253324b113f",
+  "16": "CAB-f9902e3b37d51f8f40cbf5d060d6514d",
+  "17": "CAB-13f88114405f16196d25150d3c1b5d23",
+  "18": "CAB-f10befe568a4b8a859c4f1da152fa907",
+  "19": "CAB-04d09a330512408aec87031b663839b7",
+  "20": "CAB-3576a5b270df005061d7be4062252fcf",
+  "21": "CAB-898e382604d2f2b5107b9578f5819c7e",
+  "22": "CAB-eddbfcb2d321e89cda15ab287ad86fa1"
+ },
+ "cab_to_dep": {
+  "CAB-d5ae2b5aa3edc0f73b4bb6b1ae125a53": "audio",
+  "CAB-f10befe568a4b8a859c4f1da152fa907": "char_avg_2d_avg1_103",
+  "CAB-f10befe568a4b8a859c4f1da152fa907.resS": "char_avg_2d_avg1_103",
+  "CAB-f874315c3b89a64dd6e39e5d4f0305e5": "font",
+  "CAB-f874315c3b89a64dd6e39e5d4f0305e5.resS": "font",
+  "CAB-a5c6f64b0f71c2418ea00a6209c13913": "global",
+  "CAB-a5c6f64b0f71c2418ea00a6209c13913.resS": "global",
+  "CAB-0be8465b40467e31b9ace90ecfe08541": "icon-0",
+  "CAB-0be8465b40467e31b9ace90ecfe08541.resS": "icon-0",
+  "CAB-eddbfcb2d321e89cda15ab287ad86fa1": "icon-2",
+  "CAB-eddbfcb2d321e89cda15ab287ad86fa1.resS": "icon-2",
+  "CAB-13f88114405f16196d25150d3c1b5d23": "icon-7",
+  "CAB-13f88114405f16196d25150d3c1b5d23.resS": "icon-7",
+  "CAB-aaa9a9a9fc12bf220952d253324b113f": "icon-9",
+  "CAB-aaa9a9a9fc12bf220952d253324b113f.resS": "icon-9",
+  "CAB-ed6747d08718f8018ecb8bb243c91696": "icon-a",
+  "CAB-ed6747d08718f8018ecb8bb243c91696.resS": "icon-a",
+  "CAB-a7b1a7633f9f4628d9c9b18a09df7f93": "icon-b",
+  "CAB-a7b1a7633f9f4628d9c9b18a09df7f93.resS": "icon-b",
+  "CAB-0fbc03dabf3ed0d709393703c7f00c5f": "icon-e",
+  "CAB-0fbc03dabf3ed0d709393703c7f00c5f.resS": "icon-e",
+  "CAB-14b2cbe92963c04aad356e6c5aaa3146": "icon-f",
+  "CAB-14b2cbe92963c04aad356e6c5aaa3146.resS": "icon-f",
+  "CAB-e5fc7a25e9a94a712de99f5b6bbb82a6": "shader",
+  "CAB-b8d650867f587a966ebe3722ddb2fee8": "ui_big_sprites",
+  "CAB-b8d650867f587a966ebe3722ddb2fee8.resS": "ui_big_sprites",
+  "CAB-ff6839bdaa0a08f6894d50a977c8fe86": "ui_commonex",
+  "CAB-ff6839bdaa0a08f6894d50a977c8fe86.resS": "ui_commonex",
+  "CAB-898e382604d2f2b5107b9578f5819c7e": "ui_mainlineex",
+  "CAB-898e382604d2f2b5107b9578f5819c7e.resS": "ui_mainlineex",
+  "CAB-1ba4d8d5cb2de8ff1a85b33f4cfda4e3": "ui_soldier",
+  "CAB-1ba4d8d5cb2de8ff1a85b33f4cfda4e3.resS": "ui_soldier"
+ },
+ "dependencies": [
+  "audio",
+  "char_avg_2d_avg1_103",
+  "font",
+  "global",
+  "icon-0",
+  "icon-0__strip__assets",
+  "icon-2",
+  "icon-7",
+  "icon-9",
+  "icon-a",
+  "icon-a__strip__assets",
+  "icon-b",
+  "icon-d__strip__assets",
+  "icon-e",
+  "icon-f",
+  "shader",
+  "ui_avgbubble",
+  "ui_big_sprites",
+  "ui_commonex",
+  "ui_mainlineex",
+  "ui_soldier"
+ ]
+}

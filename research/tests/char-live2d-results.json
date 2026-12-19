@@ -1,0 +1,333 @@
+{
+  "schema": "char-live2d-source-probe-v1",
+  "source": "Lua/Game/UI/Avg/Avg_2_L2DCtrl.lua",
+  "source_sha256": "bce5c8613c5898f148502d67401afc0a6a7c431286f3ab4c863ebfcd54bd5634",
+  "lua_version": "Lua 5.5",
+  "limitations": "Unity objects, offsets, cameras, tweens, timers and emoji implementation are stubs; no real animation or game rendering is exercised. Synthetic design dimensions and offset values.",
+  "cases": [
+    {
+      "case": "amber_enter_no_wait",
+      "params": [
+        "avg1_103",
+        1,
+        "none",
+        "",
+        0
+      ],
+      "return_duration": 0,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.prefab"
+        },
+        {
+          "kind": "animation",
+          "a": "idle",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.asset"
+        },
+        {
+          "kind": "pose",
+          "a": "a"
+        },
+        {
+          "kind": "offset",
+          "a": "AvgST",
+          "b": 1,
+          "c": true
+        },
+        {
+          "kind": "move",
+          "a": -5.4,
+          "b": 0.75
+        },
+        {
+          "kind": "ease",
+          "a": "OutQuint"
+        }
+      ]
+    },
+    {
+      "case": "iris_enter_wait",
+      "params": [
+        "avg1_111",
+        5,
+        "none",
+        "",
+        1
+      ],
+      "return_duration": 0.75,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_111/avg1_111.prefab"
+        },
+        {
+          "kind": "animation",
+          "a": "idle",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_111/avg1_111.asset"
+        },
+        {
+          "kind": "pose",
+          "a": "a"
+        },
+        {
+          "kind": "offset",
+          "a": "AvgST",
+          "b": 1,
+          "c": true
+        },
+        {
+          "kind": "move",
+          "a": 5.4,
+          "b": 0.75
+        },
+        {
+          "kind": "ease",
+          "a": "OutQuint"
+        }
+      ]
+    },
+    {
+      "case": "amber_animation",
+      "params": [
+        "avg1_103",
+        0,
+        "none",
+        "presents_a",
+        0
+      ],
+      "return_duration": 0,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "animation",
+          "a": "presents_a",
+          "b": false,
+          "c": true
+        },
+        {
+          "kind": "emoji",
+          "a": "avg1_103",
+          "b": "none",
+          "c": true
+        }
+      ]
+    },
+    {
+      "case": "iris_emoji",
+      "params": [
+        "avg1_111",
+        0,
+        "avg_emoji_exclamation",
+        "",
+        0
+      ],
+      "return_duration": 0,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "emoji",
+          "a": "avg1_111",
+          "b": "avg_emoji_exclamation",
+          "c": true
+        }
+      ]
+    },
+    {
+      "case": "amber_exit_no_wait",
+      "params": [
+        "avg1_103",
+        2,
+        "none",
+        "",
+        0
+      ],
+      "return_duration": 0,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "pose",
+          "a": "a"
+        },
+        {
+          "kind": "offset",
+          "a": "AvgST",
+          "b": 1,
+          "c": true
+        },
+        {
+          "kind": "move",
+          "a": -16.2,
+          "b": 0.75
+        },
+        {
+          "kind": "ease",
+          "a": "InQuint"
+        },
+        {
+          "kind": "timer",
+          "a": 0.75
+        }
+      ]
+    },
+    {
+      "case": "missing_prefab",
+      "params": [
+        "avg1_103",
+        1,
+        "none",
+        "",
+        1
+      ],
+      "return_duration": -1,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.prefab"
+        },
+        {
+          "kind": "error",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.prefab"
+        }
+      ]
+    },
+    {
+      "case": "missing_offset",
+      "params": [
+        "avg1_103",
+        1,
+        "none",
+        "",
+        1
+      ],
+      "return_duration": -1,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.prefab"
+        },
+        {
+          "kind": "animation",
+          "a": "idle",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.asset"
+        },
+        {
+          "kind": "error",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.asset"
+        }
+      ]
+    },
+    {
+      "case": "fractional_editor_duration",
+      "params": [
+        "avg1_103",
+        3,
+        "none",
+        "",
+        0.125
+      ],
+      "return_duration": 0.75,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.prefab"
+        },
+        {
+          "kind": "animation",
+          "a": "idle",
+          "b": true
+        },
+        {
+          "kind": "load",
+          "a": "Actor2D/CharacterAvg/avg1_103/avg1_103.asset"
+        },
+        {
+          "kind": "pose",
+          "a": "a"
+        },
+        {
+          "kind": "offset",
+          "a": "AvgST",
+          "b": 1,
+          "c": true
+        },
+        {
+          "kind": "move",
+          "a": 0.0,
+          "b": 0.75
+        },
+        {
+          "kind": "ease",
+          "a": "OutQuint"
+        }
+      ]
+    },
+    {
+      "case": "absent_actor_update",
+      "params": [
+        "avg1_103",
+        0,
+        "none",
+        "presents_a",
+        1
+      ],
+      "return_duration": 0.75,
+      "events": [
+        {
+          "kind": "event",
+          "a": "reset",
+          "b": true
+        }
+      ]
+    }
+  ]
+}

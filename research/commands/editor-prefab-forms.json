@@ -1,0 +1,4147 @@
+{
+  "schema": "editor-prefab-reconciliation-v1",
+  "hierarchy_sha256": "76922707f57f06a90572351369f161dd55b7b471f11950cf6110b6b8ba3a3c2d",
+  "catalog_sha256": "fd511b78ff7b76ec9450fc58410e86bb09e073ebff8e3813a0af9cfc02ed62eb",
+  "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+  "asset": "assets/assetbundles/ui/avg/editor/avgeditorui.prefab",
+  "forms": [
+    {
+      "grid": "command_config",
+      "name": "imgGridColor",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/imgGridColor",
+      "has_parse_component": false,
+      "controls": [],
+      "in_source_catalog": false
+    },
+    {
+      "grid": "command_config",
+      "name": "togSelected",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/togSelected",
+      "has_parse_component": false,
+      "controls": [
+        {
+          "path": "/togSelected",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": false
+    },
+    {
+      "grid": "command_config",
+      "name": "txtIdx",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/txtIdx",
+      "has_parse_component": false,
+      "controls": [],
+      "in_source_catalog": false
+    },
+    {
+      "grid": "command_config",
+      "name": "SetBg",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBg",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetBg/stage_bgfg/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/stage_bgfg/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/stage_bgfg/dd_bg_fg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/stage_bgfg/dd_bg_fg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/input_BgResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBg/input_BgResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/input_BgEftResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBg/input_BgEftResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/dd_KeyName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/dd_KeyName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBg/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CtrlBg",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlBg",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_bg_fg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_bg_fg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/pivot/input_PivotX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/pivot/input_PivotY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/scale_gray/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/scale_gray/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/alpha_brightness/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/alpha_brightness/input_Brightness",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/blur_rotate/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/blur_rotate/input_Rotate",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetStage",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetStage",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetStage/dd_SplitType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetStage/dd_SplitType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetStage/dd_InOut",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetStage/dd_InOut/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetStage/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetStage/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetStage/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetStage/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CtrlStage",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlStage",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlStage/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlStage/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlStage/pivot/input_PivotX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/pivot/input_PivotY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/scale_gray/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/scale_gray/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/brightness_blur/input_Brightness",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/brightness_blur/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlStage/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetFx",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFx",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetFx/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFx/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/input_FxResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/input_FxResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_Create",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_Create/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_BackOrFront",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_BackOrFront/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/input_Rotate",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/tog_EnablePP",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPP",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPP",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPP/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPP/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPP/dd_Enable",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPP/dd_Enable/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPPGlobal",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPPGlobal",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPPGlobal/dd_Enable",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPPGlobal/dd_Enable/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetHeartBeat",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetHeartBeat",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetHeartBeat/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetHeartBeat/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetHeartBeat/pivot/input_PivotX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetHeartBeat/pivot/input_PivotY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetHeartBeat/input_Duration",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetFrontObj",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFrontObj",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetFrontObj/create_mask/dd_Create",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFrontObj/create_mask/dd_Create/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFrontObj/create_mask/dd_Mask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFrontObj/create_mask/dd_Mask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFrontObj/input_ResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetFilm",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetFilm",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetFilm/dd_InOut",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFilm/dd_InOut/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFilm/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFilm/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFilm/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFilm/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetTrans",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTrans",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetTrans/dd_OpenClose",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_OpenClose/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/dd_Style",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_Style/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/input_EftResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTrans/input_EftResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/dd_KeyName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_KeyName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/tog_ClearAllChar",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/tog_ClearAllTalk",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTrans/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetWordTrans",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetWordTrans",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetWordTrans/input_WordTrans",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetWordTrans/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetWordTrans/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetChar",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChar",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChar/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_PresetDataKey",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_PresetDataKey/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/emoji_sort/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/emoji_sort/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/emoji_sort/input_Sort",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Bright",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CtrlChar",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlChar",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlChar/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/emoji_sort/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/emoji_sort/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/emoji_sort/input_Sort",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Bright",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_EftName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_EftName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_rotate",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_rotate/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/input_rotate",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/exit_wait/tog_Exit",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/exit_wait/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/exit_wait/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "PlayCharAnim",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayCharAnim",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/PlayCharAnim/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayCharAnim/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayCharAnim/input_AnimName",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayCharAnim/tog_Exit",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayCharAnim/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayCharAnim/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "PlayGradient2Anim",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayGradient2Anim",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/PlayGradient2Anim/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_Start",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_End",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetCharHead",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharHead",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetCharHead/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/dd_StagePos",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/dd_StagePos/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/input_FramePosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/input_FramePosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/input_FrameScale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_FrameBg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_FrameBg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Bright",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CtrlCharHead",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlCharHead",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlCharHead/input_FramePosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_FramePosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_FrameScale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlCharHead/dd_FrameBg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlCharHead/dd_FrameBg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlCharHead/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetL2D",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetL2D",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetL2D/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetL2D/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetL2D/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetL2D/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetL2D/dd_pose",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetL2D/dd_pose/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetL2D/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetL2D/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CtrlL2D",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CtrlL2D",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlL2D/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlL2D/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlL2D/dd_pose",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlL2D/dd_pose/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlL2D/input_AnimName",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlL2D/input_CharVoiceName",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlL2D/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlL2D/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetCharL2D",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCharL2D",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetCharL2D/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharL2D/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharL2D/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharL2D/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharL2D/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharL2D/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharL2D/input_L2DAnim",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharL2D/input_Duration",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetTalk",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalk",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetTalk/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalk/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalk/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalk/multiLan/CnF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/multiLan/CnM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/multiLan/JpF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/multiLan/JpM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/dd_ClearType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalk/dd_ClearType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalk/goVoice/inputContent",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/goVoice/togSkip",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetTalkShake",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetTalkShake",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetTalkShake/dd_Target",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalkShake/dd_Target/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalkShake/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalkShake/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalkShake/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalkShake/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetGoOn",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetGoOn",
+      "has_parse_component": true,
+      "controls": [],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetMainRoleTalk",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMainRoleTalk",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetMainRoleTalk/dd_AnimType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_AnimType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Mask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Mask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMainRoleTalk/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetCameraAperture",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetCameraAperture",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetCameraAperture/tog_Visible",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPhone",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhone",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhone/dd_Move",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhone/dd_Move/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhone/input_AvgContactId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhone/input_AvgContactId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhone/dd_ClearMsg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhone/dd_ClearMsg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPhoneMsg",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsg",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhoneMsg/dd_Reply",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneMsg/dd_Reply/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsg/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/input_ImgSize",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/input_ImgPath",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/CnF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/CnM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/JpF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/JpM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/goVoice/inputContent",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/goVoice/togSkip",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPhoneThinking",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneThinking",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhoneThinking/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneThinking/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneThinking/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneThinking/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneThinking/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneThinking/inputContentOS",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetChoiceBegin",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceBegin",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChoiceBegin/groupId_mask/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/groupId_mask/dd_Mask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/groupId_mask/dd_Mask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_1",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_1/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_2",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_2/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_3",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_3/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_4",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_4/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_MainRole",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_MainRole/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/inputContentOS",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetChoiceJumpTo",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceJumpTo",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChoiceJumpTo/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceJumpTo/input_ChoiceIndex",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceJumpTo/enable_in_visualize_preview",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetChoiceRollback",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceRollback",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChoiceRollback/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceRollback/dd_CheckRollOver",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceRollback/dd_CheckRollOver/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetChoiceRollover",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceRollover",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChoiceRollover/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetChoiceEnd",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetChoiceEnd",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChoiceEnd/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetAudio",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetAudio",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetAudio/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetAudio/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetAudio/input_SoundName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetAudio/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetAudio/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetBGM",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBGM",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetBGM/dd_PlayStopPauseResumeVol",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBGM/dd_PlayStopPauseResumeVol/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBGM/dd_Volume",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBGM/dd_Volume/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBGM/dd_TrackIndex",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBGM/dd_TrackIndex/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBGM/input_BGM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBGM/dd_FadeTime",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBGM/dd_FadeTime/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBGM/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBGM/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetSceneHeading",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetSceneHeading",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetSceneHeading/inputTime",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetSceneHeading/inputMonth",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetSceneHeading/inputDay",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetSceneHeading/inputPosMain",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetSceneHeading/inputPosSub",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetIntro",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetIntro",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetIntro/input_Icon",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetIntro/input_Icon/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetIntro/title_name/input_Title",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetIntro/title_name/input_Title/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetIntro/title_name/input_Name",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetIntro/title_name/input_Name/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetIntro/input_Content",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetIntro/dd_BE",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetIntro/dd_BE/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetBubbleUIType",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubbleUIType",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetBubbleUIType/dd_UIType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBubbleUIType/dd_UIType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetBubble",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetBubble",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetBubble/name/input_SpName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/name/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/name/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBubble/face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/face/dd_ShowMask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBubble/face/dd_ShowMask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBubble/multiLan/CnF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/multiLan/CnM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/multiLan/JpF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/multiLan/JpM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBubble/dd_Dir",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBubble/dd_Dir/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBubble/input_Voice",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "Wait",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Wait",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/Wait/inputWait",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "Jump",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Jump",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/Jump/inputJump",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "Comment",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Comment",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/Comment/inputContent",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "Clear",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/Clear",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/Clear/togClearAllChar",
+          "type": "Toggle"
+        },
+        {
+          "path": "/Clear/inputDuration",
+          "type": "InputField"
+        },
+        {
+          "path": "/Clear/togClearTalk",
+          "type": "Toggle"
+        },
+        {
+          "path": "/Clear/togWait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "End",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/End",
+      "has_parse_component": false,
+      "controls": [],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetGroupId",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetGroupId",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetGroupId/input_Group",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "JUMP_AVG_ID",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/JUMP_AVG_ID",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/JUMP_AVG_ID/inputJumpAvgId",
+          "type": "InputField"
+        },
+        {
+          "path": "/JUMP_AVG_ID/inputJumpCmdId",
+          "type": "InputField"
+        },
+        {
+          "path": "/JUMP_AVG_ID/inputMarkBE",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPhoneMsgChoiceBegin",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsgChoiceBegin",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhoneMsgChoiceBegin/groupId_mask/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/type/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/type/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/content/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/content/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/content/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/content/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/content/input_Content_5",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/content/input_Content_6",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceBegin/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPhoneMsgChoiceEnd",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsgChoiceEnd",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhoneMsgChoiceEnd/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPhoneMsgChoiceJumpTo",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPhoneMsgChoiceJumpTo",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhoneMsgChoiceJumpTo/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceJumpTo/input_ChoiceIndex",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsgChoiceJumpTo/enable_in_visualize_preview",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "NewCharIntro",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/NewCharIntro",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/NewCharIntro/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/NewCharIntro/name_title/input_Name",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/name_title/input_Title",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/NewCharIntro/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/NewCharIntro/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/dd_Anim",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/dd_Anim/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetMajorChoice",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoice",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetMajorChoice/A/input_Icon_A",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/A/dd_IconBg_A",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/A/dd_IconBg_A/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/A/input_Title_A",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/A/input_Desc_A",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/A/input_Condition_A",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/A/input_EvId_A",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/A/dd_Type_A",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/A/dd_Type_A/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/B/input_Icon_B",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/B/dd_IconBg_B",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/B/dd_IconBg_B/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/B/input_Title_B",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/B/input_Desc_B",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/B/input_Condition_B",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/B/input_EvId_B",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/B/dd_Type_B",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/B/dd_Type_B/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/C/input_Icon_C",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/C/dd_IconBg_C",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/C/dd_IconBg_C/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/C/input_Title_C",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/C/input_Desc_C",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/C/input_Condition_C",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/C/input_EvId_C",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/C/dd_Type_C",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/C/dd_Type_C/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/D/input_Icon_D",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/D/dd_IconBg_D",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/D/dd_IconBg_D/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/D/input_Title_D",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/D/input_Desc_D",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/D/input_Condition_D",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/D/input_EvId_D",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/D/dd_Type_D",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/D/dd_Type_D/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/body_face_emoji/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/body_face_emoji/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/body_face_emoji/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/body_face_emoji/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMajorChoice/body_face_emoji/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMajorChoice/content_groupId/inputContentOS",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/content_groupId/input_ContentVoice",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoice/content_groupId/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "GetEvidence",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/GetEvidence",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/GetEvidence/input_EvId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetMajorChoiceEnd",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoiceEnd",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetMajorChoiceEnd/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetMajorChoiceJumpTo",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoiceJumpTo",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetMajorChoiceJumpTo/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoiceJumpTo/input_ChoiceIndex",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMajorChoiceJumpTo/enable_in_visualize_preview",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetMajorChoiceRollover",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetMajorChoiceRollover",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetMajorChoiceRollover/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPersonalityChoice",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoice",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPersonalityChoice/input_Factor",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/input_Action_A",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/input_Action_B",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/input_Action_C",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/body_face_emoji/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPersonalityChoice/body_face_emoji/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPersonalityChoice/body_face_emoji/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/body_face_emoji/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPersonalityChoice/body_face_emoji/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPersonalityChoice/content_groupId/inputContentOS",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/content_groupId/input_ContentVoice",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoice/content_groupId/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPersonalityChoiceEnd",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoiceEnd",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPersonalityChoiceEnd/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPersonalityChoiceJumpTo",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoiceJumpTo",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPersonalityChoiceJumpTo/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoiceJumpTo/input_ChoiceIndex",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPersonalityChoiceJumpTo/enable_in_visualize_preview",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "SetPersonalityChoiceRollover",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/SetPersonalityChoiceRollover",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPersonalityChoiceRollover/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "BadEnding_Mark",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/BadEnding_Mark",
+      "has_parse_component": false,
+      "controls": [],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "BadEnding_Check",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/BadEnding_Check",
+      "has_parse_component": false,
+      "controls": [],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "IfUnlock",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfUnlock",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/IfUnlock/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/IfUnlock/input_ConditionId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "IfUnlockElse",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfUnlockElse",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/IfUnlockElse/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "IfUnlockEnd",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfUnlockEnd",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/IfUnlockEnd/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "IfTrue",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/IfTrue",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/IfTrue/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/IfTrue/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/IfTrue/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/IfTrue/input_AvgId",
+          "type": "InputField"
+        },
+        {
+          "path": "/IfTrue/input_ChoiceGroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/IfTrue/input_LatestChosen",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "PlayVideo",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/PlayVideo",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/PlayVideo/dd_Style",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/PlayVideo/dd_Style/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayVideo/input_EftResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayVideo/input_EftResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayVideo/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/PlayVideo/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayVideo/dd_KeyName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/PlayVideo/dd_KeyName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayVideo/tog_ClearAllChar",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayVideo/tog_ClearAllTalk",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayVideo/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayVideo/input_VideoResName",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "EndIf",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/EndIf",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/EndIf/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CheckBE",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CheckBE",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CheckBE/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CheckBE/input_From",
+          "type": "InputField"
+        },
+        {
+          "path": "/CheckBE/input_To",
+          "type": "InputField"
+        },
+        {
+          "path": "/CheckBE/input_Value",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CheckBECase",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CheckBECase",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CheckBECase/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CheckBECase/input_Case",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "command_config",
+      "name": "CheckBEEnd",
+      "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/CheckBEEnd",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CheckBEEnd/input_GroupId",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetBg",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetBg",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetBg/stage_bgfg/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/stage_bgfg/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/stage_bgfg/dd_bg_fg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/stage_bgfg/dd_bg_fg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/input_BgResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBg/input_BgResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/input_BgEftResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBg/input_BgEftResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/dd_KeyName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetBg/dd_KeyName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetBg/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetBg/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "CtrlBg",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlBg",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_bg_fg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/stage_bgfg/dd_bg_fg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/pivot/input_PivotX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/pivot/input_PivotY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/scale_gray/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/scale_gray/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/alpha_brightness/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/alpha_brightness/input_Brightness",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/blur_rotate/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/blur_rotate/input_Rotate",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlBg/shake_ease/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlBg/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlBg/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetStage",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetStage",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetStage/dd_SplitType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetStage/dd_SplitType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetStage/dd_InOut",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetStage/dd_InOut/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetStage/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetStage/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetStage/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetStage/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "CtrlStage",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlStage",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlStage/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlStage/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlStage/pivot/input_PivotX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/pivot/input_PivotY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/scale_gray/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/scale_gray/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/brightness_blur/input_Brightness",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/brightness_blur/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlStage/shake_ease/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlStage/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlStage/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetFx",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFx",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetFx/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFx/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/input_FxResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/input_FxResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_Create",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_Create/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_BackOrFront",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFx/create_back_or_front/dd_BackOrFront/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/input_Rotate",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/tog_EnablePP",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFx/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFx/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetFrontObj",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFrontObj",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetFrontObj/create_mask/dd_Create",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFrontObj/create_mask/dd_Create/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFrontObj/create_mask/dd_Mask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFrontObj/create_mask/dd_Mask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFrontObj/input_ResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/pos/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/pos/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFrontObj/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetFilm",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetFilm",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetFilm/dd_InOut",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFilm/dd_InOut/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFilm/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetFilm/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetFilm/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetFilm/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetTrans",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTrans",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetTrans/dd_OpenClose",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_OpenClose/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/dd_Style",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_Style/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/input_EftResName",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTrans/input_EftResName/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/dd_KeyName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTrans/dd_KeyName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/tog_ClearAllChar",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/tog_ClearAllTalk",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTrans/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTrans/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetChar",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChar",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChar/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_Stage",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_Stage/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_PresetDataKey",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/stage_preset/dd_PresetDataKey/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/emoji_sort/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChar/emoji_sort/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChar/emoji_sort/input_Sort",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Bright",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/custom_data/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChar/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "CtrlChar",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlChar",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlChar/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/emoji_sort/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/emoji_sort/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/emoji_sort/input_Sort",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Bright",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/custom_data/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_EftName",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/shake_ghost/dd_EftName/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_EaseType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_EaseType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_rotate",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/dd_rotate/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/ease_rotate/input_rotate",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/exit_wait/tog_Exit",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlChar/exit_wait/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlChar/exit_wait/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "PlayCharAnim",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayCharAnim",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/PlayCharAnim/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayCharAnim/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayCharAnim/input_AnimName",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayCharAnim/tog_Exit",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayCharAnim/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayCharAnim/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "PlayGradient2Anim",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/PlayGradient2Anim",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/PlayGradient2Anim/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_Start",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_End",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/PlayGradient2Anim/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetCharHead",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetCharHead",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetCharHead/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/dd_StagePos",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/dd_StagePos/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/input_FramePosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/input_FramePosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/stage_preset/input_FrameScale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_FrameBg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetCharHead/emoji_sort/dd_FrameBg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Gray",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Bright",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Alpha",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/custom_data/input_Blur",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetCharHead/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "CtrlCharHead",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/CtrlCharHead",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/CtrlCharHead/input_FramePosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_FramePosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_FrameScale",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlCharHead/dd_FrameBg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/CtrlCharHead/dd_FrameBg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/CtrlCharHead/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/CtrlCharHead/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetTalk",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalk",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetTalk/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalk/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalk/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalk/multiLan/CnF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/multiLan/CnM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/multiLan/JpF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/multiLan/JpM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/dd_ClearType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalk/dd_ClearType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalk/goVoice/inputContent",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalk/goVoice/togSkip",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetTalkShake",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetTalkShake",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetTalkShake/dd_Target",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalkShake/dd_Target/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalkShake/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetTalkShake/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetTalkShake/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetTalkShake/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetMainRoleTalk",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetMainRoleTalk",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetMainRoleTalk/dd_AnimType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_AnimType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Mask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Mask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_ShakeType",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetMainRoleTalk/dd_ShakeType/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetMainRoleTalk/input_Duration",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetMainRoleTalk/tog_Wait",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetPhone",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhone",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhone/dd_Move",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhone/dd_Move/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhone/input_AvgContactId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhone/input_AvgContactId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhone/dd_ClearMsg",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhone/dd_ClearMsg/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetPhoneMsg",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetPhoneMsg",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetPhoneMsg/dd_Reply",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneMsg/dd_Reply/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsg/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/input_ImgSize",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/input_ImgPath",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetPhoneMsg/imgMsg/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/CnF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/CnM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/JpF",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/multiLan/JpM",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/goVoice/inputContent",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetPhoneMsg/goVoice/togSkip",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "SetChoiceBegin",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/SetChoiceBegin",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/SetChoiceBegin/groupId_mask/input_GroupId",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/groupId_mask/dd_Mask",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/groupId_mask/dd_Mask/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_1",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_1/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_2",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_2/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_3",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_3/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_4",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/visible_type/dd_type_4/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnF/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/CnM/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpF/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_1",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_2",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_3",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/multiLan/JpM/input_Content_4",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_Type",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_Type/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_MainRole",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/type/dd_MainRole/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Emoji",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/SetChoiceBegin/face_emoji/dd_Emoji/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/SetChoiceBegin/inputContentOS",
+          "type": "InputField"
+        }
+      ],
+      "in_source_catalog": true
+    },
+    {
+      "grid": "full_parameter",
+      "name": "NewCharIntro",
+      "path": "/AvgEditorUI/goFullParam/trCmdFullRoot/grid_full/NewCharIntro",
+      "has_parse_component": true,
+      "controls": [
+        {
+          "path": "/NewCharIntro/input_AvgCharId",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/input_AvgCharId/ScrollRect/Viewport/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/NewCharIntro/name_title/input_Name",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/name_title/input_Title",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/body_face/dd_Body",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/NewCharIntro/body_face/dd_Body/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        },
+        {
+          "path": "/NewCharIntro/body_face/input_Face",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/input_PosX",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/input_PosY",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/input_Scale",
+          "type": "InputField"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/dd_Anim",
+          "type": "Dropdown"
+        },
+        {
+          "path": "/NewCharIntro/custom_data/dd_Anim/Template/Viewport/Content/Item",
+          "type": "Toggle"
+        }
+      ],
+      "in_source_catalog": true
+    }
+  ],
+  "limits": "Hierarchy names and selected component classes only; source and installed prefab versions may differ. Form presence does not prove editor access, valid handlers, labels, behavior or visual appearance."
+}

@@ -1,0 +1,141 @@
+{
+ "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+ "asset": "assets/assetbundles/ui/avg/pureavgui.prefab",
+ "tree": {
+  "name": "PureAvgUI",
+  "active": true,
+  "path": "PureAvgUI",
+  "components": [
+   {
+    "type": "RectTransform",
+    "script": null,
+    "path_id": 8129569618773418507,
+    "fields": {
+     "m_LocalRotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "m_LocalPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_LocalScale": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Father": {
+      "$ptr": {
+       "file_id": 0,
+       "path_id": 0
+      }
+     },
+     "m_AnchorMin": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "m_AnchorMax": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "m_AnchoredPosition": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "m_SizeDelta": {
+      "x": 0.0,
+      "y": 0.0
+     },
+     "m_Pivot": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   },
+   {
+    "type": "Canvas",
+    "script": null,
+    "path_id": 1357336806751072233,
+    "fields": {
+     "m_RenderMode": 1,
+     "m_Camera": {
+      "$ptr": {
+       "file_id": 0,
+       "path_id": 0
+      }
+     },
+     "m_PlaneDistance": 101.0,
+     "m_PixelPerfect": false,
+     "m_ReceivesEvents": true,
+     "m_OverrideSorting": false,
+     "m_OverridePixelPerfect": false,
+     "m_SortingBucketNormalizedSize": 0.0,
+     "m_VertexColorAlwaysGammaSpace": false,
+     "m_AdditionalShaderChannelsFlag": 0,
+     "m_UpdateRectTransformForStandalone": 0,
+     "m_SortingLayerID": -604295401,
+     "m_SortingOrder": 0,
+     "m_TargetDisplay": 0
+    }
+   },
+   {
+    "type": "MonoBehaviour",
+    "script": "CanvasScaler",
+    "path_id": -5507299921361521506,
+    "fields": {
+     "m_UiScaleMode": 1,
+     "m_ReferenceResolution": {
+      "x": 2160.0,
+      "y": 1080.0
+     },
+     "m_ScreenMatchMode": 1,
+     "m_MatchWidthOrHeight": 0.0,
+     "m_ScaleFactor": 1.0,
+     "m_ReferencePixelsPerUnit": 100.0
+    }
+   }
+  ],
+  "transform": {
+   "m_LocalPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_LocalRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "m_LocalScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_AnchorMin": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "m_AnchorMax": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "m_Pivot": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "m_SizeDelta": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "m_AnchoredPosition": {
+    "x": 0.0,
+    "y": 0.0
+   }
+  },
+  "children": []
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "wwise-event-candidates-v1",
+  "inventory_sha256": "7911521007dcb6e04bca8319887f7c227d1ad6bec8ab0b432562b63a900b59f8",
+  "txtp_count": 594,
+  "events": [
+    {
+      "name": "se_076",
+      "event_id": 279969095,
+      "matches": [
+        {
+          "file": "research/assets/fleeting-audio-txtp/AVG-0898-event.txtp",
+          "sha256": "82e2851ef69eaa6cd41fe1c509d02d03584348c44e117154c0cfa3d48415f048"
+        }
+      ]
+    },
+    {
+      "name": "se_367",
+      "event_id": 2176281390,
+      "matches": [
+        {
+          "file": "research/assets/fleeting-audio-txtp/AVG-2205-event.txtp",
+          "sha256": "e5b4b9792926b4f3101f9e0ff99ce58a5beb0f895191cfbc6547738015cdc3a3"
+        }
+      ]
+    },
+    {
+      "name": "se_369_stop",
+      "event_id": 1437963279,
+      "matches": []
+    },
+    {
+      "name": "se_432",
+      "event_id": 2091260459,
+      "matches": [
+        {
+          "file": "research/assets/fleeting-audio-txtp/AVG-1761-event.txtp",
+          "sha256": "631ad529f36fcd831836cd8888c37fa640cfac728e86d74c6b46c1ed5af29978"
+        }
+      ]
+    },
+    {
+      "name": "se_451",
+      "event_id": 2124815630,
+      "matches": [
+        {
+          "file": "research/assets/fleeting-audio-txtp/AVG-1891-event.txtp",
+          "sha256": "8115edca6d8758bccffab8dc6597c82a762137fdd09eac3ebd92a1c7792f1e86"
+        }
+      ]
+    },
+    {
+      "name": "se_491",
+      "event_id": 2191926202,
+      "matches": [
+        {
+          "file": "research/assets/fleeting-audio-txtp/AVG-2223-event.txtp",
+          "sha256": "11b6642ac985aebcfe65d30be8a92e700586d7d76cfd721b255023199774bd5f"
+        }
+      ]
+    }
+  ],
+  "limits": "Name-derived IDs matched against wwiser output; not proof of audible asset, unique runtime behavior or successful decoding. Stop events may have no playable output."
+}

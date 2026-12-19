@@ -1,0 +1,43 @@
+{
+  "schema": "avg-choice-index-check-v1",
+  "source_sha256": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+  "lua_version": "Lua 5.5",
+  "synthetic_and_filtered_cases": [
+    {
+      "case": "distinct numeric/string keys, duplicate target, four families and first End",
+      "passed": true
+    },
+    {
+      "case": "reused panel retains ordinary targets but resets phone targets",
+      "passed": true
+    },
+    {
+      "case": "commission filtered group 1",
+      "passed": true,
+      "first_end": 10
+    },
+    {
+      "case": "commission filtered group 2",
+      "passed": true,
+      "first_end": 9
+    },
+    {
+      "case": "commission filtered group PLAY_ALL_PLAY_ALL",
+      "passed": true,
+      "first_end": 171
+    },
+    {
+      "case": "commission filtered group missing",
+      "passed": true,
+      "first_end": 1
+    }
+  ],
+  "corpus": {
+    "glob": "_*/Config/*.lua",
+    "files": 3356,
+    "matches": 3356,
+    "files_with_indexed_choices": 1250,
+    "failures": []
+  },
+  "limits": "Fresh panel per story; original Lua preprocessing and independent Python indexing compared for four choice maps only. Trusted source evaluation under Lua 5.5; no running game, control flow or visuals."
+}

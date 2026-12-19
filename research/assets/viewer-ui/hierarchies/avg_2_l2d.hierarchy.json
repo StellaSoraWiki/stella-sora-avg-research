@@ -1,0 +1,64 @@
+{
+ "bundle": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+ "asset": "assets/assetbundles/ui/avg/avg_2_l2d.prefab",
+ "tree": {
+  "name": "Avg_2_L2D",
+  "active": true,
+  "path": "Avg_2_L2D",
+  "components": [
+   {
+    "type": "Transform",
+    "script": null,
+    "path_id": -3369066228669911068,
+    "fields": {
+     "m_LocalRotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "m_LocalPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_LocalScale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     },
+     "m_Father": {
+      "$ptr": {
+       "file_id": 0,
+       "path_id": 0
+      }
+     }
+    }
+   }
+  ],
+  "transform": {
+   "m_LocalPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_LocalRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "m_LocalScale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   },
+   "m_AnchorMin": null,
+   "m_AnchorMax": null,
+   "m_Pivot": null,
+   "m_SizeDelta": null,
+   "m_AnchoredPosition": null
+  },
+  "children": []
+ }
+}

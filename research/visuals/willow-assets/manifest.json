@@ -1,0 +1,75 @@
+{
+  "schema": "asset-contact-sheet-v1",
+  "input": "research/assets/fleeting-character",
+  "title": "Willow: extracted and composed pieces",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "cell_width": 600,
+    "cell_height": 600
+  },
+  "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+  "pages": [
+    {
+      "file": "page-001.png",
+      "sha256": "38a70469a828dacef27c255bd5027dd658803c438a9719bbffa039fe665c9d87",
+      "size": [
+        1800,
+        1260
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "input": "avg1_160_b_001.png",
+      "sha256": "a8e2f328bf871e108cec69c066d53f02dab05079c65c235b19d13e25f17c5b58",
+      "original_size": [
+        782,
+        1775
+      ],
+      "page": 1,
+      "cell": 1
+    },
+    {
+      "input": "avg1_160_b_002.png",
+      "sha256": "c5add8df7ba1eeb2d8c4b7a42124cec2b791dd58f90d59f686c5a6db23c5d585",
+      "original_size": [
+        155,
+        126
+      ],
+      "page": 1,
+      "cell": 2
+    },
+    {
+      "input": "avg1_160_b_003.png",
+      "sha256": "c23ca47a4faad1563b28c6e899ca55a53c640043600fc379e5d8045ba2f3e814",
+      "original_size": [
+        153,
+        126
+      ],
+      "page": 1,
+      "cell": 3
+    },
+    {
+      "input": "willow_b_002_composed.png",
+      "sha256": "c28534984e43919bc254b38ebe709c0b963e7d2a96f1582ae4140d6f84a60581",
+      "original_size": [
+        782,
+        1775
+      ],
+      "page": 1,
+      "cell": 4
+    },
+    {
+      "input": "willow_b_003_composed.png",
+      "sha256": "8a7bf4af56d5bd2f5dc80774388b275143c24e43b0803de490522e008e9cc0e7",
+      "original_size": [
+        782,
+        1775
+      ],
+      "page": 1,
+      "cell": 5
+    }
+  ],
+  "interpretation": "Extracted source assets on a checkerboard; not a game screenshot or runtime presentation."
+}

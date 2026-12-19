@@ -1,0 +1,79 @@
+{
+ "ui_avg": "/srv/StellaSora/Persistent_Store/AssetBundles/ui_avg.unity3d",
+ "prefabs": {
+  "avg_0_stage": {
+   "asset": "assets/assetbundles/ui/avg/avg_0_stage.prefab",
+   "nodes": 79,
+   "file": "avg_0_stage.hierarchy.json"
+  },
+  "avg_1_bg": {
+   "asset": "assets/assetbundles/ui/avg/avg_1_bg.prefab",
+   "nodes": 62,
+   "file": "avg_1_bg.hierarchy.json"
+  },
+  "avg_2_char": {
+   "asset": "assets/assetbundles/ui/avg/avg_2_char.prefab",
+   "nodes": 13,
+   "file": "avg_2_char.hierarchy.json"
+  },
+  "avg_2_l2d": {
+   "asset": "assets/assetbundles/ui/avg/avg_2_l2d.prefab",
+   "nodes": 1,
+   "file": "avg_2_l2d.hierarchy.json"
+  },
+  "avg_3_transition": {
+   "asset": "assets/assetbundles/ui/avg/avg_3_transition.prefab",
+   "nodes": 116,
+   "file": "avg_3_transition.hierarchy.json"
+  },
+  "avg_4_talk": {
+   "asset": "assets/assetbundles/ui/avg/avg_4_talk.prefab",
+   "nodes": 129,
+   "file": "avg_4_talk.hierarchy.json"
+  },
+  "avg_5_phone": {
+   "asset": "assets/assetbundles/ui/avg/avg_5_phone.prefab",
+   "nodes": 134,
+   "file": "avg_5_phone.hierarchy.json"
+  },
+  "avg_6_menu": {
+   "asset": "assets/assetbundles/ui/avg/avg_6_menu.prefab",
+   "nodes": 129,
+   "file": "avg_6_menu.hierarchy.json"
+  },
+  "avg_7_choice": {
+   "asset": "assets/assetbundles/ui/avg/avg_7_choice.prefab",
+   "nodes": 103,
+   "file": "avg_7_choice.hierarchy.json"
+  },
+  "avg_7_majorchoice": {
+   "asset": "assets/assetbundles/ui/avg/avg_7_majorchoice.prefab",
+   "nodes": 180,
+   "file": "avg_7_majorchoice.hierarchy.json"
+  },
+  "avg_7_personalitychoice": {
+   "asset": "assets/assetbundles/ui/avg/avg_7_personalitychoice.prefab",
+   "nodes": 92,
+   "file": "avg_7_personalitychoice.hierarchy.json"
+  },
+  "avg_8_log": {
+   "asset": "assets/assetbundles/ui/avg/avg_8_log.prefab",
+   "nodes": 93,
+   "file": "avg_8_log.hierarchy.json"
+  },
+  "avg_9_curtain": {
+   "asset": "assets/assetbundles/ui/avg/avg_9_curtain.prefab",
+   "nodes": 2,
+   "file": "avg_9_curtain.hierarchy.json"
+  },
+  "pureavgui": {
+   "asset": "assets/assetbundles/ui/avg/pureavgui.prefab",
+   "nodes": 1,
+   "file": "pureavgui.hierarchy.json"
+  }
+ },
+ "sprite_refs": 139,
+ "font_refs": 2,
+ "material_refs": 13,
+ "controller_refs": 36
+}

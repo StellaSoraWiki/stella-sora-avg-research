@@ -1,0 +1,130 @@
+{
+  "schema": "wwise-candidate-decode-v1",
+  "bank_sha256": "9be0bf6eada70d22beeec3a1a18ea3e3538f371993af5f0ae3f3b5211b8a36f4",
+  "decoder_sha256": "e736da315053bf91796d01eca18b54cbcc2d5b328eecdaf15786e7838251f581",
+  "manifest_sha256": "a8cddf2c282a479d052f28f9600bf468808a9a3e987936fc3d94a46f290ed616",
+  "events": [
+    {
+      "name": "se_024",
+      "status": "decoded",
+      "source_txtp_sha256": "9a0f57dbe1fa9fb1408a89b39d224a6bbc46162154149e0f46b2eac5da010798",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_024.wav",
+      "sha256": "a2ff65385d0b352c356b967749f55b0d9a88cb43ebb0b67bd6d81c97d08233a4",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 3345064,
+      "sample_width": 2,
+      "media": [
+        {
+          "name": "848908966.wem",
+          "sha256": "4f2fa128275fec9919ea51aaf5804cfffd20fb4168d66f01a3cdd2d48735775c"
+        }
+      ]
+    },
+    {
+      "name": "se_024_stop",
+      "status": "no unique candidate",
+      "candidate_count": 0
+    },
+    {
+      "name": "se_055",
+      "status": "decoded",
+      "source_txtp_sha256": "dfb8c7a41c3d2d553eabab16523c2dd97068ca94a1aa9c555113758f50d1d379",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_055.wav",
+      "sha256": "864242be940ad7a2ebb207a03564585fb54f7ef713a33c5e2bbca2fdc14201f9",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 43008,
+      "sample_width": 2
+    },
+    {
+      "name": "se_061",
+      "status": "decoded",
+      "source_txtp_sha256": "1ec1d1766346e2184aa1957a1f721e4a06fd31b3b9b7a37f7e7d5dc2f3918758",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_061.wav",
+      "sha256": "282a2026d16a04fd1f78c7fb709fe2b00a3bc3f0691118a821da356e9c6a83ee",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 37888,
+      "sample_width": 2
+    },
+    {
+      "name": "se_071",
+      "status": "decoded",
+      "source_txtp_sha256": "50db5434b1231ab44dd8365440c380c36120ca90bb99c736a3ab2b4b9ffe4646",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_071.wav",
+      "sha256": "7f5e70decf07745a42d59c9f5864d1487f44930539a3058b33215cde59a3570a",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 30720,
+      "sample_width": 2
+    },
+    {
+      "name": "se_076",
+      "status": "decoded",
+      "source_txtp_sha256": "82e2851ef69eaa6cd41fe1c509d02d03584348c44e117154c0cfa3d48415f048",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_076.wav",
+      "sha256": "b15bd11ca4118a99a667e5236fdcd66d602a41c7e815437c955f22733b36bdd8",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 75776,
+      "sample_width": 2
+    },
+    {
+      "name": "se_112",
+      "status": "decoded",
+      "source_txtp_sha256": "14492008ebcaa49412dc033c5e0e88f0522fb7074af973380d20f84aa1debd28",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_112.wav",
+      "sha256": "5aa40d684823d63316dae6f560487a668254defde59afd8e484f29c1a9da5993",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 16384,
+      "sample_width": 2
+    },
+    {
+      "name": "se_251",
+      "status": "decoded",
+      "source_txtp_sha256": "a16f2e93dffad4cee08240ac1c2b8a231ebee279ee8e9516b7feaf022ba344a3",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_251.wav",
+      "sha256": "5157099c8fa90e004f2efc5091bfdb5c03fb807660ea7b3efe7f4a2a7149dfc8",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 69632,
+      "sample_width": 2
+    },
+    {
+      "name": "se_369",
+      "status": "decoded",
+      "source_txtp_sha256": "bc44a4af8957c95ac9ec1f44b467036e52b77035a174696964d10244f622372b",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_369.wav",
+      "sha256": "b179b9a193e7d3081c6e8f55fd76b551ec6501f9abf40eee55d81ed3169c0d17",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 887464,
+      "sample_width": 2
+    },
+    {
+      "name": "se_433",
+      "status": "decoded",
+      "source_txtp_sha256": "94f7b88d170f966c845b833629bd2671983e50682bcfcb69d345afa5ecc714ac",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_433.wav",
+      "sha256": "5c1691b1003c85d00d823864f20a03f95b079d226a1f32114d349808ff207990",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 67584,
+      "sample_width": 2
+    },
+    {
+      "name": "se_539",
+      "status": "decoded",
+      "source_txtp_sha256": "cdcfb117dbfc63e52e6d0993debe7504ce97dbf742cfb6fedcf238b0305d7715",
+      "wav": "research/assets/fleeting-preroll-audio-decoded/se_539.wav",
+      "sha256": "1ddaf7d0b3832314348491c82de2c34cb2525e01c932ce09d7aaf1b3d0718fee",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 19456,
+      "sample_width": 2
+    }
+  ],
+  "limits": "Decoder output from isolated bank copy, not evidence of in-game mix, ordering, random selection, loop behavior or audible fidelity."
+}

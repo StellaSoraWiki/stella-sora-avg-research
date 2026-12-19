@@ -1,0 +1,346 @@
+{
+  "trace": "06d1844b4e5c6a2a1b38c714df1d264ca7a42244b8c6f2fbf51d37907a2d5778",
+  "browser": "160.0.8195.19",
+  "scenes": [
+    {
+      "row": 357,
+      "ms": 0,
+      "offset": 1,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "beach_wasteland_daylight",
+        "x": -200,
+        "y": -100,
+        "scale": 1.3,
+        "rotation": 0
+      },
+      "actors": [
+        {
+          "x": 0,
+          "y": -540,
+          "raw": {
+            "S": 1,
+            "X": 0,
+            "Y": 0
+          },
+          "scale": 1,
+          "alpha": 1,
+          "layers": [
+            {
+              "key": "avg1_160_b_001",
+              "alpha": 1,
+              "x": -349.92388916015625,
+              "y": -889.0761260986328,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_005",
+              "alpha": 1,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_003",
+              "alpha": 0,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "file": "row-357-0ms-offset1-2160.png",
+      "sha256": "2fc2d947971419a5c2c632f9d97e41c177bf86c31453fa114886f996f12a3707"
+    },
+    {
+      "row": 357,
+      "ms": 0,
+      "offset": 2,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "beach_wasteland_daylight",
+        "x": -200,
+        "y": -100,
+        "scale": 1.3,
+        "rotation": 0
+      },
+      "actors": [
+        {
+          "x": 0,
+          "y": -540,
+          "raw": {
+            "S": 1,
+            "X": 19.0517578125,
+            "Y": 97.64056396484375
+          },
+          "scale": 1,
+          "alpha": 1,
+          "layers": [
+            {
+              "key": "avg1_160_b_001",
+              "alpha": 1,
+              "x": -349.92388916015625,
+              "y": -889.0761260986328,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_005",
+              "alpha": 1,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_003",
+              "alpha": 0,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "file": "row-357-0ms-offset2-2160.png",
+      "sha256": "709101b46b21bec20b1edbcf6ab2387ca8472e63ee5986fd56242fd2c87ae211"
+    },
+    {
+      "row": 357,
+      "ms": 165,
+      "offset": 2,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "beach_wasteland_daylight",
+        "x": -200,
+        "y": -100,
+        "scale": 1.3,
+        "rotation": 0
+      },
+      "actors": [
+        {
+          "x": 0,
+          "y": -540,
+          "raw": {
+            "S": 1,
+            "X": 19.0517578125,
+            "Y": 97.64056396484375
+          },
+          "scale": 1,
+          "alpha": 1,
+          "layers": [
+            {
+              "key": "avg1_160_b_001",
+              "alpha": 1,
+              "x": -349.92388916015625,
+              "y": -889.0761260986328,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_005",
+              "alpha": 0.7071067811865476,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_003",
+              "alpha": 0.7071067811865475,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "file": "row-357-165ms-offset2-2160.png",
+      "sha256": "f7466655341c040bf0e94bb29bf02bdd26afc30db7b6f9b09ab7901b8c725b48"
+    },
+    {
+      "row": 357,
+      "ms": 330,
+      "offset": 2,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "beach_wasteland_daylight",
+        "x": -200,
+        "y": -100,
+        "scale": 1.3,
+        "rotation": 0
+      },
+      "actors": [
+        {
+          "x": 0,
+          "y": -540,
+          "raw": {
+            "S": 1,
+            "X": 19.0517578125,
+            "Y": 97.64056396484375
+          },
+          "scale": 1,
+          "alpha": 1,
+          "layers": [
+            {
+              "key": "avg1_160_b_001",
+              "alpha": 1,
+              "x": -349.92388916015625,
+              "y": -889.0761260986328,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_005",
+              "alpha": 6.123233995736766e-17,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_003",
+              "alpha": 1,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "file": "row-357-330ms-offset2-2160.png",
+      "sha256": "354a6fd0ded35b9b1e8a2342f50e263a037a482618ee0f72787d1e99999aefcd"
+    },
+    {
+      "row": 361,
+      "ms": 330,
+      "offset": 2,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "beach_wasteland_daylight",
+        "x": -200,
+        "y": -100,
+        "scale": 1.3,
+        "rotation": 0
+      },
+      "actors": [
+        {
+          "x": 0,
+          "y": -540,
+          "raw": {
+            "S": 1,
+            "X": 19.0517578125,
+            "Y": 97.64056396484375
+          },
+          "scale": 1,
+          "alpha": 1,
+          "layers": [
+            {
+              "key": "avg1_160_b_001",
+              "alpha": 1,
+              "x": -349.92388916015625,
+              "y": -889.0761260986328,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_003",
+              "alpha": 6.123233995736766e-17,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            },
+            {
+              "key": "avg1_160_b_002",
+              "alpha": 1,
+              "x": -114.92388916015625,
+              "y": -728.076171875,
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "file": "row-361-330ms-offset2-2160.png",
+      "sha256": "75421d15b1ff9925a2c265ed9bdd0c315fb5257d6560cf93254d6410e0837cfa"
+    },
+    {
+      "row": 540,
+      "ms": 0,
+      "offset": 2,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "4055_B",
+        "x": 0,
+        "y": -187.5,
+        "scale": 1.65625,
+        "rotation": 0
+      },
+      "actors": [],
+      "file": "row-540-0ms-offset2-2160.png",
+      "sha256": "28166fab0b0db69a08b62854507d2e9185560964320778b53ff87e3c379be61c"
+    },
+    {
+      "row": 558,
+      "ms": 0,
+      "offset": 2,
+      "width": 2160,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "background": {
+        "key": "4055_B",
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0
+      },
+      "actors": [],
+      "file": "row-558-0ms-offset2-2160.png",
+      "sha256": "a411b6cb5433868bcdeba362c5f70d11be73ef00009f28b36ab8d804cd2bee4b"
+    }
+  ],
+  "limits": [
+    "Diagnostic layers only. Centered fixed canvas height assumption. Offset selection unverified.",
+    "Dialogue UI, transitions, masks, shake, emoji, particle effects, post-processing and audio excluded."
+  ]
+}

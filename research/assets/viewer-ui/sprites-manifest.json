@@ -1,0 +1,7945 @@
+[
+ {
+  "dep": "external:CAB-3576a5b270df005061d7be4062252fcf",
+  "path_id": 2198082380556654591,
+  "file_id": 20,
+  "from_dep": "ui_avg",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection3/btnSelection/AnimRoot/imgSelection [Image.m_Sprite]"
+  ],
+  "unresolved": true
+ },
+ {
+  "dep": "external:CAB-7e74fa5eb9aaddb2d3cf824138442f6d",
+  "path_id": -1723269223466985383,
+  "file_id": 6,
+  "from_dep": "ui_avg",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goLeft/rtMsg/imgMsg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection2/btnSelection/AnimRoot/imgSelection [Image.m_Sprite]"
+  ],
+  "unresolved": true
+ },
+ {
+  "dep": "external:CAB-f9902e3b37d51f8f40cbf5d060d6514d",
+  "path_id": 6916832515766695668,
+  "file_id": 16,
+  "from_dep": "ui_avg",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection1/btnSelection/AnimRoot/imgSelection [Image.m_Sprite]"
+  ],
+  "unresolved": true
+ },
+ {
+  "name": "head_10301_S",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 24.076120376586914,
+   "y": 24.076120376586914,
+   "width": 207.84774780273438,
+   "height": 207.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 128.0,
+   "z": 100.0,
+   "w": 128.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -8153919569687473141
+  },
+  "dep": "icon-0",
+  "path_id": -2191914032898141040,
+  "container": "assets/assetbundles/icon/head/head_10301_s.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/goTitle/imgHeadIconBg/imgHeadIcon [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "icon-0",
+  "texture_name": "head_10301_S",
+  "texture_size": [
+   256,
+   256
+  ],
+  "texture_container": "assets/assetbundles/icon/head/head_10301_s.png",
+  "exported": "sprites/icon-0__head_10301_S.png",
+  "export_size": [
+   208,
+   208
+  ],
+  "crop_box_pil": [
+   24,
+   24,
+   232,
+   232
+  ]
+ },
+ {
+  "name": "AvgPersonality_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 455.9523010253906,
+   "height": 412.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 228.0,
+   "z": 100.0,
+   "w": 206.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -2226825495387696704
+  },
+  "dep": "icon-0",
+  "path_id": -5952765434550786490,
+  "container": "assets/assetbundles/icon/avgchoice/avgpersonality_1.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/t_personality_1/imgbg/little_body [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "icon-0",
+  "texture_name": "AvgPersonality_1",
+  "texture_size": [
+   456,
+   412
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/avgpersonality_1.png",
+  "exported": "sprites/icon-0__AvgPersonality_1.png",
+  "export_size": [
+   456,
+   412
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   456,
+   412
+  ]
+ },
+ {
+  "name": "db_avg_choice_0",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 2.076120376586914,
+   "width": 453.94647216796875,
+   "height": 644.8971557617188
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 228.0,
+   "z": 100.0,
+   "w": 324.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -4818186011172169825
+  },
+  "dep": "icon-0",
+  "path_id": -9169495676832129159,
+  "container": "assets/assetbundles/icon/avgchoice/db_avg_choice_0.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/goDefault_1/goUnknown_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/goDefault_1/goUnknown_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/goDefault_1/goUnknown_1 [Image.m_Sprite]"
+  ],
+  "use_count": 3,
+  "texture_dep": "icon-0",
+  "texture_name": "db_avg_choice_0",
+  "texture_size": [
+   456,
+   648
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/db_avg_choice_0.png",
+  "exported": "sprites/icon-0__db_avg_choice_0.png",
+  "export_size": [
+   454,
+   645
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   455,
+   646
+  ]
+ },
+ {
+  "name": "AvgPersonality_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.07612049579620361,
+   "width": 296.0,
+   "height": 343.92388916015625
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 148.0,
+   "z": 100.0,
+   "w": 172.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 6203642375822489280
+  },
+  "dep": "icon-2",
+  "path_id": 2277864851919114347,
+  "container": "assets/assetbundles/icon/avgchoice/avgpersonality_3.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3/imgbg/little_body [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "icon-2",
+  "texture_name": "AvgPersonality_3",
+  "texture_size": [
+   296,
+   344
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/avgpersonality_3.png",
+  "exported": "sprites/icon-2__AvgPersonality_3.png",
+  "export_size": [
+   296,
+   344
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   296,
+   344
+  ]
+ },
+ {
+  "name": "B",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 14.076120376586914,
+   "y": 3.076120376586914,
+   "width": 59.84776306152344,
+   "height": 60.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 43.5,
+   "z": 100.0,
+   "w": 34.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 5495691288104430190
+  },
+  "dep": "icon-7",
+  "path_id": 5314014555994296799,
+  "container": "assets/assetbundles/icon/gamepad/b.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/ActionBar/goAction/imgAction [Image.m_Sprite]",
+   "Avg_6_Menu/----SafeAreaRoot----/ActionBar/goAction/imgAction2 [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/ActionBar/goAction/imgAction [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/ActionBar/goAction/imgAction2 [Image.m_Sprite]"
+  ],
+  "use_count": 4,
+  "texture_dep": "icon-7",
+  "texture_name": "B",
+  "texture_size": [
+   87,
+   69
+  ],
+  "texture_container": "assets/assetbundles/icon/gamepad/b.png",
+  "exported": "sprites/icon-7__B.png",
+  "export_size": [
+   60,
+   61
+  ],
+  "crop_box_pil": [
+   14,
+   5,
+   74,
+   66
+  ]
+ },
+ {
+  "name": "XboxOne_A",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 13.076120376586914,
+   "y": 4.076120376586914,
+   "width": 59.84776306152344,
+   "height": 60.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 43.5,
+   "z": 100.0,
+   "w": 34.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1964837728878561780
+  },
+  "dep": "icon-9",
+  "path_id": -7334160465848052549,
+  "container": "assets/assetbundles/icon/gamepad/xboxone_a.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/btnCancel/AnimRoot/General/imgAction [Image.m_Sprite]",
+   "Avg_6_Menu/----Intro----/t_window/btnConfirm1/AnimRoot/General/imgAction [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "icon-9",
+  "texture_name": "XboxOne_A",
+  "texture_size": [
+   87,
+   69
+  ],
+  "texture_container": "assets/assetbundles/icon/gamepad/xboxone_a.png",
+  "exported": "sprites/icon-9__XboxOne_A.png",
+  "export_size": [
+   60,
+   61
+  ],
+  "crop_box_pil": [
+   13,
+   4,
+   73,
+   65
+  ]
+ },
+ {
+  "name": "db_avg_character_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 2.0267510414123535,
+   "width": 453.94647216796875,
+   "height": 644.946533203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 228.0,
+   "z": 100.0,
+   "w": 324.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -5562726304790339182
+  },
+  "dep": "icon-a",
+  "path_id": -3777537175564457737,
+  "container": "assets/assetbundles/icon/avgchoice/db_avg_character_2.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/db [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/imgBright_1 [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "icon-a",
+  "texture_name": "db_avg_character_2",
+  "texture_size": [
+   456,
+   648
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/db_avg_character_2.png",
+  "exported": "sprites/icon-a__db_avg_character_2.png",
+  "export_size": [
+   454,
+   645
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   455,
+   646
+  ]
+ },
+ {
+  "name": "AvgPersonality_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 252.0,
+   "height": 340.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 126.0,
+   "z": 100.0,
+   "w": 170.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -5269264933240964416
+  },
+  "dep": "icon-a",
+  "path_id": 2194917339849681336,
+  "container": "assets/assetbundles/icon/avgchoice/avgpersonality_2.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/little_body [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "icon-a",
+  "texture_name": "AvgPersonality_2",
+  "texture_size": [
+   252,
+   340
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/avgpersonality_2.png",
+  "exported": "sprites/icon-a__AvgPersonality_2.png",
+  "export_size": [
+   252,
+   340
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   252,
+   340
+  ]
+ },
+ {
+  "name": "db_avg_character_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 2.0267510414123535,
+   "width": 453.94647216796875,
+   "height": 644.946533203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 228.0,
+   "z": 100.0,
+   "w": 324.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -3214425616401115372
+  },
+  "dep": "icon-b",
+  "path_id": 7185545281048753840,
+  "container": "assets/assetbundles/icon/avgchoice/db_avg_character_3.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3/db [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/C/Choice_1/imgBright_1 [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "icon-b",
+  "texture_name": "db_avg_character_3",
+  "texture_size": [
+   456,
+   648
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/db_avg_character_3.png",
+  "exported": "sprites/icon-b__db_avg_character_3.png",
+  "export_size": [
+   454,
+   645
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   455,
+   646
+  ]
+ },
+ {
+  "name": "avg1_103_002",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 103.84776306152344,
+   "height": 103.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 52.0,
+   "z": 100.0,
+   "w": 52.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -497214055941877098
+  },
+  "dep": "icon-b",
+  "path_id": 874914021271321348,
+  "container": "assets/assetbundles/icon/avghead/avg1_103/avg1_103_002.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgRightBg/imgRightHeadIcon [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "icon-b",
+  "texture_name": "avg1_103_002",
+  "texture_size": [
+   104,
+   104
+  ],
+  "texture_container": "assets/assetbundles/icon/avghead/avg1_103/avg1_103_002.png",
+  "exported": "sprites/icon-b__avg1_103_002.png",
+  "export_size": [
+   104,
+   104
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   104,
+   104
+  ]
+ },
+ {
+  "name": "db_avg_choice_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 5.0267510414123535,
+   "y": 4.076120376586914,
+   "width": 453.94647216796875,
+   "height": 704.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 232.0,
+   "z": 100.0,
+   "w": 356.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1433282185111967803
+  },
+  "dep": "icon-e",
+  "path_id": 7730884503498718996,
+  "container": "assets/assetbundles/icon/avgchoice/db_avg_choice_2.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/D/Choice_1/goDefault_1/choice_bg [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "icon-e",
+  "texture_name": "db_avg_choice_2",
+  "texture_size": [
+   464,
+   712
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/db_avg_choice_2.png",
+  "exported": "sprites/icon-e__db_avg_choice_2.png",
+  "export_size": [
+   454,
+   705
+  ],
+  "crop_box_pil": [
+   5,
+   3,
+   459,
+   708
+  ]
+ },
+ {
+  "name": "db_avg_character_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 2.0267510414123535,
+   "width": 453.94647216796875,
+   "height": 644.946533203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 228.0,
+   "z": 100.0,
+   "w": 324.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -4387213958715762911
+  },
+  "dep": "icon-f",
+  "path_id": -5182673781082720938,
+  "container": "assets/assetbundles/icon/avgchoice/db_avg_character_1.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/t_personality_1/db [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/imgBright_1 [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "icon-f",
+  "texture_name": "db_avg_character_1",
+  "texture_size": [
+   456,
+   648
+  ],
+  "texture_container": "assets/assetbundles/icon/avgchoice/db_avg_character_1.png",
+  "exported": "sprites/icon-f__db_avg_character_1.png",
+  "export_size": [
+   454,
+   645
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   455,
+   646
+  ]
+ },
+ {
+  "name": "avg3_999_002",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.07612049579620361,
+   "width": 103.89713287353516,
+   "height": 103.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 52.0,
+   "z": 100.0,
+   "w": 52.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 8399774049505211298
+  },
+  "dep": "icon-f",
+  "path_id": 2400247488299353401,
+  "container": "assets/assetbundles/icon/avghead/avg3_999/avg3_999_002.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goLeftHead/imgHeadBg/imgHead [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goRightHead/imgHeadBg/imgHead [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/goTempLeftHead/imgHeadBg/imgHead [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/goTempRightHead/imgHeadBg/imgHead [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/goFixedHead/imgHeadBg/imgHead [Image.m_Sprite]"
+  ],
+  "use_count": 5,
+  "texture_dep": "icon-f",
+  "texture_name": "avg3_999_002",
+  "texture_size": [
+   104,
+   104
+  ],
+  "texture_container": "assets/assetbundles/icon/avghead/avg3_999/avg3_999_002.png",
+  "exported": "sprites/icon-f__avg3_999_002.png",
+  "export_size": [
+   104,
+   104
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   104,
+   104
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice09",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.02675098180770874,
+   "width": 114.88097381591797,
+   "height": 143.89712524414062
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 58.0,
+   "z": 100.0,
+   "w": 72.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -4358800831689886120
+  },
+  "dep": "ui_avg",
+  "path_id": -1598179685711598157,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice09.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/imgbg_2 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice09",
+  "texture_size": [
+   116,
+   144
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice09.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice09.png",
+  "export_size": [
+   115,
+   144
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   115,
+   144
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice06",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 0.012912571430206299,
+   "width": 33.946495056152344,
+   "height": 47.950801849365234
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 18.0,
+   "z": 100.0,
+   "w": 24.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 5920134007711853765
+  },
+  "dep": "ui_avg",
+  "path_id": -2583128909518300183,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice06.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3/imgbg/little_body/emjoy_2 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice06",
+  "texture_size": [
+   36,
+   48
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice06.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice06.png",
+  "export_size": [
+   34,
+   48
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   35,
+   48
+  ]
+ },
+ {
+  "name": "avg_tstyle_3_car_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 56.0,
+   "height": 56.0
+  },
+  "settingsRaw": 0,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 28.0,
+   "z": 100.0,
+   "w": 28.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -2403010279293675221
+  },
+  "dep": "ui_avg",
+  "path_id": -3363007137738099981,
+  "container": "assets/assetbundles/ui/avg/animtrans/texture/avg_tstyle_3_car_2.png",
+  "uses": [
+   "Avg_3_Transition/AvgTrans_3/Car/Pcar/img2/imgCar1 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_3/Car/Pcar/img3/imgCar1 [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_avg",
+  "texture_name": "avg_tstyle_3_car_2",
+  "texture_size": [
+   56,
+   56
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/animtrans/texture/avg_tstyle_3_car_2.png",
+  "exported": "sprites/ui_avg__avg_tstyle_3_car_2.png",
+  "export_size": [
+   56,
+   56
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   56,
+   56
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_05",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 92.0,
+   "height": 92.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 46.0,
+   "z": 100.0,
+   "w": 46.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -7653407511010192801
+  },
+  "dep": "ui_avg",
+  "path_id": -4826424216829948333,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_05.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot1/imgCircle05 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_05",
+  "texture_size": [
+   92,
+   92
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_05.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_05.png",
+  "export_size": [
+   92,
+   92
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   92,
+   92
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_06",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 92.0,
+   "height": 92.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 46.0,
+   "z": 100.0,
+   "w": 46.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 8647126645683232975
+  },
+  "dep": "ui_avg",
+  "path_id": -6450180540064835256,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_06.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot1/imgCircle06 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_06",
+  "texture_size": [
+   92,
+   92
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_06.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_06.png",
+  "export_size": [
+   92,
+   92
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   92,
+   92
+  ]
+ },
+ {
+  "name": "avg_tstyle_3_car_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 256.0,
+   "height": 128.0
+  },
+  "settingsRaw": 0,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 128.0,
+   "z": 100.0,
+   "w": 64.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1157299177248537075
+  },
+  "dep": "ui_avg",
+  "path_id": -6956335563645768672,
+  "container": "assets/assetbundles/ui/avg/animtrans/texture/avg_tstyle_3_car_1.png",
+  "uses": [
+   "Avg_3_Transition/AvgTrans_3/Car/Pcar/img1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "avg_tstyle_3_car_1",
+  "texture_size": [
+   256,
+   128
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/animtrans/texture/avg_tstyle_3_car_1.png",
+  "exported": "sprites/ui_avg__avg_tstyle_3_car_1.png",
+  "export_size": [
+   256,
+   128
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   256,
+   128
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_02",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 128.0,
+   "height": 128.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 64.0,
+   "z": 100.0,
+   "w": 64.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 2855049367102675493
+  },
+  "dep": "ui_avg",
+  "path_id": -7918068955345414826,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_02.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot1/imgCircle02 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_02",
+  "texture_size": [
+   128,
+   128
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_02.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_02.png",
+  "export_size": [
+   128,
+   128
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   128,
+   128
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.062114953994751,
+   "y": 2.0267510414123535,
+   "width": 528.8617553710938,
+   "height": 472.9603271484375
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 266.0,
+   "z": 100.0,
+   "w": 238.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -258158325565166995
+  },
+  "dep": "ui_avg",
+  "path_id": -854700187466264531,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice01.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/t_personality_1/imgbg/imgbg_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice01",
+  "texture_size": [
+   532,
+   476
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice01.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice01.png",
+  "export_size": [
+   529,
+   473
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   530,
+   474
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice08",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0761204957962036,
+   "width": 231.89712524414062,
+   "height": 249.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 116.0,
+   "z": 100.0,
+   "w": 126.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -5569685292501100041
+  },
+  "dep": "ui_avg",
+  "path_id": -8760084801886659189,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice08.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/imgbg_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice08",
+  "texture_size": [
+   232,
+   252
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice08.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice08.png",
+  "export_size": [
+   232,
+   250
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   232,
+   251
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice10",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.051316738128662,
+   "width": 954.9109497070312,
+   "height": 982.9357299804688
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 478.0,
+   "z": 100.0,
+   "w": 492.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 7520619670334943331
+  },
+  "dep": "ui_avg",
+  "path_id": -9147371644301191251,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice10.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/imgbgRoot/Image_3 [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/imgbgRoot/Image_4 [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/imgbgRoot/Image_5 [Image.m_Sprite]"
+  ],
+  "use_count": 3,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice10",
+  "texture_size": [
+   956,
+   984
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice10.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice10.png",
+  "export_size": [
+   955,
+   983
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   955,
+   983
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_04",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0761204957962036,
+   "width": 170.84774780273438,
+   "height": 170.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 86.0,
+   "z": 100.0,
+   "w": 86.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -2741582868520962990
+  },
+  "dep": "ui_avg",
+  "path_id": 2235688739967725978,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_04.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot3/imgCircle04 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_04",
+  "texture_size": [
+   172,
+   172
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_04.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_04.png",
+  "export_size": [
+   171,
+   171
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   171,
+   171
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice05",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.051316738128662,
+   "width": 114.86567687988281,
+   "height": 89.87256622314453
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 58.0,
+   "z": 100.0,
+   "w": 46.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 6084015251440063063
+  },
+  "dep": "ui_avg",
+  "path_id": 2269211977619603356,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice05.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3/imgbg/little_body/emjoy_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice05",
+  "texture_size": [
+   116,
+   92
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice05.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice05.png",
+  "export_size": [
+   115,
+   90
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   115,
+   91
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice03",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 62.847755432128906,
+   "height": 59.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 32.0,
+   "z": 100.0,
+   "w": 30.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -138206794381643494
+  },
+  "dep": "ui_avg",
+  "path_id": 3056493411655262905,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice03.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/t_personality_1/imgbg/little_body/emjoy_2 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice03",
+  "texture_size": [
+   64,
+   60
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice03.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice03.png",
+  "export_size": [
+   63,
+   60
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   63,
+   60
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_08",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 148.0,
+   "height": 148.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 74.0,
+   "z": 100.0,
+   "w": 74.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -3554448298698948832
+  },
+  "dep": "ui_avg",
+  "path_id": 3227073890589715087,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_08.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot4/imgCircle08 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_08",
+  "texture_size": [
+   148,
+   148
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_08.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_08.png",
+  "export_size": [
+   148,
+   148
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   148,
+   148
+  ]
+ },
+ {
+  "name": "fx_bg_avg_select",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 2400.0,
+   "height": 1700.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 1200.0,
+   "z": 100.0,
+   "w": 850.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 3906124095822931781
+  },
+  "dep": "ui_avg",
+  "path_id": 3278724277308466561,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_bg_avg_select.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_bg_avg_select",
+  "texture_size": [
+   2400,
+   1700
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_bg_avg_select.png",
+  "exported": "sprites/ui_avg__fx_bg_avg_select.png",
+  "export_size": [
+   2400,
+   1700
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   2400,
+   1700
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_03",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 1.0761204957962036,
+   "width": 137.84774780273438,
+   "height": 137.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 70.0,
+   "z": 100.0,
+   "w": 70.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 4613041984943416745
+  },
+  "dep": "ui_avg",
+  "path_id": 3650291898564357310,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_03.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot2/imgCircle03 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_03",
+  "texture_size": [
+   140,
+   140
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_03.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_03.png",
+  "export_size": [
+   138,
+   138
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   139,
+   139
+  ]
+ },
+ {
+  "name": "avg_t_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 175.0,
+   "y": 0.0,
+   "z": 175.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 356.0,
+   "height": 328.0
+  },
+  "settingsRaw": 0,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 178.0,
+   "z": 100.0,
+   "w": 164.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -7286506215068715395
+  },
+  "dep": "ui_avg",
+  "path_id": 4784759884754718537,
+  "container": "assets/assetbundles/ui/avg/animtrans/texture/avg_t_01.png",
+  "uses": [
+   "Avg_3_Transition/AvgTrans_1/SControl/Pcontrol/0 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_1/SControl/Pcontrol/1 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_1/SControl/Pcontrol/2 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_1/SControl/Pcontrol/3 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_1/SControl/Pcontrol/4 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_1/SControl/Pcontrol/5 [Image.m_Sprite]"
+  ],
+  "use_count": 18,
+  "texture_dep": "ui_avg",
+  "texture_name": "avg_t_01",
+  "texture_size": [
+   356,
+   328
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/animtrans/texture/avg_t_01.png",
+  "exported": "sprites/ui_avg__avg_t_01.png",
+  "export_size": [
+   356,
+   328
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   356,
+   328
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0761204957962036,
+   "width": 1595.84765625,
+   "height": 1594.84765625
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 798.0,
+   "z": 100.0,
+   "w": 798.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -7272230186989929570
+  },
+  "dep": "ui_avg",
+  "path_id": 5046421097643013168,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_01.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_01",
+  "texture_size": [
+   1596,
+   1596
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_01.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_01.png",
+  "export_size": [
+   1596,
+   1595
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   1596,
+   1595
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice04",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 0.07612049579620361,
+   "width": 124.96034240722656,
+   "height": 95.90409088134766
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 64.0,
+   "z": 100.0,
+   "w": 48.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -7883642450344063389
+  },
+  "dep": "ui_avg",
+  "path_id": 5400409198118776384,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice04.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/t_personality_2/imgbg/little_body/emjoy_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice04",
+  "texture_size": [
+   128,
+   96
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice04.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice04.png",
+  "export_size": [
+   125,
+   96
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   126,
+   96
+  ]
+ },
+ {
+  "name": "avg_tstyle_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1024.0,
+   "height": 256.0
+  },
+  "settingsRaw": 0,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 512.0,
+   "z": 100.0,
+   "w": 128.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -1492515703005265191
+  },
+  "dep": "ui_avg",
+  "path_id": 5903057770899097132,
+  "container": "assets/assetbundles/ui/avg/animtrans/texture/avg_tstyle_3.png",
+  "uses": [
+   "Avg_3_Transition/AvgTrans_3/BG/PTimg/imgD1 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_3/BG/PTimg/imgD2 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_3/BG/PTimg/imgU1 [Image.m_Sprite]",
+   "Avg_3_Transition/AvgTrans_3/BG/PTimg/imgU2 [Image.m_Sprite]"
+  ],
+  "use_count": 4,
+  "texture_dep": "ui_avg",
+  "texture_name": "avg_tstyle_3",
+  "texture_size": [
+   1024,
+   256
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/animtrans/texture/avg_tstyle_3.png",
+  "exported": "sprites/ui_avg__avg_tstyle_3.png",
+  "export_size": [
+   1024,
+   256
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   1024,
+   256
+  ]
+ },
+ {
+  "name": "fx_avg11_circle_07",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 1.0761204957962036,
+   "width": 133.84774780273438,
+   "height": 134.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 68.0,
+   "z": 100.0,
+   "w": 68.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 9074450518333589793
+  },
+  "dep": "ui_avg",
+  "path_id": 7210426987648873532,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_07.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/fx/circle/imgCircle/RotationRoot2/imgCircle07 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg11_circle_07",
+  "texture_size": [
+   136,
+   136
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg11_circle_07.png",
+  "exported": "sprites/ui_avg__fx_avg11_circle_07.png",
+  "export_size": [
+   134,
+   135
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   135,
+   135
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice11",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 392.0,
+   "height": 376.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 196.0,
+   "z": 100.0,
+   "w": 188.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -1763565690461374498
+  },
+  "dep": "ui_avg",
+  "path_id": 7852383486783874973,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice11.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/C/Choice_1/goDefault_1/t_personality_3/imgbg/imgbg_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice11",
+  "texture_size": [
+   392,
+   376
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice11.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice11.png",
+  "export_size": [
+   392,
+   376
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   392,
+   376
+  ]
+ },
+ {
+  "name": "fx_avg7_PersonalityChoice02",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0429079532623291,
+   "y": 1.0267510414123535,
+   "width": 107.88097381591797,
+   "height": 98.89713287353516
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 54.0,
+   "z": 100.0,
+   "w": 50.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 7306601184729396133
+  },
+  "dep": "ui_avg",
+  "path_id": 9144515086829008824,
+  "container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice02.png",
+  "uses": [
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/t_personality_1/imgbg/little_body/emjoy_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_avg",
+  "texture_name": "fx_avg7_PersonalityChoice02",
+  "texture_size": [
+   108,
+   100
+  ],
+  "texture_container": "assets/assetbundles/ui/avg/fx/textures/fx_avg7_personalitychoice02.png",
+  "exported": "sprites/ui_avg__fx_avg7_PersonalityChoice02.png",
+  "export_size": [
+   108,
+   99
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   108,
+   99
+  ]
+ },
+ {
+  "name": "zs_avg_time_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 911.8809814453125,
+   "height": 1703.84765625
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 456.0,
+   "z": 100.0,
+   "w": 852.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 2639663834717112787
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -113311282864706530,
+  "container": "assets/assetbundles/ui/big_sprites/zs_avg_time_2.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----TimeHeading----/Image1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_avg_time_2",
+  "texture_size": [
+   912,
+   1704
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_avg_time_2.png",
+  "exported": "sprites/ui_big_sprites__zs_avg_time_2.png",
+  "export_size": [
+   912,
+   1704
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   912,
+   1704
+  ]
+ },
+ {
+  "name": "db_avg_think02",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 63.92387771606445,
+   "height": 56.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 32.0,
+   "z": 100.0,
+   "w": 28.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -1528979031509025407
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1464524216515718430,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_think02.png",
+  "uses": [
+   "Avg_7_Choice/----main_role_choice----/db_avg_think/db_avg_think02 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_think02",
+  "texture_size": [
+   64,
+   56
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_think02.png",
+  "exported": "sprites/ui_big_sprites__db_avg_think02.png",
+  "export_size": [
+   64,
+   56
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   64,
+   56
+  ]
+ },
+ {
+  "name": "zz_avg_mood_right",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 6.076120376586914,
+   "y": 6.076120376586914,
+   "width": 535.8477783203125,
+   "height": 607.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 274.0,
+   "z": 100.0,
+   "w": 310.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -2827472623229036275
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1468199743885482218,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_right.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_1/rtFrameOffset/rtFramePos/goCharMask [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_3/rtFrameOffset/rtFramePos/goCharMask [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_right",
+  "texture_size": [
+   548,
+   620
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_right.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_right.png",
+  "export_size": [
+   536,
+   608
+  ],
+  "crop_box_pil": [
+   6,
+   6,
+   542,
+   614
+  ]
+ },
+ {
+  "name": "zz_avg_mood_mid_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 1.0761204957962036,
+   "width": 520.8477783203125,
+   "height": 293.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 262.0,
+   "z": 100.0,
+   "w": 148.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -7312510289621476116
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1641297658916822015,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_mid_2.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_2/rtFrameOffset/rtFramePos/goBlackEdge [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_mid_2",
+  "texture_size": [
+   524,
+   296
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_mid_2.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_mid_2.png",
+  "export_size": [
+   521,
+   294
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   522,
+   295
+  ]
+ },
+ {
+  "name": "zz_avg_q_dialog_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 89.1986083984375,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.012912571430206299,
+   "y": 1.0129125118255615,
+   "width": 2047.910888671875,
+   "height": 701.9441528320312
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 89.1986083984375,
+   "y": 1024.0,
+   "z": 89.1986083984375,
+   "w": 351.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 3830356470569876081
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1733149443804831085,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_q_dialog_2.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----FullScreen----/imgContentBg_FS [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_q_dialog_2",
+  "texture_size": [
+   2048,
+   703
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_q_dialog_2.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_q_dialog_2.png",
+  "export_size": [
+   2048,
+   702
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   2048,
+   702
+  ]
+ },
+ {
+  "name": "db_avg_big_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1468.0,
+   "height": 1700.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 734.0,
+   "z": 100.0,
+   "w": 850.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1921544344032466509
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1751618768789357037,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_big_1.png",
+  "uses": [
+   "Avg_5_Phone/----main_role----/db_avg_big_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----main_role_choice----/db_avg_big_1 [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_big_1",
+  "texture_size": [
+   1468,
+   1700
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_big_1.png",
+  "exported": "sprites/ui_big_sprites__db_avg_big_1.png",
+  "export_size": [
+   1468,
+   1700
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   1468,
+   1700
+  ]
+ },
+ {
+  "name": "avg_camera_0",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 357.0,
+   "y": 161.0,
+   "z": 357.0,
+   "w": 161.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0761204957962036,
+   "width": 727.8477783203125,
+   "height": 337.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 364.0,
+   "z": 100.0,
+   "w": 170.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 3110270467850212792
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1882455399348939506,
+  "container": "assets/assetbundles/ui/big_sprites/avg_camera_0.png",
+  "uses": [
+   "Avg_4_Talk/====CameraAperture====/CameraAperture/CameraFrame [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "avg_camera_0",
+  "texture_size": [
+   728,
+   340
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/avg_camera_0.png",
+  "exported": "sprites/ui_big_sprites__avg_camera_0.png",
+  "export_size": [
+   728,
+   338
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   728,
+   339
+  ]
+ },
+ {
+  "name": "db_phone_emoji",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 36.0,
+   "y": 25.0,
+   "z": 38.0,
+   "w": 49.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 2.076120376586914,
+   "width": 810.8971557617188,
+   "height": 324.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 406.0,
+   "z": 100.0,
+   "w": 164.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -5234117142120436563
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -1886347328969484147,
+  "container": "assets/assetbundles/ui/big_sprites/db_phone_emoji.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/imgBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_phone_emoji",
+  "texture_size": [
+   812,
+   328
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_phone_emoji.png",
+  "exported": "sprites/ui_big_sprites__db_phone_emoji.png",
+  "export_size": [
+   811,
+   325
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   811,
+   326
+  ]
+ },
+ {
+  "name": "zz_avg_wait_white_0",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 448.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 15.076120376586914,
+   "y": 451.0267639160156,
+   "width": 34.847755432128906,
+   "height": 53.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 32.0,
+   "z": 100.0,
+   "w": 480.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 3820577133661743410
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -235362340270215131,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_wait_white.png",
+  "uses": [
+   "Avg_4_Talk/rtWaiting_White/goWaitingAnim_White [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_wait_white",
+  "texture_size": [
+   512,
+   512
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_wait_white.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_wait_white_0.png",
+  "export_size": [
+   35,
+   54
+  ],
+  "crop_box_pil": [
+   15,
+   7,
+   50,
+   61
+  ]
+ },
+ {
+  "name": "zs_avg_time_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.03197181224822998,
+   "y": 2.051316738128662,
+   "width": 519.8919067382812,
+   "height": 1120.87255859375
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 260.0,
+   "z": 100.0,
+   "w": 562.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 5237496170572225244
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -2449670379601855367,
+  "container": "assets/assetbundles/ui/big_sprites/zs_avg_time_3.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----TimeHeading----/Image3 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_avg_time_3",
+  "texture_size": [
+   520,
+   1124
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_avg_time_3.png",
+  "exported": "sprites/ui_big_sprites__zs_avg_time_3.png",
+  "export_size": [
+   520,
+   1121
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   520,
+   1122
+  ]
+ },
+ {
+  "name": "db_avg_big_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1055.923828125,
+   "height": 1552.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 528.0,
+   "z": 100.0,
+   "w": 776.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 7736761347967150478
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -2905040135578688097,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_big_2.png",
+  "uses": [
+   "Avg_5_Phone/----main_role----/db_avg_big_1/db_avg_big_2 [Image.m_Sprite]",
+   "Avg_7_Choice/----main_role_choice----/db_avg_big_1/db_avg_big_2 [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_big_2",
+  "texture_size": [
+   1056,
+   1552
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_big_2.png",
+  "exported": "sprites/ui_big_sprites__db_avg_big_2.png",
+  "export_size": [
+   1056,
+   1552
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   1056,
+   1552
+  ]
+ },
+ {
+  "name": "zz_avg_mood_big_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 6.076120376586914,
+   "y": 5.076120376586914,
+   "width": 759.9109497070312,
+   "height": 637.9109497070312
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 386.0,
+   "z": 100.0,
+   "w": 324.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -4119525214040396218
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -3308325575208526048,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_big_1.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_4/rtFrameOffset/rtFramePos/goFrameBgMask [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_4/rtFrameOffset/rtFramePos/goCharMask [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_5/rtFrameOffset/rtFramePos/goFrameBgMask [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_5/rtFrameOffset/rtFramePos/goCharMask [Image.m_Sprite]"
+  ],
+  "use_count": 4,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_big_1",
+  "texture_size": [
+   772,
+   648
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_big_1.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_big_1.png",
+  "export_size": [
+   760,
+   638
+  ],
+  "crop_box_pil": [
+   6,
+   5,
+   766,
+   643
+  ]
+ },
+ {
+  "name": "zz_avg_mood_mid",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 6.076120376586914,
+   "y": 6.076120376586914,
+   "width": 510.8477783203125,
+   "height": 608.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 262.0,
+   "z": 100.0,
+   "w": 310.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 5216571995762849348
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -3960801117412029234,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_mid.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_2/rtFrameOffset/rtFramePos/goCharMask [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_mid",
+  "texture_size": [
+   524,
+   620
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_mid.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_mid.png",
+  "export_size": [
+   511,
+   609
+  ],
+  "crop_box_pil": [
+   6,
+   5,
+   517,
+   614
+  ]
+ },
+ {
+  "name": "zz_avg_q_dialog",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 12.0,
+   "y": 0.0,
+   "z": 12.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 2.076120376586914,
+   "width": 53.897125244140625,
+   "height": 696.9109497070312
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 28.0,
+   "z": 100.0,
+   "w": 350.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 5173560197367300396
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -466442011491355361,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_q_dialog.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CGTalk----/imgContentBg_CGTalk [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_q_dialog",
+  "texture_size": [
+   56,
+   700
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_q_dialog.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_q_dialog.png",
+  "export_size": [
+   54,
+   697
+  ],
+  "crop_box_pil": [
+   1,
+   1,
+   55,
+   698
+  ]
+ },
+ {
+  "name": "db_avg_think03",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 48.0,
+   "height": 40.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 24.0,
+   "z": 100.0,
+   "w": 20.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1960989072133668053
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -4681307452602528857,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_think03.png",
+  "uses": [
+   "Avg_7_Choice/----main_role_choice----/db_avg_think/db_avg_think03 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_think03",
+  "texture_size": [
+   48,
+   40
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_think03.png",
+  "exported": "sprites/ui_big_sprites__db_avg_think03.png",
+  "export_size": [
+   48,
+   40
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   48,
+   40
+  ]
+ },
+ {
+  "name": "db_avg_chat_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 0.07612049579620361,
+   "width": 1521.84765625,
+   "height": 287.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 762.0,
+   "z": 100.0,
+   "w": 144.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 7721218454777605257
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -4891386042906088718,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_chat_1.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/imgContentBg_Talk [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/imgContentBg_Say [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_chat_1",
+  "texture_size": [
+   1524,
+   288
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_chat_1.png",
+  "exported": "sprites/ui_big_sprites__db_avg_chat_1.png",
+  "export_size": [
+   1522,
+   288
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   1523,
+   288
+  ]
+ },
+ {
+  "name": "zz_avg_mood_big_3_0",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 1011.5862426757812
+  },
+  "m_PixelsToUnits": 87.3563232421875,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 255.02674865722656,
+   "y": 1244.613037109375,
+   "width": 94.89714050292969,
+   "height": 26.960342407226562
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 87.3563232421875,
+   "y": 341.5,
+   "z": 87.3563232421875,
+   "w": 1264.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 6675603648680778924
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -4985907913284038269,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_big_3.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_4/rtFrameOffset/rtFramePos/goFrameBg [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_5/rtFrameOffset/rtFramePos/goFrameBg [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_big_3",
+  "texture_size": [
+   2048,
+   1520
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_big_3.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_big_3_0.png",
+  "export_size": [
+   95,
+   27
+  ],
+  "crop_box_pil": [
+   255,
+   248,
+   350,
+   275
+  ]
+ },
+ {
+  "name": "db_avg_present_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.012912571430206299,
+   "y": 1.0761204957962036,
+   "width": 870.9109497070312,
+   "height": 173.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 436.0,
+   "z": 100.0,
+   "w": 88.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -5503909977199425654
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -5183322527233576449,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_present_2.png",
+  "uses": [
+   "Avg_6_Menu/----NewCharIntro----/animUI/db_avg_present_2 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_present_2",
+  "texture_size": [
+   872,
+   176
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_present_2.png",
+  "exported": "sprites/ui_big_sprites__db_avg_present_2.png",
+  "export_size": [
+   871,
+   174
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   871,
+   175
+  ]
+ },
+ {
+  "name": "zz_avg_wait_0",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 448.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 15.076120376586914,
+   "y": 451.0267639160156,
+   "width": 34.847755432128906,
+   "height": 53.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 32.0,
+   "z": 100.0,
+   "w": 480.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -1207845647929293489
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -5807928251745358342,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_wait.png",
+  "uses": [
+   "Avg_4_Talk/rtWaiting/goWaitingAnim [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_wait",
+  "texture_size": [
+   512,
+   512
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_wait.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_wait_0.png",
+  "export_size": [
+   35,
+   54
+  ],
+  "crop_box_pil": [
+   15,
+   7,
+   50,
+   61
+  ]
+ },
+ {
+  "name": "zs_avg_chat_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 2.076120376586914,
+   "width": 514.8477783203125,
+   "height": 129.9238739013672
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 258.0,
+   "z": 100.0,
+   "w": 66.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 8486352718678524357
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -5831497263620412371,
+  "container": "assets/assetbundles/ui/big_sprites/zs_avg_chat_1.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/imgFrame_Say [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_avg_chat_1",
+  "texture_size": [
+   516,
+   132
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_avg_chat_1.png",
+  "exported": "sprites/ui_big_sprites__zs_avg_chat_1.png",
+  "export_size": [
+   515,
+   130
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   516,
+   130
+  ]
+ },
+ {
+  "name": "db_avg_name_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 11.0,
+   "y": 0.0,
+   "z": 30.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 492.0,
+   "height": 104.0
+  },
+  "settingsRaw": 0,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 246.0,
+   "z": 100.0,
+   "w": 52.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 8807002848107699221
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -6293198886213739012,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_name_1.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/imgTalkNameBg [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/imgTalkNameBg_1L [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1R----/imgTalkNameBg_1R [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_2L----/imgTalkNameBg_2L [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_2R----/imgTalkNameBg_2R [Image.m_Sprite]"
+  ],
+  "use_count": 5,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_name_1",
+  "texture_size": [
+   492,
+   104
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_name_1.png",
+  "exported": "sprites/ui_big_sprites__db_avg_name_1.png",
+  "export_size": [
+   492,
+   104
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   492,
+   104
+  ]
+ },
+ {
+  "name": "db_avg_chat_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 19.076120376586914,
+   "y": 0.07612049579620361,
+   "width": 1159.8970947265625,
+   "height": 287.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 590.0,
+   "z": 100.0,
+   "w": 144.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 888917383736175478
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -6494137523410146387,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_chat_3.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/imgContentBg_Dialog_1L [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1R----/imgContentBg_Dialog_1R [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_2L----/imgContentBg_Dialog_2L [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_2R----/imgContentBg_Dialog_2R [Image.m_Sprite]"
+  ],
+  "use_count": 4,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_chat_3",
+  "texture_size": [
+   1180,
+   288
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_chat_3.png",
+  "exported": "sprites/ui_big_sprites__db_avg_chat_3.png",
+  "export_size": [
+   1160,
+   288
+  ],
+  "crop_box_pil": [
+   19,
+   0,
+   1179,
+   288
+  ]
+ },
+ {
+  "name": "zz_avg_mood_big_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 0.07612049579620361,
+   "width": 769.8991088867188,
+   "height": 647.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 386.0,
+   "z": 100.0,
+   "w": 324.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1155787845387233598
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -6842904546160269738,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_big_2.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_4/rtFrameOffset/rtFramePos/goBlackEdge [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_5/rtFrameOffset/rtFramePos/goBlackEdge [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_big_2",
+  "texture_size": [
+   772,
+   648
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_big_2.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_big_2.png",
+  "export_size": [
+   770,
+   648
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   771,
+   648
+  ]
+ },
+ {
+  "name": "db_avg_broken",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 1.0761204957962036,
+   "width": 1300.910888671875,
+   "height": 374.89288330078125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 652.0,
+   "z": 100.0,
+   "w": 188.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -8929760184848094193
+  },
+  "dep": "ui_big_sprites",
+  "path_id": -7123378410075467679,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_broken.png",
+  "uses": [
+   "Avg_3_Transition/goWordTrans/Pcontrol/L/imgdb [Image.m_Sprite]",
+   "Avg_3_Transition/goWordTrans/Pcontrol/R/imgdb [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_broken",
+  "texture_size": [
+   1304,
+   376
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_broken.png",
+  "exported": "sprites/ui_big_sprites__db_avg_broken.png",
+  "export_size": [
+   1301,
+   375
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   1302,
+   375
+  ]
+ },
+ {
+  "name": "db_avg_think01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 359.92388916015625,
+   "height": 248.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 180.0,
+   "z": 100.0,
+   "w": 124.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -706467060592279414
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 1210068376878452934,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_think01.png",
+  "uses": [
+   "Avg_7_Choice/----main_role_choice----/db_avg_think/db_avg_think01 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_think01",
+  "texture_size": [
+   360,
+   248
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_think01.png",
+  "exported": "sprites/ui_big_sprites__db_avg_think01.png",
+  "export_size": [
+   360,
+   248
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   360,
+   248
+  ]
+ },
+ {
+  "name": "zz_avg_mood_mid_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 4.076120376586914,
+   "y": 4.076120376586914,
+   "width": 514.8477783203125,
+   "height": 288.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 262.0,
+   "z": 100.0,
+   "w": 148.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -5152403053705869992
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 2406737136761830640,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_mid_1.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_2/rtFrameOffset/rtFramePos/goFrameBgMask [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_mid_1",
+  "texture_size": [
+   524,
+   296
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_mid_1.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_mid_1.png",
+  "export_size": [
+   515,
+   289
+  ],
+  "crop_box_pil": [
+   4,
+   3,
+   519,
+   292
+  ]
+ },
+ {
+  "name": "zs_avg_time_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.012912571430206299,
+   "y": 0.07612049579620361,
+   "width": 378.97418212890625,
+   "height": 767.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 190.0,
+   "z": 100.0,
+   "w": 384.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -6465195037660535161
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 2616181030911099667,
+  "container": "assets/assetbundles/ui/big_sprites/zs_avg_time_1.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----TimeHeading----/Image1/Image2 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_avg_time_1",
+  "texture_size": [
+   380,
+   768
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_avg_time_1.png",
+  "exported": "sprites/ui_big_sprites__zs_avg_time_1.png",
+  "export_size": [
+   379,
+   768
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   379,
+   768
+  ]
+ },
+ {
+  "name": "zz_avg_q_dialog_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 87.37200927734375,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.07612049579620361,
+   "width": 2048.0,
+   "height": 618.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 87.37200927734375,
+   "y": 1024.0,
+   "z": 87.37200927734375,
+   "w": 309.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 5253769809276382457
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 3793794302549572313,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_q_dialog_1.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----Center----/imgContentBg_Center [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_q_dialog_1",
+  "texture_size": [
+   2048,
+   619
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_q_dialog_1.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_q_dialog_1.png",
+  "export_size": [
+   2048,
+   619
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   2048,
+   619
+  ]
+ },
+ {
+  "name": "zs_phone_line",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 904.0,
+   "height": 60.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 452.0,
+   "z": 100.0,
+   "w": 30.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1980971287263129492
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 4206141577541139014,
+  "container": "assets/assetbundles/ui/big_sprites/zs_phone_line.png",
+  "uses": [
+   "Avg_5_Phone/goBgRoot/imgLine [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_phone_line",
+  "texture_size": [
+   904,
+   60
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_phone_line.png",
+  "exported": "sprites/ui_big_sprites__zs_phone_line.png",
+  "export_size": [
+   904,
+   60
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   904,
+   60
+  ]
+ },
+ {
+  "name": "zz_avg_mood_right_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 1.0761204957962036,
+   "width": 545.8477783203125,
+   "height": 302.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 274.0,
+   "z": 100.0,
+   "w": 152.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 2807696268060526565
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 4381349190174659569,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_right_2.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_1/rtFrameOffset/rtFramePos/goBlackEdge [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_3/rtFrameOffset/rtFramePos/goBlackEdge [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_right_2",
+  "texture_size": [
+   548,
+   304
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_right_2.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_right_2.png",
+  "export_size": [
+   546,
+   303
+  ],
+  "crop_box_pil": [
+   1,
+   0,
+   547,
+   303
+  ]
+ },
+ {
+  "name": "db_avg_chat_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.06835335493087769,
+   "y": 0.07612049579620361,
+   "width": 1599.85546875,
+   "height": 359.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 800.0,
+   "z": 100.0,
+   "w": 180.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -9176747381524907953
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 4596491577333349080,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_chat_2.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/imgContentBg_Think [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_chat_2",
+  "texture_size": [
+   1600,
+   360
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_chat_2.png",
+  "exported": "sprites/ui_big_sprites__db_avg_chat_2.png",
+  "export_size": [
+   1600,
+   360
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   1600,
+   360
+  ]
+ },
+ {
+  "name": "icon_phone_chat",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0267510414123535,
+   "width": 323.8477783203125,
+   "height": 282.8971252441406
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 162.0,
+   "z": 100.0,
+   "w": 142.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 3351263524561158594
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 5190159782258011321,
+  "container": "assets/assetbundles/ui/big_sprites/icon_phone_chat.png",
+  "uses": [
+   "Avg_5_Phone/goBgRoot/imgChat [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "icon_phone_chat",
+  "texture_size": [
+   324,
+   284
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/icon_phone_chat.png",
+  "exported": "sprites/ui_big_sprites__icon_phone_chat.png",
+  "export_size": [
+   324,
+   283
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   324,
+   283
+  ]
+ },
+ {
+  "name": "zs_avg_chat_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0761204957962036,
+   "width": 502.8477783203125,
+   "height": 154.9238739013672
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 252.0,
+   "z": 100.0,
+   "w": 78.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 3215961136810926000
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 5984389499628881390,
+  "container": "assets/assetbundles/ui/big_sprites/zs_avg_chat_2.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/imgFrame_Think [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_avg_chat_2",
+  "texture_size": [
+   504,
+   156
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_avg_chat_2.png",
+  "exported": "sprites/ui_big_sprites__zs_avg_chat_2.png",
+  "export_size": [
+   503,
+   155
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   503,
+   155
+  ]
+ },
+ {
+  "name": "zs_phone_bg",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 355.70709228515625,
+   "height": 340.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 178.0,
+   "z": 100.0,
+   "w": 170.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -7097165266669448476
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 7236514570402721844,
+  "container": "assets/assetbundles/ui/big_sprites/zs_phone_bg.png",
+  "uses": [
+   "Avg_5_Phone/goBgRoot/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zs_phone_bg",
+  "texture_size": [
+   356,
+   340
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zs_phone_bg.png",
+  "exported": "sprites/ui_big_sprites__zs_phone_bg.png",
+  "export_size": [
+   356,
+   340
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   356,
+   340
+  ]
+ },
+ {
+  "name": "avg_camera_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 283.8477783203125,
+   "height": 283.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 142.0,
+   "z": 100.0,
+   "w": 142.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 2357625686529374893
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 7502226080158041026,
+  "container": "assets/assetbundles/ui/big_sprites/avg_camera_1.png",
+  "uses": [
+   "Avg_4_Talk/====CameraAperture====/CameraAperture/CameraCenter [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "avg_camera_1",
+  "texture_size": [
+   284,
+   284
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/avg_camera_1.png",
+  "exported": "sprites/ui_big_sprites__avg_camera_1.png",
+  "export_size": [
+   284,
+   284
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   284,
+   284
+  ]
+ },
+ {
+  "name": "db_avg_present_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.051316678524017334,
+   "y": 1.0761204957962036,
+   "width": 1111.87255859375,
+   "height": 377.8876037597656
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 556.0,
+   "z": 100.0,
+   "w": 190.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 854532777342539571
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 8232328539343929410,
+  "container": "assets/assetbundles/ui/big_sprites/db_avg_present_1.png",
+  "uses": [
+   "Avg_6_Menu/----NewCharIntro----/animUI/db_avg_present_1 [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "db_avg_present_1",
+  "texture_size": [
+   1112,
+   380
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/db_avg_present_1.png",
+  "exported": "sprites/ui_big_sprites__db_avg_present_1.png",
+  "export_size": [
+   1112,
+   378
+  ],
+  "crop_box_pil": [
+   0,
+   1,
+   1112,
+   379
+  ]
+ },
+ {
+  "name": "zz_avg_mood_right_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 4.068655967712402,
+   "y": 4.076120376586914,
+   "width": 539.855224609375,
+   "height": 296.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 274.0,
+   "z": 100.0,
+   "w": 152.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 1935648735519866413
+  },
+  "dep": "ui_big_sprites",
+  "path_id": 953937851708285656,
+  "container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_right_1.png",
+  "uses": [
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_1/rtFrameOffset/rtFramePos/goFrameBgMask [Image.m_Sprite]",
+   "Avg_1_Bg/canvas_char/--char_head_frame--/rtFrame_3/rtFrameOffset/rtFramePos/goFrameBgMask [Image.m_Sprite]"
+  ],
+  "use_count": 2,
+  "texture_dep": "ui_big_sprites",
+  "texture_name": "zz_avg_mood_right_1",
+  "texture_size": [
+   548,
+   304
+  ],
+  "texture_container": "assets/assetbundles/ui/big_sprites/zz_avg_mood_right_1.png",
+  "exported": "sprites/ui_big_sprites__zz_avg_mood_right_1.png",
+  "export_size": [
+   540,
+   297
+  ],
+  "crop_box_pil": [
+   4,
+   3,
+   544,
+   300
+  ]
+ },
+ {
+  "name": "db_avg_xuanze",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 34.0,
+   "y": 0.0,
+   "z": 47.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 106.84776306152344,
+   "height": 107.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 54.0,
+   "z": 100.0,
+   "w": 54.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -1171938771049977488,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_xuanze.png",
+  "uses": [
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_1/anim_root_R_1/btn_R_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_2/anim_root_R_2/btn_R_2 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_3/anim_root_R_3/btn_R_3 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_4/anim_root_R_4/btn_R_4 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--L--/rubyTmp_Layout_L_1/anim_root_L_1/btn_L_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--L--/rubyTmp_Layout_L_2/anim_root_L_2/btn_L_2 [Image.m_Sprite]"
+  ],
+  "use_count": 8
+ },
+ {
+  "name": "btn_common_db_l_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 381.8477783203125,
+   "height": 116.89713287353516
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 191.0,
+   "z": 100.0,
+   "w": 58.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -151499424593324822,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_common_db_l_2.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/btnCancel/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/btnCancel/AnimRoot/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "zz_avg_broken2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0267510414123535,
+   "y": 1.0761204957962036,
+   "width": 688.8971557617188,
+   "height": 397.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 346.0,
+   "z": 100.0,
+   "w": 200.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -1703066472949803909,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/zz_avg_broken2.png",
+  "uses": [
+   "Avg_3_Transition/goWordTrans/Pcontrol/R [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_avg_phone_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 24.0,
+   "y": 8.0,
+   "z": 24.0,
+   "w": 24.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.07612049579620361,
+   "width": 53.946495056152344,
+   "height": 52.897125244140625
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 27.0,
+   "z": 100.0,
+   "w": 26.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -1828086749447710078,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_phone_2.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/maskInput/rtInputRoot/imgInputBg1 [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_phone_emoji",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 33.0,
+   "y": 32.0,
+   "z": 38.0,
+   "w": 34.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 93.89713287353516,
+   "height": 95.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 47.0,
+   "z": 100.0,
+   "w": 48.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -1899468833312685275,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_phone_emoji.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_common_pop_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 12.0,
+   "y": 0.0,
+   "z": 237.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.02675098180770874,
+   "width": 255.84774780273438,
+   "height": 70.89713287353516
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 128.0,
+   "z": 100.0,
+   "w": 35.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -2456248733889359135,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_common_pop_01.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/imgTitleMask/Image (1) [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/imgTitleMask/Image (1) [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "db_avg_tips_title",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 19.0,
+   "y": 0.0,
+   "z": 31.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 1.0761204957962036,
+   "width": 51.847755432128906,
+   "height": 65.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 26.0,
+   "z": 100.0,
+   "w": 34.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -2699971028862204150,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_tips_title.png",
+  "uses": [
+   "Avg_7_MajorChoice/----tips----/ImgTipsBg [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_avg_phonethink",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 70.0,
+   "y": 32.0,
+   "z": 30.0,
+   "w": 63.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 152.84774780273438,
+   "height": 138.89712524414062
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 76.5,
+   "z": 100.0,
+   "w": 69.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -2823087328694724016,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_phonethink.png",
+  "uses": [
+   "Avg_5_Phone/----main_role----/db_avg_phonethink [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----bg_role----/----role----/img_think/img_think_ [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----bg_role----/----role----/img_think/img_think_ [Image.m_Sprite]"
+  ],
+  "use_count": 3
+ },
+ {
+  "name": "db_common_property_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 45.0,
+   "y": 0.0,
+   "z": 45.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.02675098180770874,
+   "width": 103.94650268554688,
+   "height": 53.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 52.0,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -2828242376468610171,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_property_1.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/goDefault_1/goChoosed_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/goDefault_1/goChoosed_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/goDefault_1/goChoosed_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/D/Choice_1/goDefault_1/goChoosed_1 [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/A/Choice_1/goDefault_1/goChoosed_1 [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/B/Choice_1/goDefault_1/goChoosed_1 [Image.m_Sprite]"
+  ],
+  "use_count": 7
+ },
+ {
+  "name": "btn_video_skip",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.051316678524017334,
+   "width": 139.95709228515625,
+   "height": 44.921932220458984
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 70.0,
+   "z": 100.0,
+   "w": 22.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -3539585994328859459,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/05_language/btn_video_skip.png",
+  "uses": [
+   "Avg_3_Transition/AVProVideoGUI/canvas_group_a/----UI----/btnSkip/AnimRoot/imgSkip [Image.m_Sprite]",
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/btnSkip/AnimRoot/img/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "db_phone_chat_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 34.0,
+   "y": 38.0,
+   "z": 44.0,
+   "w": 40.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 4.076120376586914,
+   "y": 0.0,
+   "width": 115.92388153076172,
+   "height": 104.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 60.0,
+   "z": 100.0,
+   "w": 52.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -4031126598027741211,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_phone_chat_1.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goRight/rtMsg/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_avg_menu",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 92.0,
+   "y": 0.0,
+   "z": 47.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 153.84774780273438,
+   "height": 98.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 77.0,
+   "z": 100.0,
+   "w": 49.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -4310639108747004682,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_menu.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_avg_menu_line",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 3.0,
+   "y": 4.0,
+   "z": 3.0,
+   "w": 4.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 6.0,
+   "height": 14.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 3.0,
+   "z": 100.0,
+   "w": 7.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -4957964957408564933,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_avg_menu_line.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/imgLine/imgLine [Image.m_Sprite]",
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/imgLine/imgLine [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "db_common_4px_line",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 20.0,
+   "y": 20.0,
+   "z": 20.0,
+   "w": 20.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 53.847755432128906,
+   "height": 53.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 27.0,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -5107795932236054656,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_4px_line.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/goContent/imgContentDb [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "btn_avg_quickplay_x1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 17.026750564575195,
+   "y": 28.076120376586914,
+   "width": 59.897132873535156,
+   "height": 44.897132873535156
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 47.5,
+   "z": 100.0,
+   "w": 47.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -5194290704908276489,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_quickplay_x1.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/btnSpeedUp/AnimRoot/imgRoot/imgBtnIcon_SpeedUp2 [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_avg_phone_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 47.0,
+   "y": 0.0,
+   "z": 47.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 115.84776306152344,
+   "height": 73.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 58.0,
+   "z": 100.0,
+   "w": 37.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -5951892374567392019,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_phone_3.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/maskInput/rtInputRoot/imgInputBg2 [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "btn_common_db_round_l_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 10.076120376586914,
+   "y": 0.06211495399475098,
+   "width": 101.84776306152344,
+   "height": 109.86176300048828
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 60.0,
+   "z": 100.0,
+   "w": 60.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -6163919439091364556,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_common_db_round_l_2.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/btnFoldMenu/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/btnAutoPlayOnOff/AnimRoot/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "zs_avg_message_icon",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 38.847755432128906,
+   "height": 31.847759246826172
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 19.5,
+   "z": 100.0,
+   "w": 16.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -6806234486322847969,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_avg_message_icon.png",
+  "uses": [
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goMessage/imgMessage [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goMessageChoice/imgMessage [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "btn_avg_quickplay",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 30.076120376586914,
+   "y": 23.076120376586914,
+   "width": 45.84776306152344,
+   "height": 45.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 47.5,
+   "z": 100.0,
+   "w": 47.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -6965402757387931758,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_quickplay.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/btnSpeedUp/AnimRoot/imgRoot/imgBtnIcon_SpeedUp1 [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_phone_chat_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 16.0,
+   "y": 16.0,
+   "z": 16.0,
+   "w": 16.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.051316678524017334,
+   "y": 0.051316678524017334,
+   "width": 70.89736938476562,
+   "height": 79.89736938476562
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 35.5,
+   "z": 100.0,
+   "w": 40.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -7396626330233446250,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_phone_chat_3.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection1/btnSelection/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection2/btnSelection/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection3/btnSelection/AnimRoot/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 3
+ },
+ {
+  "name": "zs_common_prompt_3",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.07612049579620361,
+   "width": 33.946495056152344,
+   "height": 40.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 17.0,
+   "z": 100.0,
+   "w": 20.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -7443207817418352199,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_common_prompt_3.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/goDefault_1/goMatch_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/goDefault_1/goMatch_1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/goDefault_1/goMatch_1 [Image.m_Sprite]"
+  ],
+  "use_count": 3
+ },
+ {
+  "name": "btn_avg_quickplay_x2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 17.026750564575195,
+   "y": 28.076120376586914,
+   "width": 61.897132873535156,
+   "height": 43.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 47.5,
+   "z": 100.0,
+   "w": 47.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -7686356584314370366,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_quickplay_x2.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/btnSpeedUp/AnimRoot/imgRoot/imgBtnIcon_SpeedUp3 [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_phone_point",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 18.0,
+   "height": 18.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 9.0,
+   "z": 100.0,
+   "w": 9.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -8048713063193161456,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/11_ico/zs_phone_point.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgChatBg/imgPoint1 [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgChatBg/imgPoint2 [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgChatBg/imgPoint3 [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemLeft/imgChatBg/imgPoint1 [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemLeft/imgChatBg/imgPoint2 [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemLeft/imgChatBg/imgPoint3 [Image.m_Sprite]"
+  ],
+  "use_count": 9
+ },
+ {
+  "name": "zz_avg_role_up",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 26.0,
+   "y": 0.0,
+   "z": 26.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 73.84776306152344,
+   "height": 243.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 37.0,
+   "z": 100.0,
+   "w": 122.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -8112346351733473704,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/zz_avg_role_up.png",
+  "uses": [
+   "Avg_7_MajorChoice/----bg_role----/imgDB [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----bg_role----/imgDB [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "btn_icon_play",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 21.0,
+   "height": 32.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 10.5,
+   "z": 100.0,
+   "w": 16.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -8133994834643081553,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_icon_play.png",
+  "uses": [
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/btnPlayVoice/AnimRoot/imgPlay [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_common_20px",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 24.0,
+   "y": 24.0,
+   "z": 24.0,
+   "w": 24.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.02675098180770874,
+   "width": 53.946495056152344,
+   "height": 53.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 27.0,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -8462773349863453320,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_20px.png",
+  "uses": [
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goThought/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_common_progress",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 24.0,
+   "z": 0.0,
+   "w": 23.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 12.0,
+   "height": 54.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 6.0,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -8483589190503350499,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/11_ico/zs_common_progress.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/sv_Talk/Scrollbar Vertical [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Talk----/sv_Talk/Scrollbar Vertical/Sliding Area/Handle [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/sv_SayThink/Scrollbar Vertical [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----SayThink----/sv_SayThink/Scrollbar Vertical/Sliding Area/Handle [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/sv_Dialog_1L/Scrollbar Vertical [Image.m_Sprite]",
+   "Avg_4_Talk/====AdaptedArea====/----CenterBottom----/TalkContent/----Dialog_1L----/sv_Dialog_1L/Scrollbar Vertical/Sliding Area/Handle [Image.m_Sprite]"
+  ],
+  "use_count": 14
+ },
+ {
+  "name": "Common_Particle_Trail_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 17.292892456054688,
+   "width": 128.0,
+   "height": 29.414215087890625
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 64.0,
+   "z": 100.0,
+   "w": 32.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 2311240857705101589
+  },
+  "dep": "ui_commonex",
+  "path_id": -8665968704413707802,
+  "container": "assets/assetbundles/ui/commonex/fx/textures/particle/common_particle_trail_01.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/Fx_Ex/imgGlow1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/A/Choice_1/Fx_Ex/imgGlow3 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/Fx_Ex/imgGlow1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/Fx_Ex/imgGlow3 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/Fx_Ex/imgGlow1 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/Fx_Ex/imgGlow3 [Image.m_Sprite]"
+  ],
+  "use_count": 8,
+  "texture_dep": "ui_commonex",
+  "texture_name": "Common_Particle_Trail_01",
+  "texture_size": [
+   128,
+   64
+  ],
+  "texture_container": "assets/assetbundles/ui/commonex/fx/textures/particle/common_particle_trail_01.png",
+  "exported": "sprites/ui_commonex__Common_Particle_Trail_01.png",
+  "export_size": [
+   128,
+   30
+  ],
+  "crop_box_pil": [
+   0,
+   17,
+   128,
+   47
+  ]
+ },
+ {
+  "name": "btn_avg_log",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 3.076120376586914,
+   "y": 3.076120376586914,
+   "width": 41.847755432128906,
+   "height": 41.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 24.0,
+   "z": 100.0,
+   "w": 24.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -8748618057926527629,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_log.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/btnLogOnOff/AnimRoot/imgBtnIcon_Log [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_common_title_bar_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 32.0,
+   "y": 0.0,
+   "z": 32.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.02675098180770874,
+   "width": 73.94650268554688,
+   "height": 43.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 37.0,
+   "z": 100.0,
+   "w": 22.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -9009498275120432357,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_title_bar_1.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/goContent/imgTitleDb [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_avg_xuanze_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.02675098180770874,
+   "width": 44.946495056152344,
+   "height": 38.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 22.5,
+   "z": 100.0,
+   "w": 19.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": -990859996666626408,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/11_ico/zs_avg_xuanze_1.png",
+  "uses": [
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_1/anim_root_R_1/goUnselected_R_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_2/anim_root_R_2/goUnselected_R_2 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_3/anim_root_R_3/goUnselected_R_3 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_4/anim_root_R_4/goUnselected_R_4 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--L--/rubyTmp_Layout_L_1/anim_root_L_1/goUnselected_L_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--L--/rubyTmp_Layout_L_2/anim_root_L_2/goUnselected_L_2 [Image.m_Sprite]"
+  ],
+  "use_count": 8
+ },
+ {
+  "name": "db_common_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 25.0,
+   "y": 25.0,
+   "z": 25.0,
+   "w": 25.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 78.0,
+   "height": 81.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 39.0,
+   "z": 100.0,
+   "w": 40.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 2578545541681737895,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_01.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "kuang_vestige_head",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 79.0,
+   "y": 0.0,
+   "z": 79.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.02675098180770874,
+   "width": 165.94650268554688,
+   "height": 165.94650268554688
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 83.0,
+   "z": 100.0,
+   "w": 83.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 261591915974653294,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/kuang_vestige_head.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/goTitle/imgHeadIconBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goLeftHead/imgHeadBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goRightHead/imgHeadBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgRightBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/goTempLeftHead/imgHeadBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/goTempRightHead/imgHeadBg [Image.m_Sprite]"
+  ],
+  "use_count": 7
+ },
+ {
+  "name": "zs_common_title",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 33.0,
+   "height": 45.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 16.5,
+   "z": 100.0,
+   "w": 22.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 3256939154718224734,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_common_title.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/imgTitleMask/Image (1) [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/imgTitleMask/Image (1) [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "choose_common_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 49.0,
+   "y": 50.0,
+   "z": 49.0,
+   "w": 50.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.0,
+   "width": 99.94650268554688,
+   "height": 101.97325134277344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 50.0,
+   "z": 100.0,
+   "w": 51.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 3351103828788790935,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/11_ico/choose_common_1.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection1/btnSelection/AnimRoot/goSelect/imgSelect [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection2/btnSelection/AnimRoot/goSelect/imgSelect [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goTxtSelection/goSelection3/btnSelection/AnimRoot/goSelect/imgSelect [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection1/btnSelection/AnimRoot/goSelect/imgSelect [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection2/btnSelection/AnimRoot/goSelect/imgSelect [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/goSelectionList/goImgSelection/goSelection3/btnSelection/AnimRoot/goSelect/imgSelect [Image.m_Sprite]"
+  ],
+  "use_count": 18
+ },
+ {
+  "name": "btn_icon_auto",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 22.076120376586914,
+   "y": 18.076120376586914,
+   "width": 52.897132873535156,
+   "height": 61.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 48.0,
+   "z": 100.0,
+   "w": 48.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 33973048698726210,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_icon_auto.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/btnAutoPlayOnOff/AnimRoot/imgBg/imgBtnIcon_AutoPlay [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "btn_common_db_l_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 381.8477783203125,
+   "height": 116.89713287353516
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 191.0,
+   "z": 100.0,
+   "w": 58.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 399884841341023423,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_common_db_l_1.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/btnConfirm1/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_6_Menu/----Intro----/t_window/btnConfirm2/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/btnConfirm/AnimRoot/Common/imgBg [Image.m_Sprite]",
+   "Avg_7_PersonalityChoice/----card----/btnConfirm/AnimRoot/Common/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/btnConfirm1/AnimRoot/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/btnConfirm2/AnimRoot/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 6
+ },
+ {
+  "name": "zs_stage_icon_story",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 3.076120376586914,
+   "y": 0.07612049579620361,
+   "width": 31.84775733947754,
+   "height": 34.8809700012207
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 19.0,
+   "z": 100.0,
+   "w": 17.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 4092481338156551068,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_stage_icon_story.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/goContent/imgTitleDb/imgTitleIcon [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_common_start",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 151.84774780273438,
+   "height": 180.89712524414062
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 76.0,
+   "z": 100.0,
+   "w": 90.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 436701243598606058,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_common_start.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/imgBg/Image (3) [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/imgBg/Image (3) [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "zs_avg_xuanze_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.02675098180770874,
+   "width": 44.946495056152344,
+   "height": 38.946495056152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 22.5,
+   "z": 100.0,
+   "w": 19.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 4566028787641527283,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/11_ico/zs_avg_xuanze_2.png",
+  "uses": [
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_1/anim_root_R_1/goSelected_R_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_2/anim_root_R_2/goSelected_R_2 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_3/anim_root_R_3/goSelected_R_3 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--R--/rubyTmp_Layout_R_4/anim_root_R_4/goSelected_R_4 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--L--/rubyTmp_Layout_L_1/anim_root_L_1/goSelected_L_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--L--/rubyTmp_Layout_L_2/anim_root_L_2/goSelected_L_2 [Image.m_Sprite]"
+  ],
+  "use_count": 8
+ },
+ {
+  "name": "db_avg_phone_chat_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 44.0,
+   "y": 40.0,
+   "z": 44.0,
+   "w": 40.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.07612049579620361,
+   "width": 100.89713287353516,
+   "height": 105.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 50.5,
+   "z": 100.0,
+   "w": 53.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 4727596595457781163,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_phone_chat_1.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goChatItem/goLeft/rtMsg/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_top_title",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.07612049579620361,
+   "width": 42.946495056152344,
+   "height": 53.897125244140625
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 21.5,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 5664554434349766632,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/11_ico/zs_top_title.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----TimeHeading----/goTimeInfo/imgPos [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zz_avg_broken1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 1.0761204957962036,
+   "y": 1.0761204957962036,
+   "width": 757.8971557617188,
+   "height": 397.8477783203125
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 380.0,
+   "z": 100.0,
+   "w": 200.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 5689413078378526453,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/zz_avg_broken1.png",
+  "uses": [
+   "Avg_3_Transition/goWordTrans/Pcontrol/L [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_phone_chat_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 42.0,
+   "y": 38.0,
+   "z": 41.0,
+   "w": 38.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 4.076120376586914,
+   "y": 0.0,
+   "width": 111.84776306152344,
+   "height": 104.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 60.0,
+   "z": 100.0,
+   "w": 52.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 6069619140974609246,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_phone_chat_2.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goSelection/imgChatBg [Image.m_Sprite]",
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemRight/imgChatBg [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "btn_common_db_round_l_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 60.0,
+   "y": 0.0,
+   "z": 60.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 120.0,
+   "height": 120.0
+  },
+  "settingsRaw": 0,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 60.0,
+   "z": 100.0,
+   "w": 60.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 6116983389654765838,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_common_db_round_l_1.png",
+  "uses": [
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/btnPlayVoice/AnimRoot/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "zs_common_line_6px",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 4.0,
+   "y": 0.0,
+   "z": 4.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 20.0,
+   "height": 10.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 10.0,
+   "z": 100.0,
+   "w": 5.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 64845949254467188,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_common_line_6px.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/goTitle/imgLine [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "btn_avg_menu_1",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 23.076120376586914,
+   "y": 22.076120376586914,
+   "width": 49.84776306152344,
+   "height": 47.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 47.5,
+   "z": 100.0,
+   "w": 47.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 6582509764538256316,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_menu_1.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/btnFoldMenu/AnimRoot/imgBg/imgBtnIcon_FoldMenu [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "Common_Light_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 121.0,
+   "y": 114.0,
+   "z": 120.0,
+   "w": 112.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 15.076120376586914,
+   "y": 0.07612049579620361,
+   "width": 226.84774780273438,
+   "height": 254.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 128.0,
+   "z": 100.0,
+   "w": 128.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": -8312636176066029184
+  },
+  "dep": "ui_commonex",
+  "path_id": 6596007902237886965,
+  "container": "assets/assetbundles/ui/commonex/fx/textures/common_light_01.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/FX/glow [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/A/Choice_1/Fx_Ex/imgGlow2 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/FX/glow [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/Fx_Ex/imgGlow2 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/FX/glow [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/Fx_Ex/imgGlow2 [Image.m_Sprite]"
+  ],
+  "use_count": 12,
+  "texture_dep": "ui_commonex",
+  "texture_name": "Common_Light_01",
+  "texture_size": [
+   256,
+   256
+  ],
+  "texture_container": "assets/assetbundles/ui/commonex/fx/textures/common_light_01.png",
+  "exported": "sprites/ui_commonex__Common_Light_01.png",
+  "export_size": [
+   227,
+   255
+  ],
+  "crop_box_pil": [
+   15,
+   1,
+   242,
+   256
+  ]
+ },
+ {
+  "name": "zs_avg_q_dialog_line",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 30.0,
+   "y": 0.0,
+   "z": 14.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 74.0,
+   "height": 23.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 37.0,
+   "z": 100.0,
+   "w": 11.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 6655475097515101382,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_avg_q_dialog_line.png",
+  "uses": [
+   "Avg_4_Talk/====AdaptedArea====/----CGTalk----/imgContentLine [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_avg_phone_chat_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 44.0,
+   "y": 40.0,
+   "z": 44.0,
+   "w": 40.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 8.076120376586914,
+   "y": 0.07612049579620361,
+   "width": 92.84776306152344,
+   "height": 105.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 50.5,
+   "z": 100.0,
+   "w": 53.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 7155138070786692670,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_avg_phone_chat_2.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/GoChatList/PhoneRoot/sv/grid/goNextItemLeft/imgChatBg [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--M--/rubyTmp_Layout_M_1/anim_root_M_1/btn_M_1 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--M--/rubyTmp_Layout_M_2/anim_root_M_2/btn_M_2 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--M--/rubyTmp_Layout_M_3/anim_root_M_3/btn_M_3 [Image.m_Sprite]",
+   "Avg_7_Choice/----root----/--M--/rubyTmp_Layout_M_4/anim_root_M_4/btn_M_4 [Image.m_Sprite]"
+  ],
+  "use_count": 5
+ },
+ {
+  "name": "db_common_2px",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 20.0,
+   "y": 20.0,
+   "z": 20.0,
+   "w": 20.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 53.847755432128906,
+   "height": 53.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 27.0,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 7383136213759462798,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_2px.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/imgTitleMask/Image (2) [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/imgTitleMask/Image (2) [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "btn_avg_hide",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 5.076120376586914,
+   "y": 5.076120376586914,
+   "width": 37.847755432128906,
+   "height": 37.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 24.0,
+   "z": 100.0,
+   "w": 24.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 78480698964266885,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_hide.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/imgMenuBg/canvas_group/btnUIOnOff/AnimRoot/imgBtnIcon_UIOnOff [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_common_black_matrix",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 275.8477783203125,
+   "height": 68.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 138.0,
+   "z": 100.0,
+   "w": 34.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 8097093694665117523,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_black_matrix.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/goDefault_1/goDisable_1/img_db [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/goDefault_1/goDisable_1/img_db [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/goDefault_1/goDisable_1/img_db [Image.m_Sprite]"
+  ],
+  "use_count": 3
+ },
+ {
+  "name": "db_common_6px",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 20.0,
+   "y": 20.0,
+   "z": 20.0,
+   "w": 20.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 53.847755432128906,
+   "height": 53.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 27.0,
+   "z": 100.0,
+   "w": 27.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 8226608483707396683,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_6px.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/goContent/imgDb [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/svLogs/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "Common_Particle_Glow_08",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 2.076120376586914,
+   "y": 2.076120376586914,
+   "width": 123.84776306152344,
+   "height": 123.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 64.0,
+   "z": 100.0,
+   "w": 64.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 4709453659834784100
+  },
+  "dep": "ui_commonex",
+  "path_id": 8506733584726131078,
+  "container": "assets/assetbundles/ui/commonex/fx/textures/particle/common_particle_glow_08.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/A/Choice_1/Fx_Ex/imgGlow4 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/B/Choice_1/Fx_Ex/imgGlow4 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/C/Choice_1/Fx_Ex/imgGlow4 [Image.m_Sprite]",
+   "Avg_7_MajorChoice/----card----/D/Choice_1/Fx_Ex/imgGlow4 [Image.m_Sprite]"
+  ],
+  "use_count": 4,
+  "texture_dep": "ui_commonex",
+  "texture_name": "Common_Particle_Glow_08",
+  "texture_size": [
+   128,
+   128
+  ],
+  "texture_container": "assets/assetbundles/ui/commonex/fx/textures/particle/common_particle_glow_08.png",
+  "exported": "sprites/ui_commonex__Common_Particle_Glow_08.png",
+  "export_size": [
+   124,
+   124
+  ],
+  "crop_box_pil": [
+   2,
+   2,
+   126,
+   126
+  ]
+ },
+ {
+  "name": "zs_avg_phone_line",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 5.0,
+   "z": 0.0,
+   "w": 5.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 7.0,
+   "height": 14.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 3.5,
+   "z": 100.0,
+   "w": 7.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 8567735936916272458,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_avg_phone_line.png",
+  "uses": [
+   "Avg_5_Phone/====AdaptedArea====/rtRoot/maskInput/rtInputRoot/imgInputBg2/svReply/Viewport/Content/txtReply/txtReply_shadow/imgCursor [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "btn_icon_voice",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 24.0,
+   "height": 24.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 12.0,
+   "z": 100.0,
+   "w": 12.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 8961067878812226173,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_icon_voice.png",
+  "uses": [
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/btnPlayVoice/AnimRoot/imgPause [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "btn_avg_menu_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 23.076120376586914,
+   "y": 22.076120376586914,
+   "width": 49.84776306152344,
+   "height": 47.84776306152344
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 47.5,
+   "z": 100.0,
+   "w": 47.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 8969500850785701383,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_avg_menu_2.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----UI_BTN----/btnFoldMenu/AnimRoot/imgBg/imgBtnIcon_UnfoldMenu [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_common_4px",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 11.0,
+   "y": 10.0,
+   "z": 11.0,
+   "w": 9.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 39.847755432128906,
+   "height": 39.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 20.0,
+   "z": 100.0,
+   "w": 20.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 8976805919272938022,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_4px.png",
+  "uses": [
+   "Avg_6_Menu/----SafeAreaRoot----/----TimeHeading----/goTimeInfo/imgTimeBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goTalk/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goChoice/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goMessage/imgBg [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/goContent/svLogs/sv/grid/goLogItem/goMessageChoice/imgBg [Image.m_Sprite]"
+  ],
+  "use_count": 5
+ },
+ {
+  "name": "db_common_bubble_s",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 37.0,
+   "y": 0.0,
+   "z": 17.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.02675098180770874,
+   "y": 0.07612049579620361,
+   "width": 59.946495056152344,
+   "height": 74.89713287353516
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 30.0,
+   "z": 100.0,
+   "w": 37.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 95599742530807175,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/08_db/db_common_bubble_s.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/btnConfirm2/AnimRoot/goCoin [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/btnConfirm1/AnimRoot/goCoin [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/btnConfirm2/AnimRoot/goCoin [Image.m_Sprite]"
+  ],
+  "use_count": 3
+ },
+ {
+  "name": "btn_common_close_01",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 46.847755432128906,
+   "height": 49.847755432128906
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 23.5,
+   "z": 100.0,
+   "w": 25.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 979249938362245903,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/06_btn/btn_common_close_01.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/imgTitleMask/btnClose/AnimRoot/imgBtn [Image.m_Sprite]",
+   "Avg_8_Log/goWindow/imgTitleMask/btnClose/AnimRoot/imgBtn [Image.m_Sprite]"
+  ],
+  "use_count": 2
+ },
+ {
+  "name": "zs_common_prompt",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "w": 0.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 30.0,
+   "height": 37.0
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 15.0,
+   "z": 100.0,
+   "w": 18.5
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 0
+  },
+  "dep": "ui_commonex",
+  "path_id": 983871464452058858,
+  "container": "assets/assetbundles/ui/commonex/atlas_png/10_ico/zs_common_prompt.png",
+  "uses": [
+   "Avg_6_Menu/----Intro----/t_window/goContent/txtSkipTips/imgSkipTipsIcon [Image.m_Sprite]"
+  ],
+  "use_count": 1
+ },
+ {
+  "name": "db_avg_choice_mask_2",
+  "type": "Sprite",
+  "m_Border": {
+   "x": 0.0,
+   "y": 74.0,
+   "z": 0.0,
+   "w": 74.0
+  },
+  "m_Pivot": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "m_Rect": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Offset": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "textureRect": {
+   "x": 0.07612049579620361,
+   "y": 0.07612049579620361,
+   "width": 455.8477783203125,
+   "height": 155.84774780273438
+  },
+  "settingsRaw": 64,
+  "uvTransform": {
+   "x": 100.0,
+   "y": 228.0,
+   "z": 100.0,
+   "w": 78.0
+  },
+  "texture_ptr": {
+   "file_id": 0,
+   "path_id": 2580481810161553951
+  },
+  "dep": "ui_mainlineex",
+  "path_id": -2063026853613650860,
+  "container": "assets/assetbundles/ui/mainlineex/spriteatlas/sprite/db_avg_choice_mask_2.png",
+  "uses": [
+   "Avg_7_MajorChoice/----card----/D/Choice_1/goDefault_1/iconMask [Image.m_Sprite]"
+  ],
+  "use_count": 1,
+  "texture_dep": "ui_mainlineex",
+  "texture_name": "db_avg_choice_mask_2",
+  "texture_size": [
+   456,
+   156
+  ],
+  "texture_container": "assets/assetbundles/ui/mainlineex/spriteatlas/sprite/db_avg_choice_mask_2.png",
+  "exported": "sprites/ui_mainlineex__db_avg_choice_mask_2.png",
+  "export_size": [
+   456,
+   156
+  ],
+  "crop_box_pil": [
+   0,
+   0,
+   456,
+   156
+  ]
+ }
+]

@@ -1,0 +1,69 @@
+{
+  "schema": "wwise-candidate-decode-v1",
+  "bank_sha256": "9be0bf6eada70d22beeec3a1a18ea3e3538f371993af5f0ae3f3b5211b8a36f4",
+  "decoder_sha256": "e736da315053bf91796d01eca18b54cbcc2d5b328eecdaf15786e7838251f581",
+  "manifest_sha256": "03c1636bc6fc8fc3ca1f00f622141805318951af935a8a09fab09baf0ef22050",
+  "events": [
+    {
+      "name": "se_076",
+      "status": "decoded",
+      "source_txtp_sha256": "82e2851ef69eaa6cd41fe1c509d02d03584348c44e117154c0cfa3d48415f048",
+      "wav": "research/assets/fleeting-audio-decoded/se_076.wav",
+      "sha256": "b15bd11ca4118a99a667e5236fdcd66d602a41c7e815437c955f22733b36bdd8",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 75776,
+      "sample_width": 2
+    },
+    {
+      "name": "se_367",
+      "status": "decoded",
+      "source_txtp_sha256": "e5b4b9792926b4f3101f9e0ff99ce58a5beb0f895191cfbc6547738015cdc3a3",
+      "wav": "research/assets/fleeting-audio-decoded/se_367.wav",
+      "sha256": "1e334e1929c8b8da2f732d8fe826a2ae2869fbd81c80a82addc0008b5c52120b",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 89088,
+      "sample_width": 2
+    },
+    {
+      "name": "se_369_stop",
+      "status": "no unique candidate",
+      "candidate_count": 0
+    },
+    {
+      "name": "se_432",
+      "status": "decoded",
+      "source_txtp_sha256": "631ad529f36fcd831836cd8888c37fa640cfac728e86d74c6b46c1ed5af29978",
+      "wav": "research/assets/fleeting-audio-decoded/se_432.wav",
+      "sha256": "21a19cc418475678fcf9db67b334dedf6270a75b3cec19d9ba45eae60b885222",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 133120,
+      "sample_width": 2
+    },
+    {
+      "name": "se_451",
+      "status": "decoded",
+      "source_txtp_sha256": "8115edca6d8758bccffab8dc6597c82a762137fdd09eac3ebd92a1c7792f1e86",
+      "wav": "research/assets/fleeting-audio-decoded/se_451.wav",
+      "sha256": "abe68ab2c318ab720e50b4f85650cb057c3797219fca4a5998fd9f71bc935408",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 138240,
+      "sample_width": 2
+    },
+    {
+      "name": "se_491",
+      "status": "decoded",
+      "source_txtp_sha256": "11b6642ac985aebcfe65d30be8a92e700586d7d76cfd721b255023199774bd5f",
+      "wav": "research/assets/fleeting-audio-decoded/se_491.wav",
+      "sha256": "fcc0258aa6520298ce2b63ba64f495fb5f9fb9211648e807e97ea3eb09f8471c",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 109568,
+      "sample_width": 2
+    }
+  ],
+  "limits": "Decoder output from isolated bank copy, not evidence of in-game mix, ordering, random selection, loop behavior or audible fidelity."
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "audio-command-check-v1",
+  "source_sha256": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+  "lua_version": "Lua 5.5",
+  "cases": [
+    "play and volume",
+    "fade stop and wait",
+    "voice callback suspension",
+    "empty stop name suppresses stop",
+    "named stop clears callback"
+  ],
+  "limits": "Mocked Wwise and Lua 5.5; no actual sound bank, playback, callback timing or installed game validation."
+}

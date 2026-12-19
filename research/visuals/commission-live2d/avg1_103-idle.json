@@ -1,0 +1,49 @@
+{
+  "actor": "avg1_103",
+  "motion": "idle",
+  "hz": 60,
+  "info": {
+    "width": 6144,
+    "height": 6144,
+    "physics": true,
+    "textureCount": 2
+  },
+  "versions": {
+    "avg-core.min.js": "25ae938cb4fe282ce189b357bcc97e603d1e1f7ec78bf04150d401c23cdc792f",
+    "avg-pixi.min.js": "ce14152237354383ef19362e1d83cad5c62c6af70f6598c2bf54820af8e7eaf1",
+    "avg-cubism4.min.js": "af1267e6d52759b245766c578d905bfa025b532d5c3cc727c370957c4409e21b"
+  },
+  "browser": "160.0.8195.19",
+  "frames": [
+    {
+      "frame": 0,
+      "file": "avg1_103-idle-0000.png",
+      "sha256": "a9bd9499248c3f66ae6430bbfabb014c26e17ab65c03acea0e8da7c97260c505"
+    },
+    {
+      "frame": 60,
+      "file": "avg1_103-idle-0060.png",
+      "sha256": "bc55b0f919ed7f5b5245f928251b3c316874469c82eaa89171f4710027b3af75"
+    },
+    {
+      "frame": 120,
+      "file": "avg1_103-idle-0120.png",
+      "sha256": "838fd778af3c7e6e97eb9973be9e7835d9451d6f5817020e1293e523010db965"
+    },
+    {
+      "frame": 180,
+      "file": "avg1_103-idle-0180.png",
+      "sha256": "9dad5fdce8dd954f0a8022a20efb1fb29501aed0d16c59097d1fc7a14da061ea"
+    },
+    {
+      "frame": 240,
+      "file": "avg1_103-idle-0240.png",
+      "sha256": "ede49fc44a890786e192eaa4d83edffda6f97d6c7e61dfa4bcb31ffef2fa4390"
+    },
+    {
+      "frame": 300,
+      "file": "avg1_103-idle-0300.png",
+      "sha256": "75f70c038d661dd802109592c60011bc040a15d901f220623c0e766bd0663234"
+    }
+  ]
+}
