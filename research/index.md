@@ -50,3 +50,10 @@
 - [Questions and decisions](open-questions.md)
 
 Current priority: finish the per-command behavior and editor-field specification for the 72-name catalog, then extend reusable replay coverage to branch and multi-character fixtures. Reference game captures remain necessary for visual validation.
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- [Specification: SetTalkShake target, preset, editor, and wait behavior](specifications/set-talk-shake.md)
+
+</details>

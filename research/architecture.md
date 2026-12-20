@@ -110,3 +110,10 @@ Keep cross-boundary messages serializable and versioned. Do not pass Unity objec
 - Obtain original-game frames and recordings, then compare player and editor output at 4:3, 2:1, and 20:9. The [visual validation contract](specifications/visual-validation.md) defines the required capture matrix.
 
 These gaps are tracked in [open questions](open-questions.md). No source or installed game equivalence, full command coverage, or visual fidelity is implied by this architecture.
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetTalkShake` gives the runtime/presentation split a small concrete example: the story supplies a logical target, preset key, duration, and wait flag; the source resolves a dialogue-surface node and sends a preset payload to NovaAPI, while the duration/wait pair independently controls scheduler return. An alternate renderer should own its target mapping and motion implementation behind a presentation adapter. The 30 preset keys and editor controls are source observations; NovaAPI units, interpolation, and pixel output remain unknown. See [`set-talk-shake.md`](specifications/set-talk-shake.md).
+
+</details>

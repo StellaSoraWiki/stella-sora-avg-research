@@ -103,3 +103,10 @@ Transitions and video now have a command-family spec for `SetFilm`, `SetTrans`, 
 `SetMainRoleTalk` now has a command-level specification for its five head modes, actor events, mask fade, scheduler wait, editor fields and source mismatch. A syntax audit parsed all 3,356 pinned configs and found 112,229 nine-value rows, while the base declaration has eight descriptors. Seven mocked Lua cases pass. The installed editor form is structural evidence; actual event receivers, frame output, source/build equivalence and the 4:3/2:1/20:9 comparisons remain open. See `research/specifications/set-main-role-talk.md` and `research/tests/main-role-talk-command-results.json`.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetTalkShake` now has a command and editor contract plus reusable source probes. The declaration has four fields with defaults `0, "", 1, true`, while the editor nil default is `0, "none", 0, false`. The source maps six dialogue targets and 30 shake keys; the corpus audit found 6,159 rows across 3,356 parsed configs, all with wait false. The source-method probe covers all six targets and selected preset branches. NovaAPI motion, installed-build equivalence, and rendered comparisons are still open. See `research/specifications/set-talk-shake.md`.
+
+</details>

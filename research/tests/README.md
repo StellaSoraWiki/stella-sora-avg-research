@@ -46,3 +46,10 @@
 - Structural story edits: [fixture and synthetic results](structural-story-edit-results.json) and [byte/comment rules](../specifications/story-document.md).
 
 - Command implementation locator: [source span and selected join checks](command-implementation-index-results.json); the [index](../commands/implementation-index.md) remains a navigation aid, not complete behavioral coverage.
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- `SetTalkShake`: [`set-talk-shake-row-audit.json`](set-talk-shake-row-audit.json) scans the 3,356 pinned config files without executing Lua; [`set-talk-shake-command-results.json`](set-talk-shake-command-results.json) probes the original controller and editor methods with mocked effect/UI services. See the [command specification](../specifications/set-talk-shake.md). The audit is literal-table coverage, and the probe does not run NovaAPI motion or validate pixels.
+
+</details>

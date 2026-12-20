@@ -1,0 +1,97 @@
+{
+  "command": "SetTalkShake",
+  "failures": [],
+  "file_count": 3356,
+  "file_manifest_sha256": "b714209c4ec38b118990f19b851df6d871150f986042e6353c765f59702571dd",
+  "input_mode": "pinned_config_corpus",
+  "keyed_field_ordinal_counts": {},
+  "keyed_param_rows": 0,
+  "limits": [
+    "This is a non-executing syntax scan, not proof of runtime behavior.",
+    "Only UTF-8 files that StoryDocument can parse as a single returned literal table are analyzed.",
+    "Command-name strings with escapes or computed expressions are left unmatched.",
+    "Parameter positions are syntactic field ordinals; keyed fields are reported separately and are not evaluated.",
+    "Selected values are raw Lua literal tokens, not decoded strings or evaluated expressions; values beyond the distinct-value cap are counted as omitted occurrences."
+  ],
+  "literal_value_frequencies": {
+    "1": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 4939,
+        "1": 1220
+      },
+      "retained_distinct_value_count": 2
+    },
+    "2": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "\"1ZhenDong\"": 15,
+        "\"ChanDou\"": 30,
+        "\"ChaoDaZhenDong\"": 15,
+        "\"Da\"": 10,
+        "\"DaZhenDong\"": 15,
+        "\"JingTouYaoHuang\"": 5,
+        "\"Xiao\"": 3712,
+        "\"XiaoLP\"": 20,
+        "\"Zhong\"": 1866,
+        "\"chijing\"": 160,
+        "\"jushou\"": 60,
+        "\"niunie1\"": 5,
+        "\"none\"": 91,
+        "\"stop\"": 30,
+        "\"wind\"": 5,
+        "\"xiaozhen\"": 15,
+        "\"yunxuan\"": 50,
+        "\"zhenjing\"": 55
+      },
+      "retained_distinct_value_count": 18
+    },
+    "3": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 55,
+        "0.0": 6079,
+        "1.0": 25
+      },
+      "retained_distinct_value_count": 3
+    },
+    "4": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "false": 6159
+      },
+      "retained_distinct_value_count": 1
+    }
+  },
+  "max_distinct_values": 128,
+  "max_slots": 64,
+  "missing_param_table_rows": 0,
+  "non_table_param_rows": 0,
+  "omitted_fields_over_max_slots": 0,
+  "parameter_field_types_by_position": {
+    "1": {
+      "number": 6159
+    },
+    "2": {
+      "string": 6159
+    },
+    "3": {
+      "number": 6159
+    },
+    "4": {
+      "boolean": 6159
+    }
+  },
+  "parsed_file_count": 3356,
+  "repository_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "rows": 6159,
+  "schema": "story-command-row-audit-v1"
+}

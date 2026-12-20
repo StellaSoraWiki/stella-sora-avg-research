@@ -70,3 +70,10 @@ Phone presentation and reply choices have field-level specifications in [`phone-
 `SetGoOn` has a zero-field story/editor contract and a Wait-page-only runtime effect in [`set-go-on.md`](../specifications/set-go-on.md). The reusable [`audit_story_command_rows.py`](../../tools/audit_story_command_rows.py) scanner parses literal story tables without executing Lua. It accepts `--story PATH` repeatedly for caller-provided files or checks the pinned locale/config corpus when no explicit story is supplied. Its generated SetGoOn report found 72,929 plain literal rows across 3,356 parsed files, all without a `param` field. Unsupported Lua forms and computed command names are reported as scan limitations, not interpreted.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetTalkShake` has a source-pinned runtime/editor contract in [`set-talk-shake.md`](../specifications/set-talk-shake.md). It records six target surfaces, the 30-entry preset registry, the runtime stop/apply branches, and the mismatch between declared and editor nil defaults. The reusable corpus audit found 6,159 four-field rows in 3,356 parsed configs; a mocked-source probe covers each target and selected preset/wait paths. The NovaAPI motion itself and game-frame fidelity remain unverified.
+
+</details>
