@@ -60,6 +60,13 @@ Phone presentation and reply choices have field-level specifications in [`phone-
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+`SetMainRoleTalk` has a source-pinned field and behavior contract in [`set-main-role-talk.md`](../specifications/set-main-role-talk.md). The eight-field base declaration disagrees with the nine positions read and written by the editor/runtime; the reusable syntax audit found 112,229 nine-value rows in 3,356 parsed configs. Its Lupa probe covers the five head-animation modes and selected editor paths. Source/build equivalence and rendered appearance are open.
+
+</details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 `SetGoOn` has a zero-field story/editor contract and a Wait-page-only runtime effect in [`set-go-on.md`](../specifications/set-go-on.md). The reusable [`audit_story_command_rows.py`](../../tools/audit_story_command_rows.py) scanner parses literal story tables without executing Lua. It accepts `--story PATH` repeatedly for caller-provided files or checks the pinned locale/config corpus when no explicit story is supplied. Its generated SetGoOn report found 72,929 plain literal rows across 3,356 parsed files, all without a `param` field. Unsupported Lua forms and computed command names are reported as scan limitations, not interpreted.
 
 </details>

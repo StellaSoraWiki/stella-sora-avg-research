@@ -1,0 +1,261 @@
+{
+  "command": "SetMainRoleTalk",
+  "failures": [],
+  "file_count": 3356,
+  "file_manifest_sha256": "b714209c4ec38b118990f19b851df6d871150f986042e6353c765f59702571dd",
+  "input_mode": "pinned_config_corpus",
+  "keyed_field_ordinal_counts": {},
+  "keyed_param_rows": 0,
+  "limits": [
+    "This is a non-executing syntax scan, not proof of runtime behavior.",
+    "Only UTF-8 files that StoryDocument can parse as a single returned literal table are analyzed.",
+    "Command-name strings with escapes or computed expressions are left unmatched.",
+    "Parameter positions are syntactic field ordinals; keyed fields are reported separately and are not evaluated.",
+    "Selected values are raw Lua literal tokens, not decoded strings or evaluated expressions; values beyond the distinct-value cap are counted as omitted occurrences."
+  ],
+  "literal_value_frequencies": {
+    "1": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 26652,
+        "1": 34798,
+        "2": 9290,
+        "3": 39501,
+        "4": 1988
+      },
+      "retained_distinct_value_count": 5
+    },
+    "2": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 99249,
+        "1": 12980
+      },
+      "retained_distinct_value_count": 2
+    },
+    "3": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "\"002\"": 11707,
+        "\"003\"": 3321,
+        "\"004\"": 894,
+        "\"005\"": 429,
+        "\"006\"": 324,
+        "\"007\"": 4146,
+        "\"008\"": 5,
+        "\"009\"": 4522,
+        "\"010\"": 4806,
+        "\"011\"": 1473,
+        "\"012\"": 4874,
+        "\"013\"": 4232,
+        "\"014\"": 3459,
+        "\"015\"": 2040,
+        "\"016\"": 1032,
+        "\"017\"": 711,
+        "\"018\"": 1074,
+        "\"019\"": 421,
+        "\"020\"": 7935,
+        "\"021\"": 3779,
+        "\"022\"": 1997,
+        "\"023\"": 987,
+        "\"024\"": 493,
+        "\"025\"": 5735,
+        "\"026\"": 1306,
+        "\"027\"": 34,
+        "\"028\"": 19,
+        "\"029\"": 73,
+        "nil": 40401
+      },
+      "retained_distinct_value_count": 29
+    },
+    "4": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "\"avg_emoji_angry\"": 199,
+        "\"avg_emoji_attention\"": 5140,
+        "\"avg_emoji_awkward\"": 1264,
+        "\"avg_emoji_exclamation\"": 3209,
+        "\"avg_emoji_flower\"": 317,
+        "\"avg_emoji_flurry\"": 1744,
+        "\"avg_emoji_happy\"": 2937,
+        "\"avg_emoji_idea\"": 1007,
+        "\"avg_emoji_love\"": 413,
+        "\"avg_emoji_music\"": 2104,
+        "\"avg_emoji_question\"": 5980,
+        "\"avg_emoji_resentful\"": 150,
+        "\"avg_emoji_shock\"": 1978,
+        "\"avg_emoji_shy\"": 446,
+        "\"avg_emoji_sigh\"": 3627,
+        "\"avg_emoji_sleepy\"": 100,
+        "\"avg_emoji_speechless\"": 4137,
+        "\"avg_emoji_star\"": 758,
+        "\"avg_emoji_sweaty\"": 1686,
+        "\"avg_emoji_symbol\"": 1935,
+        "\"avg_emoji_think\"": 5983,
+        "\"avg_emoji_vexation\"": 1238,
+        "\"close\"": 37327,
+        "\"none\"": 28550
+      },
+      "retained_distinct_value_count": 24
+    },
+    "5": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "\"ChanDou\"": 545,
+        "\"ChanDou1\"": 65,
+        "\"JuGong\"": 1207,
+        "\"JuGong1\"": 50,
+        "\"JuGong2\"": 35,
+        "\"Tiao\"": 100,
+        "\"buman\"": 90,
+        "\"chijing\"": 898,
+        "\"chijing2\"": 20,
+        "\"dabian\"": 15,
+        "\"daintou\"": 766,
+        "\"diantou\"": 3700,
+        "\"diantou2\"": 80,
+        "\"guodongtiao1\"": 110,
+        "\"huanxin\"": 85,
+        "\"huanxin2\"": 10,
+        "\"jingxia\"": 105,
+        "\"jingxia2\"": 30,
+        "\"jinzhang\"": 100,
+        "\"jushou\"": 1506,
+        "\"jushou0\"": 105,
+        "\"jushou1\"": 20,
+        "\"jushou2\"": 170,
+        "\"lengzhan\"": 3502,
+        "\"lengzhan2\"": 178,
+        "\"lengzhanLP\"": 10,
+        "\"manbu2\"": 45,
+        "\"manbu_loop\"": 35,
+        "\"niunie\"": 448,
+        "\"niunie1\"": 812,
+        "\"none\"": 97132,
+        "\"shilaimu1\"": 30,
+        "\"shouji\"": 30,
+        "\"stop\"": 30,
+        "\"tiao2\"": 65,
+        "\"xiangjiao\"": 20,
+        "\"youchupeng\"": 30,
+        "\"youzai\"": 20,
+        "\"yunxuan\"": 5,
+        "\"zuochupeng\"": 25
+      },
+      "retained_distinct_value_count": 40
+    },
+    "6": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "\"ac\"": 1028,
+        "\"ad\"": 120,
+        "\"ca\"": 249,
+        "\"cb\"": 123,
+        "\"cc\"": 709,
+        "\"cd\"": 281,
+        "\"ce\"": 175,
+        "\"p\"": 225,
+        "\"q\"": 2220,
+        "\"r\"": 130,
+        "\"s\"": 593,
+        "\"t\"": 959,
+        "\"u\"": 1130,
+        "\"v\"": 5329,
+        "\"w\"": 1735,
+        "\"x\"": 2909,
+        "\"y\"": 23820,
+        "\"z\"": 70494
+      },
+      "retained_distinct_value_count": 18
+    },
+    "7": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 379,
+        "0.0": 111313,
+        "0.2": 15,
+        "0.3": 245,
+        "0.4": 116,
+        "0.5": 96,
+        "0.6": 20,
+        "0.7": 10,
+        "1.0": 30,
+        "2.0": 5
+      },
+      "retained_distinct_value_count": 10
+    },
+    "8": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "false": 111699,
+        "true": 530
+      },
+      "retained_distinct_value_count": 2
+    },
+    "9": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "\"avg3_100\"": 111920,
+        "\"avg4_999\"": 309
+      },
+      "retained_distinct_value_count": 2
+    }
+  },
+  "max_distinct_values": 128,
+  "max_slots": 64,
+  "missing_param_table_rows": 0,
+  "non_table_param_rows": 0,
+  "omitted_fields_over_max_slots": 0,
+  "parameter_field_types_by_position": {
+    "1": {
+      "number": 112229
+    },
+    "2": {
+      "number": 112229
+    },
+    "3": {
+      "nil": 40401,
+      "string": 71828
+    },
+    "4": {
+      "string": 112229
+    },
+    "5": {
+      "string": 112229
+    },
+    "6": {
+      "string": 112229
+    },
+    "7": {
+      "number": 112229
+    },
+    "8": {
+      "boolean": 112229
+    },
+    "9": {
+      "string": 112229
+    }
+  },
+  "parsed_file_count": 3356,
+  "repository_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "rows": 112229,
+  "schema": "story-command-row-audit-v1"
+}

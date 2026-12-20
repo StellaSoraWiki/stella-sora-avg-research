@@ -1,0 +1,90 @@
+{
+  "cases": [
+    "type 0 switches portrait immediately, defaults actor ID, and fades mask off",
+    "type 1 requests fixed fade-in and returns duration only when wait is enabled",
+    "type 2 requests jump-in and advances scheduler without waiting",
+    "type 3 fades out, delays mask request, and asks the character controller to reset",
+    "type 4 requests jump-out while scheduler remains nonblocking",
+    "editor parser maps nine fields and clears face on transition to exit type",
+    "editor nil default and serializer preserve the ninth actor field"
+  ],
+  "declaration_field_count": 8,
+  "declaration_hints": {
+    "p3_editor_hint": "CharPose_1",
+    "p4_editor_label": "脸",
+    "p5_editor_hint": "CharEmoji",
+    "p6_editor_hint": "CharShakeTypeKeys",
+    "p7_default": 1,
+    "p8_default": true
+  },
+  "editor_default_values": [
+    0,
+    0,
+    "002",
+    "none",
+    "none",
+    "z",
+    0,
+    false,
+    "avg3_100"
+  ],
+  "editor_parser_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "editor_serialized_default": "  {cmd=\"SetMainRoleTalk\",param={0,0,\"002\",\"none\",\"none\",\"z\",0,false,\"avg3_100\"}},",
+  "editor_serializer_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "editor_visualizer_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "limits": [
+    "Original Talk controller and CmdInfo methods run with mocked event, UI, tween, and editor services.",
+    "Avg_2_CharCtrl event receivers, sprite/prefab loading, animation assets, timers, rendered pixels, and the installed build are not executed."
+  ],
+  "runtime_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "schema": "set-main-role-talk-source-probe-v1",
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "character_events": "5def56cced77b35bfbb102be26d6f28eb4fd0d33a913b709ffc5c4a4f2b02d81",
+    "definition": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "editor": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "enum": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
+    "options": "670a33a6a2aa626448541c3d272f7107433651f43dd56b5b99fc452fe3fb7233",
+    "runtime": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68"
+  }
+}

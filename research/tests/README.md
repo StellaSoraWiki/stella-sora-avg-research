@@ -36,6 +36,13 @@
 
 </details>
 
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- `SetMainRoleTalk` corpus audit: [set-main-role-talk-row-audit.json](set-main-role-talk-row-audit.json) records raw literal frequencies for positions 1–9 across 3,356 pinned configs. [main-role-talk-command-results.json](main-role-talk-command-results.json) runs seven selected original Lua runtime/editor cases with mocked services. Scope and remaining mismatches are in the [command specification](../specifications/set-main-role-talk.md); neither artifact validates Unity output or installed-build equivalence.
+
+</details>
+
 - Structural story edits: [fixture and synthetic results](structural-story-edit-results.json) and [byte/comment rules](../specifications/story-document.md).
 
 - Command implementation locator: [source span and selected join checks](command-implementation-index-results.json); the [index](../commands/implementation-index.md) remains a navigation aid, not complete behavioral coverage.

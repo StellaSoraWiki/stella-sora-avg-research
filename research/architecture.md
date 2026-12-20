@@ -64,6 +64,13 @@ The [`SetGoOn` page gate](specifications/set-go-on.md) has a command-specific co
 
 </details>
 
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+The [`SetMainRoleTalk` contract](specifications/set-main-role-talk.md) gives the domain/presenter split a concrete dialogue example: actor portrait, face, emoji, shake, mask target, head motion request, and scheduler wait are separate values. The source editor's nine-field parser/export path disagrees with the eight-field declaration, so editor operations need a versioned schema that preserves original rows and exposes that conflict to alternate views.
+
+</details>
+
 Use injected services for clock scheduling, input, resource metadata, asset resolution, localization, audio playback, and game context. Services report results to the runtime as events. Resource metadata can provide animation durations without requiring the runtime to create a Unity or Roblox view. The current replay harness demonstrates an integer-microsecond clock and timestamped host requests, with stated simulation limits in [linear replay](specifications/linear-replay.md).
 
 ### 4. Presentation adapters and view models

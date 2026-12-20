@@ -66,16 +66,34 @@ def type_name(node):
     return "expression"
 
 
+def literal_token(source, node):
+    if node is None:
+        return None
+    if node.type in ("string", "number", "true", "false", "nil"):
+        return source[node.start_byte:node.end_byte].decode("utf-8")
+    if (node.type == "unary_expression" and len(node.children) == 2
+            and node.children[0].type in ("-", "+") and node.children[1].type == "number"):
+        return source[node.start_byte:node.end_byte].decode("utf-8")
+    return None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, default=Path("/tmp/ss-lua-research"))
     parser.add_argument("--story", type=Path, action="append", help="one story Lua file; repeatable")
     parser.add_argument("--command", required=True)
     parser.add_argument("--max-slots", type=int, default=64)
+    parser.add_argument("--value-position", type=int, action="append", default=[],
+                        help="also count raw literal tokens at this syntactic param position; repeatable")
+    parser.add_argument("--max-distinct-values", type=int, default=128)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.max_slots < 1:
         parser.error("--max-slots must be positive")
+    if args.max_distinct_values < 1:
+        parser.error("--max-distinct-values must be positive")
+    if any(position < 1 for position in args.value_position):
+        parser.error("--value-position values must be positive")
 
     if args.story:
         paths = sorted(path.resolve() for path in args.story)
@@ -100,6 +118,11 @@ def main():
     slot_types = defaultdict(Counter)
     keyed_slots = Counter()
     omitted_fields_over_max_slots = 0
+    value_positions = sorted(set(args.value_position))
+    literal_counts = {position: Counter() for position in value_positions}
+    literal_non_literal = Counter()
+    literal_missing = Counter()
+    literal_omitted = Counter()
     manifest = hashlib.sha256()
     failures = []
     for path in paths:
@@ -123,11 +146,28 @@ def main():
                 params = named_value(raw, value_of(row), "param")
                 if params is None:
                     missing_param += 1
+                    for position in value_positions:
+                        literal_missing[position] += 1
                     continue
                 if params.type != "table_constructor":
                     non_table_param += 1
+                    for position in value_positions:
+                        literal_missing[position] += 1
                     continue
                 parameter_fields = fields(params)
+                for position in value_positions:
+                    if position > len(parameter_fields):
+                        literal_missing[position] += 1
+                        continue
+                    token = literal_token(raw, value_of(parameter_fields[position - 1]))
+                    if token is None:
+                        literal_non_literal[position] += 1
+                    elif token in literal_counts[position]:
+                        literal_counts[position][token] += 1
+                    elif len(literal_counts[position]) < args.max_distinct_values:
+                        literal_counts[position][token] = 1
+                    else:
+                        literal_omitted[position] += 1
                 if any(not is_implicit(field) for field in parameter_fields):
                     keyed_param_rows += 1
                 for index, field in enumerate(parameter_fields, 1):
@@ -166,6 +206,21 @@ def main():
             "Parameter positions are syntactic field ordinals; keyed fields are reported separately and are not evaluated.",
         ],
     }
+    if value_positions:
+        result["literal_value_frequencies"] = {
+            str(position): {
+                "raw_literal_counts": dict(sorted(literal_counts[position].items())),
+                "retained_distinct_value_count": len(literal_counts[position]),
+                "omitted_value_occurrence_count": literal_omitted[position],
+                "non_literal_count": literal_non_literal[position],
+                "missing_position_count": literal_missing[position],
+            }
+            for position in value_positions
+        }
+        result["max_distinct_values"] = args.max_distinct_values
+        result["limits"].append(
+            "Selected values are raw Lua literal tokens, not decoded strings or evaluated expressions; values beyond the distinct-value cap are counted as omitted occurrences."
+        )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
     print(f"files={len(paths)} parsed={len(paths) - len(failures)} failures={len(failures)} command_rows={rows}")

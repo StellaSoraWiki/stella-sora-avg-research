@@ -96,3 +96,10 @@ Transitions and video now have a command-family spec for `SetFilm`, `SetTrans`, 
 `SetGoOn` now has a command contract and a reusable non-executing Lua row scanner. The pinned method advances only a current `Wait` dialogue page, then returns `-1` in every path. The editor declares no fields or preview, and serializes a bare command row. The scanner parsed all 3,356 pinned config files and found 72,929 `SetGoOn` rows, all without `param`; the seven existing dialogue progression probes include Wait and non-Wait cases. Engine callback timing, invalid page states, gamepad focus behavior and installed-build equivalence remain open. See `research/specifications/set-go-on.md` and `research/tests/set-go-on-row-audit.json`.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetMainRoleTalk` now has a command-level specification for its five head modes, actor events, mask fade, scheduler wait, editor fields and source mismatch. A syntax audit parsed all 3,356 pinned configs and found 112,229 nine-value rows, while the base declaration has eight descriptors. Seven mocked Lua cases pass. The installed editor form is structural evidence; actual event receivers, frame output, source/build equivalence and the 4:3/2:1/20:9 comparisons remain open. See `research/specifications/set-main-role-talk.md` and `research/tests/main-role-talk-command-results.json`.
+
+</details>

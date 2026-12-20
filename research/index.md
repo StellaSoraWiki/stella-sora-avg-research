@@ -29,6 +29,12 @@
 - [Specification: SetGoOn command and page continuation](specifications/set-go-on.md)
 
 </details>
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- [Specification: SetMainRoleTalk portrait and head control](specifications/set-main-role-talk.md)
+
+</details>
 - [Specification: dialogue presentation modes](specifications/talk-presentation-modes.md)
 - [Specification: audio commands and voice waits](specifications/audio-commands.md)
 - [Specification: story document and editing compatibility](specifications/story-document.md)
