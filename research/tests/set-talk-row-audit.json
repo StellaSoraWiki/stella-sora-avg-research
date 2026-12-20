@@ -1,0 +1,100 @@
+{
+  "command": "SetTalk",
+  "failures": [],
+  "file_count": 3356,
+  "file_manifest_sha256": "b714209c4ec38b118990f19b851df6d871150f986042e6353c765f59702571dd",
+  "input_mode": "pinned_config_corpus",
+  "keyed_field_ordinal_counts": {},
+  "keyed_param_rows": 0,
+  "limits": [
+    "This is a non-executing syntax scan, not proof of runtime behavior.",
+    "Only UTF-8 files that StoryDocument can parse as a single returned literal table are analyzed.",
+    "Command-name strings with escapes or computed expressions are left unmatched.",
+    "Parameter positions are syntactic field ordinals; keyed fields are reported separately and are not evaluated.",
+    "Selected values are raw Lua literal tokens, not decoded strings or evaluated expressions; values beyond the distinct-value cap are counted as omitted occurrences."
+  ],
+  "literal_value_frequencies": {
+    "1": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 189662,
+        "1": 47380,
+        "10": 304,
+        "11": 2585,
+        "2": 12920,
+        "3": 6203,
+        "4": 10,
+        "5": 5,
+        "6": 313,
+        "7": 258,
+        "8": 5404,
+        "9": 12061
+      },
+      "retained_distinct_value_count": 12
+    },
+    "4": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 203683,
+        "1": 73422
+      },
+      "retained_distinct_value_count": 2
+    },
+    "6": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "false": 276489,
+        "nil": 466,
+        "true": 150
+      },
+      "retained_distinct_value_count": 3
+    }
+  },
+  "max_distinct_values": 128,
+  "max_slots": 64,
+  "missing_param_table_rows": 0,
+  "non_table_param_rows": 0,
+  "omitted_fields_over_max_slots": 0,
+  "parameter_field_types_by_position": {
+    "1": {
+      "number": 277105
+    },
+    "2": {
+      "string": 277105
+    },
+    "3": {
+      "string": 277105
+    },
+    "4": {
+      "number": 277105
+    },
+    "5": {
+      "nil": 466,
+      "string": 276639
+    },
+    "6": {
+      "boolean": 276639,
+      "nil": 466
+    },
+    "7": {
+      "nil": 306,
+      "string": 276799
+    },
+    "8": {
+      "string": 276047
+    },
+    "9": {
+      "string": 276047
+    }
+  },
+  "parsed_file_count": 3356,
+  "repository_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "rows": 277105,
+  "schema": "story-command-row-audit-v1"
+}

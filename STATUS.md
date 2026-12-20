@@ -110,3 +110,10 @@ Transitions and video now have a command-family spec for `SetFilm`, `SetTrans`, 
 `SetTalkShake` now has a command and editor contract plus reusable source probes. The declaration has four fields with defaults `0, "", 1, true`, while the editor nil default is `0, "none", 0, false`. The source maps six dialogue targets and 30 shake keys; the corpus audit found 6,159 rows across 3,356 parsed configs, all with wait false. The source-method probe covers all six targets and selected preset branches. NovaAPI motion, installed-build equivalence, and rendered comparisons are still open. See `research/specifications/set-talk-shake.md`.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetTalk` now has a command contract, deterministic source probe, and 3,356-file row audit. The base declares six positions while the editor/runtime use nine; 1,058 corpus rows omit positions 8 and 9. The probe checks editor mapping, the mode-sensitive auto marker, and the source clear-page condition. Existing routing, text, page, and progression checks remain separate; clear-page dropdown mapping and game/editor screenshots still need host validation. See `research/specifications/set-talk.md`.
+
+</details>

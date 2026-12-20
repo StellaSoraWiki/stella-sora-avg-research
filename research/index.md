@@ -57,3 +57,10 @@ Current priority: finish the per-command behavior and editor-field specification
 - [Specification: SetTalkShake target, preset, editor, and wait behavior](specifications/set-talk-shake.md)
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- [Specification: SetTalk row schema, runtime, editor, and fixtures](specifications/set-talk.md)
+
+</details>

@@ -1,0 +1,197 @@
+{
+  "auto_marker_cases": {
+    "type_10_content_before_page_parse": "==A1.25==",
+    "type_10_negative_synthetic_page": {
+      "calls": [
+        [
+          "anchor",
+          255,
+          0.5
+        ],
+        [
+          "tween_update",
+          true
+        ],
+        [
+          "append"
+        ],
+        [
+          "interval",
+          0.4
+        ],
+        [
+          "callback",
+          "normal"
+        ],
+        [
+          "update",
+          true
+        ]
+      ],
+      "page": "line",
+      "special": false
+    },
+    "type_10_positive_synthetic_page": {
+      "calls": [
+        [
+          "anchor",
+          255,
+          0.5
+        ],
+        [
+          "tween_update",
+          true
+        ],
+        [
+          "append"
+        ],
+        [
+          "interval",
+          1.25
+        ],
+        [
+          "callback",
+          "ex"
+        ],
+        [
+          "update",
+          true
+        ]
+      ],
+      "page": "line",
+      "special": true
+    },
+    "type_3_content": "error: AutoParagraphSignal",
+    "type_8_content_before_subtitle_parse": "==A1.25==",
+    "type_8_subtitle": {
+      "content": "",
+      "duration": 2.75,
+      "special": true
+    }
+  },
+  "cases": [
+    "nil editor visualizer supplies nine fields",
+    "visualizer maps four language text positions and actor visibility",
+    "parser writes nine fields and forces hidden type 8/10 actor IDs to zero",
+    "serializer escapes text but inserts voice name without escaping",
+    "type 3 rejects the auto-paragraph marker while type 8 parses and type 10 preserves it for its page path",
+    "type 8 subtitle logic parses its marker into a duration and strips it",
+    "clear-page runtime clears at index 0 and retains at index 1",
+    "original paragraph method strips fullscreen alpha and marker, then schedules positive or negative timing paths",
+    "SetTalk source contains separate editor and player returns of -1"
+  ],
+  "clear_page_options": [
+    "翻页时保留",
+    "翻页时清空"
+  ],
+  "clear_page_runtime_cases": {
+    "parameter_4_one": {
+      "clear_calls": 0,
+      "next_calls": 1
+    },
+    "parameter_4_zero": {
+      "clear_calls": 1,
+      "next_calls": 1
+    }
+  },
+  "declaration_defaults": [
+    0,
+    "",
+    "",
+    1,
+    "",
+    false
+  ],
+  "declaration_field_count": 6,
+  "editor_default_values": [
+    0,
+    "avg3_100",
+    "",
+    1,
+    "",
+    false,
+    "",
+    "",
+    ""
+  ],
+  "editor_parser_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "editor_serialized_quote_case": "  {cmd=\"SetTalk\",param={0,\"avg3_100\",\"hello \\\"quoted\\\"\",0,\"voice\"broken\",false,\"\",\"\",\"\"}},",
+  "editor_serializer_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "editor_visualizer_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "limits": [
+    "Original declaration, editor helpers, initial SetTalk content guard, OnBtnClick_GoOn clear decision, and _ProcParagraph marker path run under Lua 5.5 with stubs.",
+    "Other SetTalk presentation routes are covered by tools/map_talk_modes.py; text fallback and ordinary page splitting have separate probes.",
+    "No Unity UI interaction, Wwise playback, animation rendering, actual host dropdown indexing, installed-build equivalence, or game pixels are established."
+  ],
+  "lua_version": "Lua 5.5",
+  "runtime_parameter_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "schema": "set-talk-source-probe-v1",
+  "set_talk_source_return_minus_one_count": 2,
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "definition": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "editor": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "enum": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
+    "options": "670a33a6a2aa626448541c3d272f7107433651f43dd56b5b99fc452fe3fb7233",
+    "runtime": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68",
+    "utils": "b1f05e3ab82676eb52f3c9ca09125913875b42c71c9441f35e29c481146e814b"
+  },
+  "talk_type_options": [
+    "角色说",
+    "主角说",
+    "主角想",
+    "底部字幕",
+    "单人左",
+    "单人右",
+    "双人左",
+    "双人右",
+    "居中字幕",
+    "CG对话",
+    "全屏字幕",
+    "L2D对话"
+  ],
+  "wait_audio_options": [
+    "不等语音播完",
+    "等语音播完"
+  ]
+}

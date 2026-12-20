@@ -8,7 +8,12 @@ After selection and content processing, types other than 3 and 8 split the text 
 
 Each innermost piece is `Wait` if another wait-piece follows in that break-part, otherwise `Break` if another break-part follows in that paragraph, otherwise `Paragraph`. The existence of another paragraph does not change the last piece of the current paragraph from `Paragraph`. Type 10 prepends `<alpha=#FF>` to every emitted page. Text and command positions in the original document must remain intact for editing.
 
-Types 3 and 8 take a **different** path: the method creates one `Subtitle` page and starts a timer. It processes an auto-paragraph marker rather than applying the ordinary P/B/W segmentation shown here. Its duration and progression details require separate tests; do not apply the ordinary segmenter to these types.
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+Types 3 and 8 take a **different** path: the method creates one `Subtitle` page and starts a timer. Type 8 processes an auto-duration marker there. Type 3 does not: `SetTalk` replaces marker-bearing content with `error: AutoParagraphSignal` before subtitle handling. Type 10 follows ordinary P/B/W page splitting, then `_ProcParagraph` consumes its marker as fullscreen animation timing. See the [SetTalk contract](set-talk.md) for source locators and the selected original-method probe. Do not apply the ordinary segmenter to subtitle types 3 and 8.
+
+</details>
 
 ## Completion and inputs
 

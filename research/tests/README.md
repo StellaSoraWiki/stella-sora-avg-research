@@ -53,3 +53,10 @@
 - `SetTalkShake`: [`set-talk-shake-row-audit.json`](set-talk-shake-row-audit.json) scans the 3,356 pinned config files without executing Lua; [`set-talk-shake-command-results.json`](set-talk-shake-command-results.json) probes the original controller and editor methods with mocked effect/UI services. See the [command specification](../specifications/set-talk-shake.md). The audit is literal-table coverage, and the probe does not run NovaAPI motion or validate pixels.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- `SetTalk`: [`set-talk-row-audit.json`](set-talk-row-audit.json) scans the pinned config corpus without executing Lua; [`set-talk-command-results.json`](set-talk-command-results.json) probes the original declaration/editor methods, marker guard/page path, and final-page clear condition with Lua 5.5 stubs. Existing [mode routing](../assets/viewer-ui/talk-modes.json), [text fallback](dialogue-fallback-results.json), [page segmentation](dialogue-pages-results.json), and [progression](dialogue-progression-results.json) checks cover related paths. The [command contract](../specifications/set-talk.md) lists limits; no game pixels or host editor interaction are validated.
+
+</details>

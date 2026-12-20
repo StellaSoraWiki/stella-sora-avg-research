@@ -117,3 +117,10 @@ These gaps are tracked in [open questions](open-questions.md). No source or inst
 `SetTalkShake` gives the runtime/presentation split a small concrete example: the story supplies a logical target, preset key, duration, and wait flag; the source resolves a dialogue-surface node and sends a preset payload to NovaAPI, while the duration/wait pair independently controls scheduler return. An alternate renderer should own its target mapping and motion implementation behind a presentation adapter. The 30 preset keys and editor controls are source observations; NovaAPI units, interpolation, and pixel output remain unknown. See [`set-talk-shake.md`](specifications/set-talk-shake.md).
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetTalk` demonstrates why raw source rows and runtime meaning need separate layers: a six-field declaration coexists with nine editor/runtime positions, four locale text fields, mode-dependent page paths, voice requests, and source labels that may conflict with runtime behavior. A portable runtime can resolve text and page events without owning a widget tree; presenter adapters map the 12 logical modes to local layouts. The [command contract](specifications/set-talk.md) records source facts and gaps.
+
+</details>

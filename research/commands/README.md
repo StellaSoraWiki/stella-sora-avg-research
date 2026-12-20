@@ -77,3 +77,10 @@ Phone presentation and reply choices have field-level specifications in [`phone-
 `SetTalkShake` has a source-pinned runtime/editor contract in [`set-talk-shake.md`](../specifications/set-talk-shake.md). It records six target surfaces, the 30-entry preset registry, the runtime stop/apply branches, and the mismatch between declared and editor nil defaults. The reusable corpus audit found 6,159 four-field rows in 3,356 parsed configs; a mocked-source probe covers each target and selected preset/wait paths. The NovaAPI motion itself and game-frame fidelity remain unverified.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetTalk` has a command-level contract in [`set-talk.md`](../specifications/set-talk.md). It ties the six-field declaration to the nine positions used by the editor/runtime, maps the 12 talk modes, records the clear-page label/runtime conflict, and links the Fleeting and two-character commission rows. The 3,356-file audit found 277,105 literal rows. Existing mode, fallback, page, and progression probes cover separate parts of the command; no full Unity render or source/build match is claimed.
+
+</details>
