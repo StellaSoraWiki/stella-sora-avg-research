@@ -1,0 +1,70 @@
+{
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "groups": [
+    {
+      "family": "Scheduler and story control flow",
+      "commands": ["BadEnding_Check", "BadEnding_Mark", "CheckBE", "CheckBECase", "CheckBEEnd", "Clear", "ClearStage", "End", "EndIf", "IfTrue", "IfUnlock", "IfUnlockElse", "IfUnlockEnd", "JUMP_AVG_ID", "Jump", "SetGroupId", "Wait"],
+      "specifications": ["specifications/execution-scheduler.md", "specifications/linear-replay.md", "specifications/group-selection.md"],
+      "probes": ["tests/scheduler-results.json", "tests/linear-trace-results.json", "tests/group-spec-results.json"]
+    },
+    {
+      "family": "Stage, backgrounds, and scene effects",
+      "commands": ["CtrlBg", "CtrlStage", "SetBg", "SetFx", "SetFrontObj", "SetHeartBeat", "SetPP", "SetPPGlobal", "SetStage"],
+      "specifications": ["specifications/background-controls.md", "specifications/background-assets.md", "specifications/stage-layout.md"],
+      "probes": ["tests/background-control-results.json", "tests/stage-size-results.json"]
+    },
+    {
+      "family": "Character portraits and Live2D",
+      "commands": ["CtrlChar", "CtrlCharHead", "CtrlL2D", "PlayCharAnim", "PlayGradient2Anim", "SetChar", "SetCharHead", "SetCharL2D", "SetL2D"],
+      "specifications": ["specifications/character-portraits.md", "specifications/character-live2d.md"],
+      "probes": ["tests/character-position-results.json", "tests/portrait-switch-results.json", "tests/char-live2d-results.json"]
+    },
+    {
+      "family": "Dialogue and talk presentation",
+      "commands": ["SetCameraAperture", "SetGoOn", "SetMainRoleTalk", "SetTalk", "SetTalkShake"],
+      "specifications": ["specifications/dialogue-text.md", "specifications/dialogue-page-progression.md", "specifications/talk-presentation-modes.md", "specifications/execution-scheduler.md"],
+      "probes": ["tests/dialogue-fallback-results.json", "tests/dialogue-pages-results.json", "tests/dialogue-progression-results.json", "tests/linear-trace-results.json"]
+    },
+    {
+      "family": "Choice systems",
+      "commands": ["GetEvidence", "SetChoiceBegin", "SetChoiceEnd", "SetChoiceJumpTo", "SetChoiceRollback", "SetChoiceRollover", "SetMajorChoice", "SetMajorChoiceEnd", "SetMajorChoiceJumpTo", "SetMajorChoiceRollover", "SetPersonalityChoice", "SetPersonalityChoiceEnd", "SetPersonalityChoiceJumpTo", "SetPersonalityChoiceRollover", "SetPhoneMsgChoiceBegin", "SetPhoneMsgChoiceEnd", "SetPhoneMsgChoiceJumpTo"],
+      "specifications": ["specifications/ordinary-choices.md", "specifications/choice-target-indexing.md", "specifications/group-selection.md"],
+      "probes": ["tests/choice-results.json", "tests/choice-target-results.json", "tests/group-spec-results.json"]
+    },
+    {
+      "family": "Phone presentation",
+      "commands": ["SetPhone", "SetPhoneMsg", "SetPhoneThinking"],
+      "specifications": [],
+      "probes": []
+    },
+    {
+      "family": "Audio requests",
+      "commands": ["Comment", "SetAudio", "SetBGM"],
+      "specifications": ["specifications/audio-commands.md"],
+      "probes": ["tests/audio-command-results.json"]
+    },
+    {
+      "family": "Transitions and video",
+      "commands": ["PlayVideo", "SetFilm", "SetTrans", "SetWordTrans"],
+      "specifications": ["specifications/execution-scheduler.md", "specifications/linear-replay.md"],
+      "probes": ["tests/scheduler-results.json", "tests/linear-trace-results.json"]
+    },
+    {
+      "family": "Intro and scene headings",
+      "commands": ["NewCharIntro", "SetIntro", "SetSceneHeading"],
+      "specifications": [],
+      "probes": []
+    },
+    {
+      "family": "Bubble dialogue player",
+      "commands": ["SetBubble", "SetBubbleUIType"],
+      "specifications": ["specifications/bubble-player.md"],
+      "probes": ["tests/bubble-selection-results.json"]
+    }
+  ],
+  "meaning": {
+    "specifications": "Related subsystem documents. They may cover only a subset of the commands in a family.",
+    "probes": "Selected executable checks for that family. A listed probe is not exhaustive per-command coverage.",
+    "full_command_contract": "Every command remains open until its schema, defaults, state effects, wait/input behavior, editor controls, assets and checks are individually documented."
+  }
+}

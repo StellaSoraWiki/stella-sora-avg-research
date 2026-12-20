@@ -37,3 +37,14 @@ Reproduce and verify from the research root:
 ```
 
 The check verifies catalog ordering, all 70 source header/span hashes and selected forwarding, parameter and bubble links. Repeat generation matched byte-for-byte. This is a map for completing the command specifications, not a substitute for per-command effects, waits, visuals, validation and tests.
+
+## Behavior coverage checklist
+
+[behavior-coverage.md](behavior-coverage.md) joins every implementation-index entry to a command family, related subsystem specifications, selected family probes, runtime source location, corpus count, and editor-form count. It explicitly leaves every full command contract open until that command's parameters, defaults, validation, state effects, timing, editor controls, assets and focused checks are documented. Family links point to current research and do not imply that every family member is covered by each document or probe.
+
+The mapping is maintained in [coverage-map.json](coverage-map.json). Regenerate and check the exact 72-name join with:
+
+```sh
+python3 tools/build_command_coverage.py
+python3 tools/build_command_coverage.py --check
+```

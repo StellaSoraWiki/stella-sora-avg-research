@@ -1,5 +1,7 @@
 # Verification plan
 
+- Command coverage registry: regenerate `research/commands/behavior-coverage.md` from `implementation-index.json` and `coverage-map.json`, then run `python3 tools/build_command_coverage.py --check` to require exactly one family per catalogued command and valid local research links. Family probes listed in the report remain explicitly partial.
+
 - Architecture boundary: [source observations and proposed domain/presentation split](../architecture.md). This design note cites source locators; it is not an executable implementation or conformance result.
 
 - Catalog coverage: reconcile source definitions, handlers, prefab entries and all observed corpus commands; flag unresolved differences.

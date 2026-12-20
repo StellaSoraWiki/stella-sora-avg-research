@@ -23,6 +23,7 @@
 - [Specification: visual validation across aspect ratios](specifications/visual-validation.md)
 - [Command catalog notes](commands/README.md)
 - [Command implementation locator](commands/implementation-index.md)
+- [Command behavior coverage checklist](commands/behavior-coverage.md)
 - [Assets](assets/README.md)
 - [Visual asset review sheets](visuals/README.md)
 - [StellaSoraBot findings and Willow sprite assembly](assets/stellasorabot.md)
