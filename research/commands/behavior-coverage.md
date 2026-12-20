@@ -2,7 +2,7 @@
 
 Generated from [`implementation-index.json`](implementation-index.json) at source commit `3992508e999f96ea1bde3585d6a1c232d03a3d15` and [`coverage-map.json`](coverage-map.json).
 
-The map joins all 72 catalogued command names. 69 names point to related subsystem research, and 69 have a family-level selected probe. Every row still needs a complete command contract covering parameters, defaults, validation, state changes, progression or input gates, asset needs, editor fields, and command-specific checks.
+The map joins all 72 catalogued command names. 72 names point to related subsystem research, and 72 have a family-level selected probe. Every row still needs a complete command contract covering parameters, defaults, validation, state changes, progression or input gates, asset needs, editor fields, and command-specific checks.
 
 Family-level links do not imply that every command in that family is fully documented or exercised by every listed probe. `Editor forms` reports extracted prefab matches and does not prove the controls work or match the pinned source version.
 
@@ -149,9 +149,9 @@ Selected family probes: [scheduler-results](../tests/scheduler-results.json), [l
 
 ### Intro and scene headings
 
-Related subsystem specification: not started.
+Related research: [intro-and-scene-headings](../specifications/intro-and-scene-headings.md).
 
-Selected family probes: none recorded.
+Selected family probes: [intro-schema-audit](../tests/intro-schema-audit.json), [intro-command-results](../tests/intro-command-results.json).
 
 | Command | Pinned runtime path | Story rows | Fleeting rows | Editor form matches | Full command contract |
 |---|---|---:|---:|---:|---|

@@ -2,6 +2,7 @@
 
 - Command coverage registry: regenerate `research/commands/behavior-coverage.md` from `implementation-index.json` and `coverage-map.json`, then run `python3 tools/build_command_coverage.py --check` to require exactly one family per catalogued command and valid local research links. Family probes listed in the report remain explicitly partial.
 - Phone schema and behavior: [`phone-schema-audit.json`](phone-schema-audit.json) scans six phone command shapes plus choice payload prefixes across trusted pinned definitions and story configs; [`phone-command-results.json`](phone-command-results.json) probes selected original Lua methods with stubs. Specs: [phone-presentation.md](../specifications/phone-presentation.md) and [phone-choices.md](../specifications/phone-choices.md).
+- Intro and scene-heading behavior: [`intro-schema-audit.json`](intro-schema-audit.json) compares declaration/runtime/editor fields for `SetIntro`, `SetSceneHeading`, and `NewCharIntro` across the pinned locale/config glob; [`intro-command-results.json`](intro-command-results.json) probes heading timers, deferred intro/skip behavior, character reveal construction, and the `SetIntro` quick preview. Scope and caveats are in the [specification](../specifications/intro-and-scene-headings.md).
 
 - Architecture boundary: [source observations and proposed domain/presentation split](../architecture.md). This design note cites source locators; it is not an executable implementation or conformance result.
 

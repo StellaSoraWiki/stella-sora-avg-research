@@ -52,8 +52,8 @@
     {
       "family": "Intro and scene headings",
       "commands": ["NewCharIntro", "SetIntro", "SetSceneHeading"],
-      "specifications": [],
-      "probes": []
+      "specifications": ["specifications/intro-and-scene-headings.md"],
+      "probes": ["tests/intro-schema-audit.json", "tests/intro-command-results.json"]
     },
     {
       "family": "Bubble dialogue player",

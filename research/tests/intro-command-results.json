@@ -1,0 +1,18 @@
+{
+  "cases": [
+    "five-field scene heading, entrance animation, scheduler return, and delayed hide",
+    "SetIntro first-write storage and no immediate player display",
+    "skip-triggered intro modal, processed synopsis, tip selector, pause events, and gamepad context",
+    "normal intro hint, editor bypass, and empty-intro skip forwarding",
+    "NewCharIntro portrait assembly, offsets, nil defaults, render texture, animation, sound, and input block",
+    "editor quick preview of SetIntro"
+  ],
+  "caveat": "Lua source methods with mocked UI nodes, timers, events, text processing, animation lengths, audio, assets, and gamepad APIs",
+  "source": {
+    "commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+    "editor_preview_path": "Lua/Game/UI/Avg/AvgEditorQuickPreview.lua",
+    "editor_preview_sha256": "333a5c1deacaf0a4b0007cb7a9ae495427fe1b7e311aa8545d6fb88983390c2d",
+    "path": "Lua/Game/UI/Avg/Avg_6_MenuCtrl.lua",
+    "sha256": "dcc458a75f3f3d037ede366cb5b4ab25d9b06610d066ca3f517d02e73eac0176"
+  }
+}

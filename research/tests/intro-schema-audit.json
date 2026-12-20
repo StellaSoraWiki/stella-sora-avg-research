@@ -1,0 +1,179 @@
+{
+  "config_failures": [],
+  "config_file_count": 3356,
+  "config_glob": "_*/Config/*.lua",
+  "field_contracts": {
+    "NewCharIntro": {
+      "declared_parameter_count": 9,
+      "editor_parser_writes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "editor_serializer_reads": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "editor_visualizer_reads": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "runtime_reads": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "SetIntro": {
+      "declared_parameter_count": 4,
+      "editor_parser_writes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "editor_serializer_reads": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "editor_visualizer_reads": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "runtime_reads": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "SetSceneHeading": {
+      "declared_parameter_count": 5,
+      "editor_parser_writes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "editor_serializer_reads": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "editor_visualizer_reads": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "runtime_reads": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "limits": [
+    "Configs are executed as trusted Lua with an empty explicit global environment; this is not a security sandbox.",
+    "Counts include locale variants and repeated stories, not unique stories.",
+    "Non-nil field counts do not preserve explicit trailing nils or source spelling.",
+    "Literal parameter reads are a source scan and do not resolve aliases or dynamic indices."
+  ],
+  "lua_version": "Lua 5.5",
+  "option_values": {
+    "NewCharAnim": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "definitions": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "editor": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "enum": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
+    "menu_controller": "dcc458a75f3f3d037ede366cb5b4ab25d9b06610d066ca3f517d02e73eac0176",
+    "options": "670a33a6a2aa626448541c3d272f7107433651f43dd56b5b99fc452fe3fb7233"
+  },
+  "story_usage": {
+    "NewCharIntro": {
+      "non_nil_parameter_rows": {
+        "1": 222,
+        "2": 222,
+        "3": 222,
+        "4": 222,
+        "5": 222,
+        "7": 30,
+        "8": 40,
+        "9": 222
+      },
+      "rows": 222,
+      "set_intro_param5_values": {}
+    },
+    "SetIntro": {
+      "non_nil_parameter_rows": {
+        "1": 2682,
+        "2": 2682,
+        "3": 2682,
+        "4": 2682,
+        "5": 2680
+      },
+      "rows": 2682,
+      "set_intro_param5_values": {
+        "int:0": 2619,
+        "int:1": 61
+      }
+    },
+    "SetSceneHeading": {
+      "non_nil_parameter_rows": {
+        "1": 2599,
+        "2": 2599,
+        "3": 2599,
+        "4": 2599,
+        "5": 2599
+      },
+      "rows": 2599,
+      "set_intro_param5_values": {}
+    }
+  }
+}
