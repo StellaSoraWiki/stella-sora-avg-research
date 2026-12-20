@@ -141,7 +141,7 @@ flowchart LR
 
 The runtime enables the offscreen camera, resolves a reusable character resource through `_panel:GetAvgCharReuseRes`, obtains body/face sprites and portrait offsets through `GetAvgPortrait`, and writes the portrait into a lazily created square render texture of `floor(2048 * RENDERTEXTURE_SIZE_FACTOR)` pixels per side. It sets the presentation animation to `animNewCharIntro_` plus parameter 9, plays `ui_avg_charInfo`, blocks input for the clip duration, and schedules camera shutdown at the full duration. It returns `duration - 0.2` to the scheduler. The probe verifies these source calls with synthetic sprite/clip data; it does not validate Unity compositing or animation frames.
 
-The inspected editor prefab hierarchy contains `Avg_6_Menu/----NewCharIntro----/animChar/fixed_offset/char_x_y_s/rawImgChar`, a separate `offscreen_renderer/Camera/body/face` branch, and `animUI/tmpRoleName` plus `tmpRoleTitle`. This hierarchy is an installed-build structural observation, not a rendered screenshot. The command definition has `preview = false`; a matching `QP_NewCharIntro` method was not found by name in the pinned quick-preview source. Whether another generic preview route handles it is open.
+The inspected editor prefab hierarchy contains `Avg_6_Menu/----NewCharIntro----/animChar/fixed_offset/char_x_y_s/rawImgChar`, a separate `offscreen_renderer/Camera/body/face` branch, and `animUI/tmpRoleName` plus `tmpRoleTitle`. This hierarchy is an installed-build structural observation, not a rendered screenshot. A matching `QP_NewCharIntro` method was not found by name in the pinned quick-preview source, but `AvgEditorCtrl` includes `NewCharIntro` in preview group F and dispatches the command to the menu controller through its standard command-preview path.
 
 The English story `STm08_17_a.lua` provides a concrete example: character `avg3_181`, name `Narida`, title `White Cat Troupe, First Squad Captain`, body `a`, face `002`, nil X/Y/scale, animation index `0`.
 
@@ -206,7 +206,7 @@ These probes verify selected source logic only. They do not validate Unity frame
 
 - What does the `dd_BE` UI show for values 0 and 1 in every localization, and is another value accepted or displayed?
 - Where, if anywhere, is the stored `SetIntro` icon resource applied to the `imgTitleIcon` node?
-- Does any generic editor preview path render `SetSceneHeading` or `NewCharIntro` despite no same-named `QP_*` method?
+- Does any generic editor preview path render `SetSceneHeading` despite no same-named `QP_*` method or entry in the editor command-preview groups?
 - Which animation clips correspond to NewCharAnim values 0, 1, and 2, and how does each frame compare with the installed game?
 - Which anchors, masks, font assets, and safe areas control these overlays at 4:3, 2:1, and 20:9?
 - Does the installed player consume the same five `SetIntro` fields and `NewCharIntro` timings as the pinned repository source?

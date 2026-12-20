@@ -46,8 +46,8 @@
     {
       "family": "Transitions and video",
       "commands": ["PlayVideo", "SetFilm", "SetTrans", "SetWordTrans"],
-      "specifications": ["specifications/execution-scheduler.md", "specifications/linear-replay.md"],
-      "probes": ["tests/scheduler-results.json", "tests/linear-trace-results.json"]
+      "specifications": ["specifications/execution-scheduler.md", "specifications/linear-replay.md", "specifications/transitions-and-video.md"],
+      "probes": ["tests/scheduler-results.json", "tests/linear-trace-results.json", "tests/transition-schema-audit.json", "tests/transition-command-results.json"]
     },
     {
       "family": "Intro and scene headings",

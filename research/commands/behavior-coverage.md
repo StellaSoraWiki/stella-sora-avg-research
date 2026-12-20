@@ -136,9 +136,9 @@ Selected family probes: [audio-command-results](../tests/audio-command-results.j
 
 ### Transitions and video
 
-Related research: [execution-scheduler](../specifications/execution-scheduler.md), [linear-replay](../specifications/linear-replay.md).
+Related research: [execution-scheduler](../specifications/execution-scheduler.md), [linear-replay](../specifications/linear-replay.md), [transitions-and-video](../specifications/transitions-and-video.md).
 
-Selected family probes: [scheduler-results](../tests/scheduler-results.json), [linear-trace-results](../tests/linear-trace-results.json).
+Selected family probes: [scheduler-results](../tests/scheduler-results.json), [linear-trace-results](../tests/linear-trace-results.json), [transition-schema-audit](../tests/transition-schema-audit.json), [transition-command-results](../tests/transition-command-results.json).
 
 | Command | Pinned runtime path | Story rows | Fleeting rows | Editor form matches | Full command contract |
 |---|---|---:|---:|---:|---|

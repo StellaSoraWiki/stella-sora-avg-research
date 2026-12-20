@@ -1,0 +1,15 @@
+{
+  "cases": [
+    "film bars enter/exit, derived mask height, wait return, and exit completion",
+    "black curtain transition, wait timing, immediate talk clear, and delayed character clear",
+    "built-in style 7 animation, fixed duration, forced wait, and original camera-aperture duration",
+    "word transition text, default clip timing, voiceover history, and nonwaiting hide",
+    "video setup, pre-transition suspension, AVPro start, transition callbacks, resume, and state restore"
+  ],
+  "caveat": "Lua source methods with mocked Unity nodes, tweens, events, canvas, text, audio, gamepad, and AVPro services",
+  "source": {
+    "commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+    "path": "Lua/Game/UI/Avg/Avg_3_TransitionCtrl.lua",
+    "sha256": "9102f19edfd3aee00fe56c4a83b1c8d62549d1be29a16fbaa87e60df8592112b"
+  }
+}
