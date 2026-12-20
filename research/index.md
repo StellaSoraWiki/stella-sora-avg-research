@@ -14,6 +14,7 @@
 - [Specification: main player command scheduling](specifications/execution-scheduler.md)
 - [Specification: deterministic linear replay](specifications/linear-replay.md)
 - [Specification: ordinary story choices](specifications/ordinary-choices.md)
+- [Specification: phone messages and thinking mode](specifications/phone-presentation.md)
 - [Specification: choice target preprocessing](specifications/choice-target-indexing.md)
 - [Specification: dialogue text selection and segmentation](specifications/dialogue-text.md)
 - [Specification: dialogue pages and continuation](specifications/dialogue-page-progression.md)

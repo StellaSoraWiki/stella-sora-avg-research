@@ -34,8 +34,8 @@
     {
       "family": "Phone presentation",
       "commands": ["SetPhone", "SetPhoneMsg", "SetPhoneThinking"],
-      "specifications": [],
-      "probes": []
+      "specifications": ["specifications/phone-presentation.md"],
+      "probes": ["tests/phone-command-results.json", "tests/phone-schema-audit.json"]
     },
     {
       "family": "Audio requests",

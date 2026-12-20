@@ -1,0 +1,17 @@
+{
+  "cases": [
+    "SetPhone modes 0\u20134 and continuation durations",
+    "history clearing and contact selection",
+    "incoming text message and message log",
+    "recorded message continuation",
+    "process-key duplicate suppression",
+    "image message sizing",
+    "thinking text reveal and optional male field"
+  ],
+  "caveat": "Mocked UI, timers, Wwise, locale, assets, and story input",
+  "source": {
+    "commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+    "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",
+    "sha256": "315ea9e6014f01832fd8c9749da1f71a00c25eaea427711756187d018ada8e20"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "config_failures": [],
+  "config_file_count": 3356,
+  "config_glob": "_*/Config/*.lua",
+  "definition_summary": {
+    "SetPhone": {
+      "PhoneAnim_option_count": 4,
+      "allowed_story_heads": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "declared_parameter_count": 3
+    },
+    "SetPhoneMsg": {
+      "MsgType_option_count": 6,
+      "allowed_story_heads": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "declared_parameter_count": 6
+    },
+    "SetPhoneThinking": {
+      "allowed_story_heads": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "declared_parameter_count": 4
+    }
+  },
+  "limits": [
+    "Story files are executed as trusted Lua in Lupa with an empty explicit global environment. This is not a security sandbox.",
+    "Counts include locale variants and repeated stories. They are not unique story counts.",
+    "Non-nil parameter counts do not preserve explicit trailing nils or source spelling."
+  ],
+  "lua_version": "Lua 5.5",
+  "method_fields": {
+    "SetPhone": {
+      "editor_parse_parameter_indices": [
+        1,
+        2,
+        3
+      ],
+      "editor_serializer_parameter_indices": [
+        1,
+        2,
+        3
+      ],
+      "runtime_parameter_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "SetPhoneMsg": {
+      "editor_parse_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "editor_serializer_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "runtime_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "SetPhoneThinking": {
+      "editor_parse_parameter_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "editor_serializer_parameter_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "runtime_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "definitions": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "editor": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "enum": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
+    "options": "670a33a6a2aa626448541c3d272f7107433651f43dd56b5b99fc452fe3fb7233",
+    "panel": "315ea9e6014f01832fd8c9749da1f71a00c25eaea427711756187d018ada8e20"
+  },
+  "story_usage": {
+    "SetPhone": {
+      "non_nil_parameter_rows": {
+        "1": 864,
+        "2": 864,
+        "3": 864
+      },
+      "param1_values": {
+        "int:0": 407,
+        "int:1": 412,
+        "int:3": 15,
+        "int:4": 30
+      },
+      "rows": 864
+    },
+    "SetPhoneMsg": {
+      "non_nil_parameter_rows": {
+        "1": 62190,
+        "2": 62190,
+        "3": 62190,
+        "4": 62190,
+        "5": 62190,
+        "6": 62190,
+        "7": 62157,
+        "8": 50269,
+        "9": 50269
+      },
+      "param1_values": {
+        "int:0": 35941,
+        "int:1": 20822,
+        "int:2": 10,
+        "int:3": 2624,
+        "int:4": 2583,
+        "int:5": 210
+      },
+      "rows": 62190
+    },
+    "SetPhoneThinking": {
+      "non_nil_parameter_rows": {
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "param1_values": {
+        "str:b": 10
+      },
+      "rows": 10
+    }
+  }
+}

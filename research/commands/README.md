@@ -48,3 +48,5 @@ The mapping is maintained in [coverage-map.json](coverage-map.json). Regenerate 
 python3 tools/build_command_coverage.py
 python3 tools/build_command_coverage.py --check
 ```
+
+Phone-message handling has an initial field-level specification in [`phone-presentation.md`](../specifications/phone-presentation.md). It records the six-versus-nine `SetPhoneMsg` schema mismatch, hidden `SetPhone` record mode, optional unused `SetPhoneThinking` field, and selected source-method and corpus checks. Remaining command families still require equivalent per-command reconciliation.
