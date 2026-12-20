@@ -1,0 +1,13 @@
+{
+  "cases": [
+    "SetCameraAperture true/false scale and zero scheduler return",
+    "close/open transition event targets and timed fade arguments",
+    "nonwaiting and nonpositive-duration events use immediate alpha"
+  ],
+  "caveat": "Original Lua methods with mocked Transform, CanvasGroup, Vector3, and NovaAPI services",
+  "source": {
+    "commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+    "path": "Lua/Game/UI/Avg/Avg_4_TalkCtrl.lua",
+    "sha256": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68"
+  }
+}

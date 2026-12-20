@@ -60,7 +60,7 @@ For style values above 1, runtime uses `AvgTrans_1` through `AvgTrans_6`, choose
 | 6 | `AvgTrans_5` | 0.767 s | 0.700 s |
 | 7 | `AvgTrans_6` | 0.400 s | 0.500 s |
 
-`p6` raises `AvgClearTalk` immediately. `p5` raises `AvgClearAllChar` when the transition timer completes; if duration is nonpositive, `_Done` runs immediately. Every call raises `AVG_SetCameraAperture` with the original supplied duration. For built-in styles, the controller changes the actual transition duration and forces wait before raising that event, so its event’s duration argument can differ from the scheduler return.
+`p6` raises `AvgClearTalk` immediately. `p5` raises `AvgClearAllChar` when the transition timer completes; if duration is nonpositive, `_Done` runs immediately. Every call raises `AVG_SetCameraAperture` with the original supplied duration. For built-in styles, the controller changes the actual transition duration and forces wait before raising that event, so its event’s duration argument can differ from the scheduler return. The Talk controller separately gates camera-frame geometry and fades its parent CanvasGroup; see the [camera-aperture contract](camera-aperture.md).
 
 ### Source and editor mismatch
 

@@ -1,0 +1,53 @@
+{
+  "base_definition_present": false,
+  "command": "SetCameraAperture",
+  "config_failures": [],
+  "config_file_count": 3356,
+  "config_glob": "_*/Config/*.lua",
+  "editor_routes": {
+    "command_preview_group_entry": false,
+    "named_quick_preview_method": false
+  },
+  "fields": {
+    "editor_default_count": 1,
+    "editor_default_values": [
+      false
+    ],
+    "editor_parser_parameter_indices": [
+      1
+    ],
+    "editor_serializer_parameter_indices": [
+      1
+    ],
+    "editor_visualizer_parameter_indices": [
+      1
+    ],
+    "runtime_parameter_indices": [
+      1
+    ]
+  },
+  "limits": [
+    "Configs are executed as trusted Lua with an empty explicit global environment; this is not a security sandbox.",
+    "Counts include locale variants and repeated stories, not unique stories.",
+    "The source definition table and editor preview routes are separate evidence; absence in one does not prove general unavailability.",
+    "Prefab observations come from the installed local bundle and are not proof of source/build equivalence."
+  ],
+  "lua_version": "Lua 5.5",
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "definitions": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "editor": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
+    "editor_routes": "12885d861c4b420955bf84434a3fd7b13f1a55811ba1045ecd10585665d3e4c0",
+    "enum": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
+    "options": "670a33a6a2aa626448541c3d272f7107433651f43dd56b5b99fc452fe3fb7233",
+    "runtime": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68"
+  },
+  "story_usage": {
+    "missing_parameter_1": 0,
+    "parameter_1_values": {
+      "bool:False": 90,
+      "bool:True": 90
+    },
+    "rows": 180
+  }
+}

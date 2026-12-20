@@ -19,6 +19,7 @@
 - [Specification: phone reply choices](specifications/phone-choices.md)
 - [Specification: intro cards, scene headings, and character reveals](specifications/intro-and-scene-headings.md)
 - [Specification: transitions, film masks, intertitle, and video](specifications/transitions-and-video.md)
+- [Specification: camera aperture and transition handshake](specifications/camera-aperture.md)
 - [Specification: choice target preprocessing](specifications/choice-target-indexing.md)
 - [Specification: dialogue text selection and segmentation](specifications/dialogue-text.md)
 - [Specification: dialogue pages and continuation](specifications/dialogue-page-progression.md)
