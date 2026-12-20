@@ -39,6 +39,13 @@
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+- `End`: [`end-row-audit.json`](end-row-audit.json) scans the pinned config corpus without executing Lua; [`end-command-results.json`](end-command-results.json) probes the final Fleeting Glimmers row and the original runtime/editor/curtain methods with Lua 5.5 stubs. The [contract](../specifications/end-command.md) covers both the one-second curtain path and immediate no-background finalization. Timer passage and rendered game pixels remain unverified.
+
+</details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 - `Clear` and `ClearStage`: [`clear-row-audit.json`](clear-row-audit.json) scans pinned literal story rows; [`clear-command-results.json`](clear-command-results.json) probes original panel/editor methods with Lua 5.5 stubs and includes the Fleeting Glimmers row. The [command contract](../specifications/clear-commands.md) records the declaration/editor/runtime boolean order conflict and unexecuted listener, tween, audio, host editor and pixel limits.
 
 </details>

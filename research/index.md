@@ -39,6 +39,12 @@
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+- [Specification: End command lifecycle and editor row](specifications/end-command.md)
+
+</details>
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 - [Specification: SetMainRoleTalk portrait and head control](specifications/set-main-role-talk.md)
 
 </details>

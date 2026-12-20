@@ -10,9 +10,9 @@ Family-level links do not imply that every command in that family is fully docum
 
 ### Scheduler and story control flow
 
-Related research: [execution-scheduler](../specifications/execution-scheduler.md), [linear-replay](../specifications/linear-replay.md), [group-selection](../specifications/group-selection.md), [clear-commands](../specifications/clear-commands.md).
+Related research: [execution-scheduler](../specifications/execution-scheduler.md), [linear-replay](../specifications/linear-replay.md), [group-selection](../specifications/group-selection.md), [clear-commands](../specifications/clear-commands.md), [end-command](../specifications/end-command.md).
 
-Selected family probes: [scheduler-results](../tests/scheduler-results.json), [linear-trace-results](../tests/linear-trace-results.json), [group-spec-results](../tests/group-spec-results.json), [clear-command-results](../tests/clear-command-results.json), [clear-row-audit](../tests/clear-row-audit.json).
+Selected family probes: [scheduler-results](../tests/scheduler-results.json), [linear-trace-results](../tests/linear-trace-results.json), [group-spec-results](../tests/group-spec-results.json), [clear-command-results](../tests/clear-command-results.json), [clear-row-audit](../tests/clear-row-audit.json), [end-command-results](../tests/end-command-results.json), [end-row-audit](../tests/end-row-audit.json).
 
 | Command | Pinned runtime path | Story rows | Fleeting rows | Editor form matches | Full command contract |
 |---|---|---:|---:|---:|---|

@@ -67,6 +67,13 @@ Phone presentation and reply choices have field-level specifications in [`phone-
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+`End` has a zero-parameter editor row and a two-branch termination lifecycle in [`end-command.md`](../specifications/end-command.md). The source probe exercises the original methods, while the reusable row scanner found 3,366 literal `End` rows across 3,356 parsed configs. The extracted editor prefab has a direct `End` child but no parse component or controls. The curtain timer is stubbed and no installed-build capture is compared.
+
+</details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 `Clear` and `ClearStage` now have a source-pinned scene cleanup contract in [`clear-commands.md`](../specifications/clear-commands.md). `Clear` exposes a declaration/editor/runtime field-order conflict, and the final Fleeting slice has a zero-duration row that clears both characters and talk. The original Lua panel and editor methods run under stubs; event listener animation, audio playback, host editor reachability, and game pixels remain open.
 
 </details>

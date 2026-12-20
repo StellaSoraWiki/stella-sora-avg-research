@@ -100,6 +100,13 @@ Transitions and video now have a command-family spec for `SetFilm`, `SetTrans`, 
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+`End` now has a source-pinned lifecycle/editor contract and deterministic probe. It records the one-second curtain fade path, immediate no-background finalization, bare editor serialization, and the final row of Fleeting Glimmers. The reusable scanner found 3,366 rows across 3,356 parsed configs, all without a `param` table. Timer passage, installed-build equivalence, and screenshots remain open. See `research/specifications/end-command.md`.
+
+</details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 `SetMainRoleTalk` now has a command-level specification for its five head modes, actor events, mask fade, scheduler wait, editor fields and source mismatch. A syntax audit parsed all 3,356 pinned configs and found 112,229 nine-value rows, while the base declaration has eight descriptors. Seven mocked Lua cases pass. The installed editor form is structural evidence; actual event receivers, frame output, source/build equivalence and the 4:3/2:1/20:9 comparisons remain open. See `research/specifications/set-main-role-talk.md` and `research/tests/main-role-talk-command-results.json`.
 
 </details>

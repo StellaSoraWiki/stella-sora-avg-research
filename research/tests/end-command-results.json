@@ -1,0 +1,156 @@
+{
+  "background_end_path": {
+    "calls_before_on_end": [
+      [
+        "remove",
+        "skip-check"
+      ],
+      [
+        "remove",
+        "skip"
+      ],
+      [
+        "remove",
+        "try-resume"
+      ],
+      [
+        "remove",
+        "speed-up"
+      ],
+      [
+        "remove",
+        "voice-duration"
+      ],
+      [
+        "hit",
+        "block-input",
+        true
+      ],
+      [
+        "curtain-active",
+        true
+      ],
+      [
+        "curtain-fade",
+        "curtain-img",
+        1,
+        1,
+        true
+      ],
+      [
+        "timer",
+        1,
+        1,
+        "onEnd",
+        true,
+        true,
+        true
+      ],
+      [
+        "handler-return",
+        -1
+      ]
+    ],
+    "cursor_after_run": null
+  },
+  "definition_has_params": false,
+  "editor_parser_preserved_sentinel": true,
+  "editor_playing_cleared_after_on_end": true,
+  "editor_serialized_row": "  {cmd=\"End\"},",
+  "editor_visualizer_returns_nil": true,
+  "extracted_editor_form": {
+    "control_count": 0,
+    "has_parse_component": false,
+    "path": "/AvgEditorUI/goCmdConfig/svCmdList/grid/End"
+  },
+  "fleeting_fixture": {
+    "command": "End",
+    "param": null,
+    "row_ordinal": 635
+  },
+  "limits": [
+    "Original RUN, End, onEnd, curtain SetEnd, and editor methods execute under Lua 5.5 stubs.",
+    "The one-second timer does not run; onEnd is explicitly invoked to inspect callback behavior.",
+    "No curtain asset pixels, NovaAPI fade interpolation, real event subscribers, installed build, or game capture are established."
+  ],
+  "lua_version": "Lua 5.5",
+  "no_background_end_path": {
+    "calls": [
+      [
+        "remove",
+        "skip-check"
+      ],
+      [
+        "remove",
+        "skip"
+      ],
+      [
+        "remove",
+        "try-resume"
+      ],
+      [
+        "remove",
+        "speed-up"
+      ],
+      [
+        "remove",
+        "voice-duration"
+      ],
+      [
+        "hit",
+        "block-input",
+        true
+      ],
+      [
+        "system-bgm",
+        false
+      ],
+      [
+        "speed-reset",
+        1
+      ],
+      [
+        "hit",
+        "block-input",
+        false
+      ],
+      [
+        "hit",
+        "StoryDialog_DialogEnd"
+      ],
+      [
+        "handler-return",
+        -1
+      ]
+    ],
+    "cursor_after_run": null
+  },
+  "post_curtain_end_path": [
+    [
+      "system-bgm",
+      false
+    ],
+    [
+      "speed-reset",
+      1
+    ],
+    [
+      "hit",
+      "block-input",
+      false
+    ],
+    [
+      "hit",
+      "StoryDialog_DialogEnd"
+    ]
+  ],
+  "schema": "end-command-probe-v1",
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "AvgCmdDefine.lua": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "AvgPanel.lua": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "Avg_9_CurtainCtrl.lua": "72925965c9b3d024cc021a9b424c9b85cc99a50ea0ae74222b66727ed4e9ac77",
+    "CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+    "CmdInfo.lua": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46"
+  }
+}

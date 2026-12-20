@@ -4,8 +4,8 @@
     {
       "family": "Scheduler and story control flow",
       "commands": ["BadEnding_Check", "BadEnding_Mark", "CheckBE", "CheckBECase", "CheckBEEnd", "Clear", "ClearStage", "End", "EndIf", "IfTrue", "IfUnlock", "IfUnlockElse", "IfUnlockEnd", "JUMP_AVG_ID", "Jump", "SetGroupId", "Wait"],
-      "specifications": ["specifications/execution-scheduler.md", "specifications/linear-replay.md", "specifications/group-selection.md", "specifications/clear-commands.md"],
-      "probes": ["tests/scheduler-results.json", "tests/linear-trace-results.json", "tests/group-spec-results.json", "tests/clear-command-results.json", "tests/clear-row-audit.json"]
+      "specifications": ["specifications/execution-scheduler.md", "specifications/linear-replay.md", "specifications/group-selection.md", "specifications/clear-commands.md", "specifications/end-command.md"],
+      "probes": ["tests/scheduler-results.json", "tests/linear-trace-results.json", "tests/group-spec-results.json", "tests/clear-command-results.json", "tests/clear-row-audit.json", "tests/end-command-results.json", "tests/end-row-audit.json"]
     },
     {
       "family": "Stage, backgrounds, and scene effects",
