@@ -89,3 +89,10 @@ Intro cards and scene headings now have command-level contracts for `SetIntro`, 
 Transitions and video now have a command-family spec for `SetFilm`, `SetTrans`, `SetWordTrans`, and `PlayVideo`, with source-backed editor fields, scheduler effects, event flow, and proposed portable intents. The audit loaded all 3,356 configs and found the editor style enum stops at 4 while story/runtime paths use 5–7; it also found a seven-value blank `PlayVideo` editor default against eight-field runtime/parser behavior. Selected methods pass mocked-service probes, and the installed transition prefab hierarchy is recorded. Rendered transition frames, AVPro playback, viewport comparisons, editor preview behavior for all four commands, and source/build equivalence remain unverified. See `research/specifications/transitions-and-video.md`.
 
 `SetCameraAperture` now has its own spec and deterministic audit/probe. The source shows two independent controls: a boolean command immediately scales the inner frame subtree, while the `SetTrans` event fades the parent CanvasGroup using the original story duration. The 3,356-config scan found 180 rows split evenly between true and false. The installed talk-prefab hierarchy and its two sprite assets are recorded with the bundle hash; actual compositing and aspect-ratio behavior remain unverified. See `research/specifications/camera-aperture.md`.
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetGoOn` now has a command contract and a reusable non-executing Lua row scanner. The pinned method advances only a current `Wait` dialogue page, then returns `-1` in every path. The editor declares no fields or preview, and serializes a bare command row. The scanner parsed all 3,356 pinned config files and found 72,929 `SetGoOn` rows, all without `param`; the seven existing dialogue progression probes include Wait and non-Wait cases. Engine callback timing, invalid page states, gamepad focus behavior and installed-build equivalence remain open. See `research/specifications/set-go-on.md` and `research/tests/set-go-on-row-audit.json`.
+
+</details>

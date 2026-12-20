@@ -22,8 +22,8 @@
     {
       "family": "Dialogue and talk presentation",
       "commands": ["SetCameraAperture", "SetGoOn", "SetMainRoleTalk", "SetTalk", "SetTalkShake"],
-      "specifications": ["specifications/dialogue-text.md", "specifications/dialogue-page-progression.md", "specifications/talk-presentation-modes.md", "specifications/execution-scheduler.md", "specifications/camera-aperture.md"],
-      "probes": ["tests/dialogue-fallback-results.json", "tests/dialogue-pages-results.json", "tests/dialogue-progression-results.json", "tests/linear-trace-results.json", "tests/camera-aperture-schema-audit.json", "tests/camera-aperture-command-results.json"]
+      "specifications": ["specifications/dialogue-text.md", "specifications/dialogue-page-progression.md", "specifications/set-go-on.md", "specifications/talk-presentation-modes.md", "specifications/execution-scheduler.md", "specifications/camera-aperture.md"],
+      "probes": ["tests/dialogue-fallback-results.json", "tests/dialogue-pages-results.json", "tests/dialogue-progression-results.json", "tests/set-go-on-row-audit.json", "tests/linear-trace-results.json", "tests/camera-aperture-schema-audit.json", "tests/camera-aperture-command-results.json"]
     },
     {
       "family": "Choice systems",

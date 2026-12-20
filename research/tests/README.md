@@ -29,6 +29,12 @@
 - Choice target indexing: [corpus and edge-case comparison](choice-target-results.json), [specification and reproducible tool](../specifications/choice-target-indexing.md). This covers four static target maps and the first `End` under a fresh panel; it does not execute branches.
 
 - Dialogue page segmentation and continuation: [segmentation comparisons](dialogue-pages-results.json), [source progression probes](dialogue-progression-results.json), and [scope](../specifications/dialogue-page-progression.md).
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- `SetGoOn` command-row audit: [set-go-on-row-audit.json](set-go-on-row-audit.json) scans the pinned 3,356-file config corpus without executing Lua; the [command contract](../specifications/set-go-on.md) documents its zero-field editor form and Wait-page progression. The existing dialogue progression probe includes Wait and non-Wait cases. This does not validate engine callbacks, installed-build equivalence or visuals.
+
+</details>
 
 - Structural story edits: [fixture and synthetic results](structural-story-edit-results.json) and [byte/comment rules](../specifications/story-document.md).
 

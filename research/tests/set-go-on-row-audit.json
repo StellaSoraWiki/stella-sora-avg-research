@@ -1,0 +1,24 @@
+{
+  "command": "SetGoOn",
+  "failures": [],
+  "file_count": 3356,
+  "file_manifest_sha256": "b714209c4ec38b118990f19b851df6d871150f986042e6353c765f59702571dd",
+  "input_mode": "pinned_config_corpus",
+  "keyed_field_ordinal_counts": {},
+  "keyed_param_rows": 0,
+  "limits": [
+    "This is a non-executing syntax scan, not proof of runtime behavior.",
+    "Only UTF-8 files that StoryDocument can parse as a single returned literal table are analyzed.",
+    "Command-name strings with escapes or computed expressions are left unmatched.",
+    "Parameter positions are syntactic field ordinals; keyed fields are reported separately and are not evaluated."
+  ],
+  "max_slots": 64,
+  "missing_param_table_rows": 72929,
+  "non_table_param_rows": 0,
+  "omitted_fields_over_max_slots": 0,
+  "parameter_field_types_by_position": {},
+  "parsed_file_count": 3356,
+  "repository_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "rows": 72929,
+  "schema": "story-command-row-audit-v1"
+}

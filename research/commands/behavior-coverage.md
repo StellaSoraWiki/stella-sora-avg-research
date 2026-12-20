@@ -72,9 +72,9 @@ Selected family probes: [character-position-results](../tests/character-position
 
 ### Dialogue and talk presentation
 
-Related research: [dialogue-text](../specifications/dialogue-text.md), [dialogue-page-progression](../specifications/dialogue-page-progression.md), [talk-presentation-modes](../specifications/talk-presentation-modes.md), [execution-scheduler](../specifications/execution-scheduler.md), [camera-aperture](../specifications/camera-aperture.md).
+Related research: [dialogue-text](../specifications/dialogue-text.md), [dialogue-page-progression](../specifications/dialogue-page-progression.md), [set-go-on](../specifications/set-go-on.md), [talk-presentation-modes](../specifications/talk-presentation-modes.md), [execution-scheduler](../specifications/execution-scheduler.md), [camera-aperture](../specifications/camera-aperture.md).
 
-Selected family probes: [dialogue-fallback-results](../tests/dialogue-fallback-results.json), [dialogue-pages-results](../tests/dialogue-pages-results.json), [dialogue-progression-results](../tests/dialogue-progression-results.json), [linear-trace-results](../tests/linear-trace-results.json), [camera-aperture-schema-audit](../tests/camera-aperture-schema-audit.json), [camera-aperture-command-results](../tests/camera-aperture-command-results.json).
+Selected family probes: [dialogue-fallback-results](../tests/dialogue-fallback-results.json), [dialogue-pages-results](../tests/dialogue-pages-results.json), [dialogue-progression-results](../tests/dialogue-progression-results.json), [set-go-on-row-audit](../tests/set-go-on-row-audit.json), [linear-trace-results](../tests/linear-trace-results.json), [camera-aperture-schema-audit](../tests/camera-aperture-schema-audit.json), [camera-aperture-command-results](../tests/camera-aperture-command-results.json).
 
 | Command | Pinned runtime path | Story rows | Fleeting rows | Editor form matches | Full command contract |
 |---|---|---:|---:|---:|---|

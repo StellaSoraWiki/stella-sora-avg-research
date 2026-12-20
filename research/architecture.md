@@ -57,6 +57,13 @@ The runtime owns the cursor, pending jumps, command dispatch order, story variab
 
 State families already represented in the research include background and stage layers, portrait actors, Live2D actors, dialogue and page gates, transition state, separate camera-aperture geometry and opacity, audio requests, choices, and menu/phone modes. Keep these as domain concepts even if a renderer combines or rearranges them. Exact source semantics remain command-specific. See the [scheduler](specifications/execution-scheduler.md), [dialogue progression](specifications/dialogue-page-progression.md), [camera aperture](specifications/camera-aperture.md), [choices](specifications/ordinary-choices.md), [background controls](specifications/background-controls.md), and [Live2D](specifications/character-live2d.md) specifications.
 
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+The [`SetGoOn` page gate](specifications/set-go-on.md) has a command-specific contract.
+
+</details>
+
 Use injected services for clock scheduling, input, resource metadata, asset resolution, localization, audio playback, and game context. Services report results to the runtime as events. Resource metadata can provide animation durations without requiring the runtime to create a Unity or Roblox view. The current replay harness demonstrates an integer-microsecond clock and timestamped host requests, with stated simulation limits in [linear replay](specifications/linear-replay.md).
 
 ### 4. Presentation adapters and view models

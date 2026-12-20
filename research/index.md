@@ -23,6 +23,12 @@
 - [Specification: choice target preprocessing](specifications/choice-target-indexing.md)
 - [Specification: dialogue text selection and segmentation](specifications/dialogue-text.md)
 - [Specification: dialogue pages and continuation](specifications/dialogue-page-progression.md)
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- [Specification: SetGoOn command and page continuation](specifications/set-go-on.md)
+
+</details>
 - [Specification: dialogue presentation modes](specifications/talk-presentation-modes.md)
 - [Specification: audio commands and voice waits](specifications/audio-commands.md)
 - [Specification: story document and editing compatibility](specifications/story-document.md)

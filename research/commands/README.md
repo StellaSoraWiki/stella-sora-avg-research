@@ -56,3 +56,10 @@ Phone presentation and reply choices have field-level specifications in [`phone-
 `SetFilm`, `SetTrans`, `SetWordTrans`, and `PlayVideo` are specified in [`transitions-and-video.md`](../specifications/transitions-and-video.md). The deterministic [`transition-schema-audit.json`](../tests/transition-schema-audit.json) records declaration/editor/runtime field differences and story counts across the same 3,356 configs; [`transition-command-results.json`](../tests/transition-command-results.json) probes selected source methods with mocked presentation services. It finds runtime styles 2–7 despite the editor enum ending at 4, and a seven-field `PlayVideo` blank default despite eight-field parsing/runtime. The prefab hierarchy is an installed-build structure export, not a screenshot or source/build equivalence claim.
 
 `SetCameraAperture` is specified separately in [`camera-aperture.md`](../specifications/camera-aperture.md) because it changes geometry in the Talk controller while `SetTrans` drives the parent alpha through an event. Its editor form and runtime use one boolean despite no base `AvgCmdDefine` entry; the corpus scan found 180 rows, split evenly between true and false. The source probes show that built-in transition styles can send a fixed animator duration and the original requested duration to separate consumers.
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`SetGoOn` has a zero-field story/editor contract and a Wait-page-only runtime effect in [`set-go-on.md`](../specifications/set-go-on.md). The reusable [`audit_story_command_rows.py`](../../tools/audit_story_command_rows.py) scanner parses literal story tables without executing Lua. It accepts `--story PATH` repeatedly for caller-provided files or checks the pinned locale/config corpus when no explicit story is supplied. Its generated SetGoOn report found 72,929 plain literal rows across 3,356 parsed files, all without a `param` field. Unsupported Lua forms and computed command names are reported as scan limitations, not interpreted.
+
+</details>
