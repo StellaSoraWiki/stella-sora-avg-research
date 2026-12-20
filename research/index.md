@@ -12,6 +12,7 @@
 - [Specification: background controls and scene state](specifications/background-controls.md)
 - [Specification: stage layout and controls](specifications/stage-layout.md)
 - [Specification: main player command scheduling](specifications/execution-scheduler.md)
+- [Specification: deterministic linear replay](specifications/linear-replay.md)
 - [Specification: ordinary story choices](specifications/ordinary-choices.md)
 - [Specification: choice target preprocessing](specifications/choice-target-indexing.md)
 - [Specification: dialogue text selection and segmentation](specifications/dialogue-text.md)

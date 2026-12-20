@@ -43,7 +43,7 @@ def trace(story, avg, clips, start, hold, overrides, width):
             end = text.index('\nend',begin)+4
             lua.execute(text[begin:end])
     g.presets = lua.execute(read(avg/'AvgPreset.lua'))
-    characters=lua.execute(read(story.parent.parent/'Preset/AvgCharacter.lua'))
+    characters = lua.execute(read(avg/'_en/Preset/AvgCharacter.lua'))
     g.characterPreset=lua.table_from({c.id:c for c in characters.values()})
     g.Settings = lua.table_from(dict(DESIGN_SCREEN_RESOLUTION_WIDTH=2160,
         DESIGN_SCREEN_RESOLUTION_HEIGHT=1080,CURRENT_CANVAS_FULL_RECT_WIDTH=width))

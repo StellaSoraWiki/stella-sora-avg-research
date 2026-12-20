@@ -1,0 +1,96 @@
+{
+  "checks": [
+    "identical replay on two runs for each fixture",
+    "authored fixture advances with both two-second and zero-second external holds",
+    "prior-row face fade still active at requested boundary",
+    "page suspension resumes via intervening Wait and CtrlChar",
+    "head-frame waits use clip lengths",
+    "background request overlaps the preset transition",
+    "635 commands and 148 checkpoints before replay terminates"
+  ],
+  "clock": "integer microseconds; deadlines before next row on ties; speed 1",
+  "lua": "Lua 5.5",
+  "profile": {
+    "canvasWidth": 2160,
+    "externalHoldSeconds": 2,
+    "overrides": {},
+    "start": 357,
+    "zeroUs": 214183333
+  },
+  "referenceRows": {
+    "26": {
+      "cmd": "SetCharHead",
+      "relativeUs": -197683333,
+      "wait": 666667
+    },
+    "31": {
+      "cmd": "SetCharHead",
+      "relativeUs": -192516666,
+      "wait": 333333
+    },
+    "356": {
+      "cmd": "CtrlChar",
+      "relativeUs": 0
+    },
+    "357": {
+      "cmd": "SetTalk",
+      "relativeUs": 0,
+      "wait": 2000000
+    },
+    "381": {
+      "cmd": "SetTalk",
+      "relativeUs": 8200000,
+      "wait": 2000000
+    },
+    "382": {
+      "cmd": "Wait",
+      "relativeUs": 10200000,
+      "wait": 500000
+    },
+    "383": {
+      "cmd": "CtrlChar",
+      "relativeUs": 10700000
+    },
+    "384": {
+      "cmd": "SetGoOn",
+      "relativeUs": 10700000,
+      "wait": 2000000
+    },
+    "523": {
+      "cmd": "CtrlBg",
+      "relativeUs": 27503667
+    },
+    "524": {
+      "cmd": "SetTrans",
+      "relativeUs": 27503667,
+      "wait": 700000
+    },
+    "628": {
+      "cmd": "SetCharHead",
+      "relativeUs": 95443667,
+      "wait": 666667
+    },
+    "635": {
+      "cmd": "End",
+      "relativeUs": 101110334
+    }
+  },
+  "sources": {
+    "AvgCharacter.lua": "58b9439bf2486afacfc772f75c0b9cbb7fb9e94db76fd99d30ff7fc0c4f6eb2f",
+    "AvgPanel.lua": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "AvgPreset.lua": "f9d3f8615c0d90ac88d18d23af83fd3672d47fc06de35930b8b749aed92fea85",
+    "Avg_1_BgCtrl.lua": "8dfc006d738817f806f9bbc3277db12cfae891a91dc874edbed2032064adde94",
+    "Avg_2_CharCtrl.lua": "5def56cced77b35bfbb102be26d6f28eb4fd0d33a913b709ffc5c4a4f2b02d81",
+    "Avg_3_TransitionCtrl.lua": "9102f19edfd3aee00fe56c4a83b1c8d62549d1be29a16fbaa87e60df8592112b",
+    "CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+    "avg-clip-times.json": "baabb99f26ce7b8eba0f287d66c140b63738bd70645c4e3f40325ffbe6b9634c",
+    "scene_trace.lua": "6620920b27319992591c7b6531afa13cca3d2e81855595d694322dc5e96e3b82"
+  },
+  "syntheticRelativeUs": [
+    -250000,
+    0,
+    2000000,
+    2125000,
+    2825000
+  ]
+}
