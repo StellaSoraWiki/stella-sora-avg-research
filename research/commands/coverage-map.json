@@ -27,15 +27,15 @@
     },
     {
       "family": "Choice systems",
-      "commands": ["GetEvidence", "SetChoiceBegin", "SetChoiceEnd", "SetChoiceJumpTo", "SetChoiceRollback", "SetChoiceRollover", "SetMajorChoice", "SetMajorChoiceEnd", "SetMajorChoiceJumpTo", "SetMajorChoiceRollover", "SetPersonalityChoice", "SetPersonalityChoiceEnd", "SetPersonalityChoiceJumpTo", "SetPersonalityChoiceRollover", "SetPhoneMsgChoiceBegin", "SetPhoneMsgChoiceEnd", "SetPhoneMsgChoiceJumpTo"],
+      "commands": ["GetEvidence", "SetChoiceBegin", "SetChoiceEnd", "SetChoiceJumpTo", "SetChoiceRollback", "SetChoiceRollover", "SetMajorChoice", "SetMajorChoiceEnd", "SetMajorChoiceJumpTo", "SetMajorChoiceRollover", "SetPersonalityChoice", "SetPersonalityChoiceEnd", "SetPersonalityChoiceJumpTo", "SetPersonalityChoiceRollover"],
       "specifications": ["specifications/ordinary-choices.md", "specifications/choice-target-indexing.md", "specifications/group-selection.md"],
       "probes": ["tests/choice-results.json", "tests/choice-target-results.json", "tests/group-spec-results.json"]
     },
     {
       "family": "Phone presentation",
-      "commands": ["SetPhone", "SetPhoneMsg", "SetPhoneThinking"],
-      "specifications": ["specifications/phone-presentation.md"],
-      "probes": ["tests/phone-command-results.json", "tests/phone-schema-audit.json"]
+      "commands": ["SetPhone", "SetPhoneMsg", "SetPhoneThinking", "SetPhoneMsgChoiceBegin", "SetPhoneMsgChoiceJumpTo", "SetPhoneMsgChoiceEnd"],
+      "specifications": ["specifications/phone-presentation.md", "specifications/phone-choices.md"],
+      "probes": ["tests/phone-command-results.json", "tests/phone-schema-audit.json", "tests/choice-target-results.json"]
     },
     {
       "family": "Audio requests",

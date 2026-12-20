@@ -93,9 +93,9 @@ The editor needs the three command forms plus multilingual `SetPhoneMsg` fields.
 
 ## Verification
 
-`tools/audit_phone_schema.py` evaluates the trusted pinned definitions and 3,356 localized config files and compares runtime/editor parameter indices. Its output is [`phone-schema-audit.json`](../tests/phone-schema-audit.json). It reports 864 `SetPhone` rows, 62,190 `SetPhoneMsg` rows, and ten `SetPhoneThinking` rows with no config load failures. Counts include locale variants.
+`tools/audit_phone_schema.py` evaluates the trusted pinned definitions and 3,356 localized config files and compares runtime/editor parameter indices for all six phone commands. Its output is [`phone-schema-audit.json`](../tests/phone-schema-audit.json). It reports 864 `SetPhone` rows, 62,190 `SetPhoneMsg` rows, ten `SetPhoneThinking` rows, and the phone choice row counts described in [phone-choices.md](phone-choices.md), with no config load failures. Counts include locale variants.
 
-`tools/check_phone_commands.py` executes the original three phone methods with stubbed timers, UI operations, locale, image metadata, Wwise and events. [`phone-command-results.json`](../tests/phone-command-results.json) checks movement returns, history clearing, recorded mode, incoming and image messages, process-key deduplication, and thinking continuation. The checks do not run the full phone controller, voice callback flow, choice playback, real asset sizing, animation curves, Unity prefab, device layout, or original game build.
+`tools/check_phone_commands.py` executes selected original phone methods with stubbed timers, UI operations, locale, image metadata, Wwise and events. [`phone-command-results.json`](../tests/phone-command-results.json) checks movement returns, history clearing, recorded mode, incoming and image messages, process-key deduplication, and thinking continuation; it also includes selected phone choice checks described in [phone-choices.md](phone-choices.md). The checks do not run the full phone controller, voice callback flow, choice playback, real asset sizing, animation curves, Unity prefab, device layout, or original game build.
 
 Reproduce from the research root with:
 

@@ -1,7 +1,7 @@
 # Verification plan
 
 - Command coverage registry: regenerate `research/commands/behavior-coverage.md` from `implementation-index.json` and `coverage-map.json`, then run `python3 tools/build_command_coverage.py --check` to require exactly one family per catalogued command and valid local research links. Family probes listed in the report remain explicitly partial.
-- Phone schema and behavior: [`phone-schema-audit.json`](phone-schema-audit.json) scans the trusted pinned command definitions and story configs for three phone command shapes; [`phone-command-results.json`](phone-command-results.json) probes selected original Lua method behavior with stubs. Scope and remaining gaps are in [phone-presentation.md](../specifications/phone-presentation.md).
+- Phone schema and behavior: [`phone-schema-audit.json`](phone-schema-audit.json) scans six phone command shapes plus choice payload prefixes across trusted pinned definitions and story configs; [`phone-command-results.json`](phone-command-results.json) probes selected original Lua methods with stubs. Specs: [phone-presentation.md](../specifications/phone-presentation.md) and [phone-choices.md](../specifications/phone-choices.md).
 
 - Architecture boundary: [source observations and proposed domain/presentation split](../architecture.md). This design note cites source locators; it is not an executable implementation or conformance result.
 

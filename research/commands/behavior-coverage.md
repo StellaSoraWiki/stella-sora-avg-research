@@ -106,21 +106,21 @@ Selected family probes: [choice-results](../tests/choice-results.json), [choice-
 | `SetPersonalityChoiceEnd` | [Avg_7_PersonalityChoiceCtrl:SetPersonalityChoiceEnd](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua#L349) | 140 | 0 | 1 | Open |
 | `SetPersonalityChoiceJumpTo` | [Avg_7_PersonalityChoiceCtrl:SetPersonalityChoiceJumpTo](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua#L336) | 420 | 0 | 1 | Open |
 | `SetPersonalityChoiceRollover` | [Avg_7_PersonalityChoiceCtrl:SetPersonalityChoiceRollover](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_7_PersonalityChoiceCtrl.lua#L344) | 405 | 0 | 1 | Open |
-| `SetPhoneMsgChoiceBegin` | [Avg_5_PhoneCtrl:SetPhoneMsgChoiceBegin](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1223) | 1826 | 0 | 1 | Open |
-| `SetPhoneMsgChoiceEnd` | [Avg_5_PhoneCtrl:SetPhoneMsgChoiceEnd](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1317) | 1812 | 0 | 1 | Open |
-| `SetPhoneMsgChoiceJumpTo` | [Avg_5_PhoneCtrl:SetPhoneMsgChoiceJumpTo](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1291) | 3912 | 0 | 1 | Open |
 
 ### Phone presentation
 
-Related research: [phone-presentation](../specifications/phone-presentation.md).
+Related research: [phone-presentation](../specifications/phone-presentation.md), [phone-choices](../specifications/phone-choices.md).
 
-Selected family probes: [phone-command-results](../tests/phone-command-results.json), [phone-schema-audit](../tests/phone-schema-audit.json).
+Selected family probes: [phone-command-results](../tests/phone-command-results.json), [phone-schema-audit](../tests/phone-schema-audit.json), [choice-target-results](../tests/choice-target-results.json).
 
 | Command | Pinned runtime path | Story rows | Fleeting rows | Editor form matches | Full command contract |
 |---|---|---:|---:|---:|---|
 | `SetPhone` | [Avg_5_PhoneCtrl:SetPhone](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1017) | 864 | 0 | 2 | Open |
 | `SetPhoneMsg` | [Avg_5_PhoneCtrl:SetPhoneMsg](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1067) | 62190 | 0 | 2 | Open |
 | `SetPhoneThinking` | [Avg_5_PhoneCtrl:SetPhoneThinking](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1171) | 10 | 0 | 1 | Open |
+| `SetPhoneMsgChoiceBegin` | [Avg_5_PhoneCtrl:SetPhoneMsgChoiceBegin](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1223) | 1826 | 0 | 1 | Open |
+| `SetPhoneMsgChoiceJumpTo` | [Avg_5_PhoneCtrl:SetPhoneMsgChoiceJumpTo](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1291) | 3912 | 0 | 1 | Open |
+| `SetPhoneMsgChoiceEnd` | [Avg_5_PhoneCtrl:SetPhoneMsgChoiceEnd](https://github.com/MakoStar/ss-lua/blob/3992508e999f96ea1bde3585d6a1c232d03a3d15/Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua#L1317) | 1812 | 0 | 1 | Open |
 
 ### Audio requests
 

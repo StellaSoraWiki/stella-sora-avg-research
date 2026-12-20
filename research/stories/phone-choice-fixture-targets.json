@@ -1,0 +1,44 @@
+{
+  "schema": "avg-choice-targets-v1",
+  "story": "/tmp/ss-lua-research/Lua/Game/UI/Avg/_en/Config/PM15601.lua",
+  "story_sha256": "2927e5f2d26e7a25a96e8a7c9bf0778fe8c3a9832d0204831035bc07ee985c1c",
+  "panel_sha256": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+  "selection": {
+    "head": "",
+    "group": null
+  },
+  "lua_version": "Lua 5.5",
+  "first_end": 184,
+  "families": {
+    "ordinary": [],
+    "phone": [
+      {
+        "group": {
+          "type": "string",
+          "value": "1"
+        },
+        "begin": 156,
+        "end": 163,
+        "targets": [
+          {
+            "option": {
+              "type": "string",
+              "value": "1"
+            },
+            "ordinal": 157
+          },
+          {
+            "option": {
+              "type": "string",
+              "value": "2"
+            },
+            "ordinal": 160
+          }
+        ]
+      }
+    ],
+    "major": [],
+    "personality": []
+  },
+  "limits": "Trusted Lua evaluation; four static choice families only. Group filtering uses source Lua. No control-flow reachability, runtime history, UI or installed-build verification."
+}

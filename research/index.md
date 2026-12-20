@@ -2,6 +2,7 @@
 
 - [Scope and demo](stories/fleeting-glimmers.md)
 - [Commission reward selection, playback and fixture](stories/commission-dialogue.md)
+- [Phone reply-choice story target fixture](stories/phone-choice-fixture-targets.json)
 - [Sources](sources.md)
 - [Architecture and domain boundaries](architecture.md)
 - [Specification: group selection](specifications/group-selection.md)
@@ -15,6 +16,7 @@
 - [Specification: deterministic linear replay](specifications/linear-replay.md)
 - [Specification: ordinary story choices](specifications/ordinary-choices.md)
 - [Specification: phone messages and thinking mode](specifications/phone-presentation.md)
+- [Specification: phone reply choices](specifications/phone-choices.md)
 - [Specification: choice target preprocessing](specifications/choice-target-indexing.md)
 - [Specification: dialogue text selection and segmentation](specifications/dialogue-text.md)
 - [Specification: dialogue pages and continuation](specifications/dialogue-page-progression.md)

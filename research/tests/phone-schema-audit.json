@@ -1,8 +1,47 @@
 {
+  "choice_begin_shapes": {
+    "female": {
+      "choice_count": {
+        "1": 234,
+        "2": 1105,
+        "3": 487
+      },
+      "choice_item_kinds": {
+        "text_or_other": 3905
+      },
+      "first_choice_kind": {
+        "text_or_other": 1826
+      }
+    },
+    "male": {
+      "choice_count": {
+        "1": 234,
+        "2": 1105,
+        "3": 487
+      },
+      "choice_item_kinds": {
+        "text_or_other": 3905
+      },
+      "first_choice_kind": {
+        "text_or_other": 1826
+      }
+    }
+  },
   "config_failures": [],
   "config_file_count": 3356,
   "config_glob": "_*/Config/*.lua",
   "definition_summary": {
+    "PhoneMsgType_ReplyEmoji_value": null,
+    "PhoneMsgType_enum_names": [
+      "InputingMsgLeft",
+      "InputingMsgRight",
+      "ReceiveImgMsg",
+      "ReceiveMsg",
+      "ReplyChoiceMgs",
+      "ReplyImgMsg",
+      "ReplyMsg",
+      "SystemMsg"
+    ],
     "SetPhone": {
       "PhoneAnim_option_count": 4,
       "allowed_story_heads": [
@@ -24,6 +63,36 @@
       ],
       "declared_parameter_count": 6
     },
+    "SetPhoneMsgChoiceBegin": {
+      "allowed_story_heads": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "declared_parameter_count": 4
+    },
+    "SetPhoneMsgChoiceEnd": {
+      "allowed_story_heads": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "declared_parameter_count": 1
+    },
+    "SetPhoneMsgChoiceJumpTo": {
+      "allowed_story_heads": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "declared_parameter_count": 2
+    },
     "SetPhoneThinking": {
       "allowed_story_heads": [
         1,
@@ -37,7 +106,8 @@
   "limits": [
     "Story files are executed as trusted Lua in Lupa with an empty explicit global environment. This is not a security sandbox.",
     "Counts include locale variants and repeated stories. They are not unique story counts.",
-    "Non-nil parameter counts do not preserve explicit trailing nils or source spelling."
+    "Non-nil parameter counts do not preserve explicit trailing nils or source spelling.",
+    "Dynamic parameter indices are inferred from simple numeric loops and constant offsets, not from a general Lua data-flow analysis."
   ],
   "lua_version": "Lua 5.5",
   "method_fields": {
@@ -48,6 +118,11 @@
         3
       ],
       "editor_serializer_parameter_indices": [
+        1,
+        2,
+        3
+      ],
+      "editor_visualized_parameter_indices": [
         1,
         2,
         3
@@ -81,6 +156,17 @@
         8,
         9
       ],
+      "editor_visualized_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
       "runtime_parameter_indices": [
         1,
         2,
@@ -93,6 +179,80 @@
         9
       ]
     },
+    "SetPhoneMsgChoiceBegin": {
+      "editor_parse_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "editor_serializer_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "editor_visualized_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "runtime_parameter_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "SetPhoneMsgChoiceEnd": {
+      "editor_parse_parameter_indices": [
+        1
+      ],
+      "editor_serializer_parameter_indices": [
+        1
+      ],
+      "editor_visualized_parameter_indices": [
+        1
+      ],
+      "runtime_parameter_indices": [
+        1
+      ]
+    },
+    "SetPhoneMsgChoiceJumpTo": {
+      "editor_parse_parameter_indices": [
+        1,
+        2
+      ],
+      "editor_serializer_parameter_indices": [
+        1,
+        2
+      ],
+      "editor_visualized_parameter_indices": [
+        1,
+        2
+      ],
+      "runtime_parameter_indices": [
+        1,
+        2
+      ]
+    },
     "SetPhoneThinking": {
       "editor_parse_parameter_indices": [
         1,
@@ -101,6 +261,12 @@
         4
       ],
       "editor_serializer_parameter_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "editor_visualized_parameter_indices": [
         1,
         2,
         3,
@@ -117,6 +283,7 @@
   },
   "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
   "source_sha256": {
+    "all_enum": "91b6fb57394d46678e33d46f45d4e9996497cfc0e1441d31e21ba683415b55bf",
     "definitions": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
     "editor": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46",
     "enum": "3d0e5b55429bcdeffee23a2fadf816a2bd6483b5f18d3e07e5d78b05de6b7396",
@@ -159,6 +326,47 @@
         "int:5": 210
       },
       "rows": 62190
+    },
+    "SetPhoneMsgChoiceBegin": {
+      "non_nil_parameter_rows": {
+        "1": 1826,
+        "2": 1826,
+        "3": 1826,
+        "4": 1826,
+        "5": 1826,
+        "6": 1826,
+        "7": 1826,
+        "8": 1826
+      },
+      "param1_values": {
+        "str:1": 1614,
+        "str:2": 211,
+        "str:5": 1
+      },
+      "rows": 1826
+    },
+    "SetPhoneMsgChoiceEnd": {
+      "non_nil_parameter_rows": {
+        "1": 1812
+      },
+      "param1_values": {
+        "str:1": 1600,
+        "str:2": 211,
+        "str:5": 1
+      },
+      "rows": 1812
+    },
+    "SetPhoneMsgChoiceJumpTo": {
+      "non_nil_parameter_rows": {
+        "1": 3912,
+        "2": 3912
+      },
+      "param1_values": {
+        "str:1": 3435,
+        "str:2": 475,
+        "str:5": 2
+      },
+      "rows": 3912
     },
     "SetPhoneThinking": {
       "non_nil_parameter_rows": {

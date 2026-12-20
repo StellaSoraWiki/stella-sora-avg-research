@@ -40,6 +40,14 @@ def main():
         AvgLogType={PhoneMsg=7, Voiceover=8}
       }
       EventId = {AvgMarkLog='markLog'}
+      PanelId={AvgST=1}
+      choice_selection_top=10
+      choice_selection_bottom=20
+      choice_selection_input=30
+      choice_head_offset=40
+      choice_img_diff=5
+      choice_selection_space=7
+      function IsStartsWith(text, prefix) return string.sub(text, 1, #prefix) == prefix end
       events = {}
       sounds = {}
       function EventManager_Hit(id, data) table.insert(events, {id=id, data=data}) end
@@ -67,21 +75,26 @@ def main():
         function c:SelectUI() self.selected=true end
         function c:_CalcGridHeight(_) return 88 end
         function c:_CalcMsgGridHeight(_) return 42 end
+        function c:_CalcChoiceHeight(text) return #text * 10 end
         function c:_RefreshLoopSV() self.refreshed=(self.refreshed or 0)+1 end
         function c:AddTimer(_, interval, callback)
           self.timer={interval=interval, callback=callback}
           return self.timer
         end
         function c:GetPngSprite(_) return {rect={width=320, height=180}} end
+        function c:GetPanelId() return PanelId.AvgST end
+        function c._panel:SetPhoneMsgChoiceEnd(group) c.endedChoice=group end
         return c
       end
       CONST_WIDTH=320
       NovaAPI={DOText_RubyTMP=function(_, text, duration)
         textAnimation={text=text, duration=duration}
         return {SetUpdate=function(self, value) self.update=value; return self end}
-      end}
+      end, SetScreenSleepTimeout=function(value) sleepTimeout=value end}
     """)
     for name in ("SetPhone", "SetPhoneMsg", "SetPhoneThinking"):
+        lua.execute(method(source, name))
+    for name in ("SetPhoneMsgChoiceBegin", "SetPhoneMsgChoiceJumpTo", "SetPhoneMsgChoiceEnd"):
         lua.execute(method(source, name))
 
     results = lua.execute("""
@@ -152,6 +165,47 @@ def main():
       Avg_5_PhoneCtrl.SetPhoneThinking(c, {'pose-b','002','none','thinking text','male text'})
       assertEqual(textAnimation.text, 'male text', 'optional male thinking text')
 
+      c=make_controller()
+      c._panel.bIsPlayerMale=true
+      local choiceResult=Avg_5_PhoneCtrl.SetPhoneMsgChoiceBegin(c,
+        {'group-1','female A','female B','','male A','','male C',''}, false, 7)
+      assertEqual(choiceResult, -1, 'choice waits for player')
+      assertEqual(c.tbMsgData.contact[1].type, 2, 'choice row type')
+      assertEqual(c.tbMsgData.contact[1].msgData.groupID, 'group-1', 'choice group')
+      assertEqual(c.tbMsgData.contact[1].msgData.msgType, 1, 'text choice type')
+      assertEqual(c.tbMsgData.contact[1].msgData.sAvgCharId, 'main', 'default choice speaker')
+      assertEqual(c.tbMsgData.contact[1].msgData.choices[1], 'male A', 'male choice variant')
+      assertEqual(c.tbMsgData.contact[1].msgData.choices[2], 'female B', 'empty male variant falls back')
+      assertEqual(c.tbMsgData.contact[1].msgData.choices[3], 'male C', 'third male choice variant')
+      assertEqual(c.tbGridHeight.contact[1], 10+20+30+40+(60+5)+(80+5)+(60+5)+14, 'text choice height')
+      local choiceRefresh=c.refreshed
+      Avg_5_PhoneCtrl.SetPhoneMsgChoiceBegin(c, {'group-1','ignored'}, false, 7)
+      assertEqual(#c.tbMsgData.contact, 1, 'duplicate process does not append choice')
+      assertEqual(c.refreshed, choiceRefresh+1, 'duplicate choice refreshes history')
+
+      c=make_controller()
+      Avg_5_PhoneCtrl.SetPhoneMsgChoiceBegin(c, {'group-2','pic_sample','',''}, false)
+      assertEqual(c.tbMsgData.contact[1].msgData.msgType, 4, 'picture choice type')
+      assertEqual(c.tbGridHeight.contact[1], 461, 'image choice fixed height')
+
+      c=make_controller()
+      Avg_5_PhoneCtrl.SetPhoneMsgChoiceBegin(c, {'group-3','emoji_flower_a','',''}, false)
+      assertEqual(c.tbMsgData.contact[1].msgData.msgType, nil, 'emoji type is absent from source enum')
+
+      c=make_controller()
+      Avg_5_PhoneCtrl.SetPhoneMsgChoiceBegin(c, {'group-4','choice','','','','','','avg3_100'}, false)
+      assertEqual(c.tbMsgData.contact[1].msgData.sAvgCharId, 'avg3_100', 'explicit choice speaker')
+
+      c=make_controller()
+      c.tbChoiceDecision.contact={{groupID='1', choiceIndex='2'}}
+      assertEqual(Avg_5_PhoneCtrl.SetPhoneMsgChoiceJumpTo(c, {'1','2'}), 0, 'same recorded branch')
+      assertEqual(Avg_5_PhoneCtrl.SetPhoneMsgChoiceJumpTo(c, {'1','1'}), 0, 'different recorded branch')
+      assertEqual(c.endedChoice, 1, 'different recorded branch closes choice')
+      c=make_controller()
+      c.tbChoiceDecision.contact={{groupID='1', choiceIndex='2'}}
+      assertEqual(Avg_5_PhoneCtrl.SetPhoneMsgChoiceJumpTo(c, {'2','1'}), -1, 'unrecorded branch remains pending')
+      assertEqual(Avg_5_PhoneCtrl.SetPhoneMsgChoiceEnd(c, {'group-1'}), 0, 'choice end returns without waiting')
+
       return {
         cases={'SetPhone modes 0–4 and continuation durations', 'history clearing and contact selection',
           'incoming text message and message log', 'recorded message continuation',
@@ -161,6 +215,14 @@ def main():
     """)
     result = {key: value for key, value in results.items() if key != "cases"}
     result["cases"] = [results["cases"][i] for i in range(1, len(results["cases"]) + 1)]
+    result["cases"] += [
+        "phone choice construction, gender fallback, and text height",
+        "choice process-key deduplication",
+        "picture choice type and fixed height",
+        "emoji choice lookup against absent enum member",
+        "explicit choice speaker selection",
+        "recorded choice path, end marker, and pending branch",
+    ]
     result["source"] = {
         "commit": source_commit,
         "path": "Lua/Game/UI/Avg/Avg_5_PhoneCtrl.lua",

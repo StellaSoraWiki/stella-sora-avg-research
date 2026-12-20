@@ -6,7 +6,13 @@
     "recorded message continuation",
     "process-key duplicate suppression",
     "image message sizing",
-    "thinking text reveal and optional male field"
+    "thinking text reveal and optional male field",
+    "phone choice construction, gender fallback, and text height",
+    "choice process-key deduplication",
+    "picture choice type and fixed height",
+    "emoji choice lookup against absent enum member",
+    "explicit choice speaker selection",
+    "recorded choice path, end marker, and pending branch"
   ],
   "caveat": "Mocked UI, timers, Wwise, locale, assets, and story input",
   "source": {
