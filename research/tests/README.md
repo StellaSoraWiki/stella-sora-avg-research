@@ -1,5 +1,7 @@
 # Verification plan
 
+- Architecture boundary: [source observations and proposed domain/presentation split](../architecture.md). This design note cites source locators; it is not an executable implementation or conformance result.
+
 - Catalog coverage: reconcile source definitions, handlers, prefab entries and all observed corpus commands; flag unresolved differences.
 - Story compatibility: parse and export without losing Lua values, order, nil positions or unknown fields; compare parsed structures and test real game loading where practical.
 - Experimental source edits: [fixture and parser-survey results](story-document-results.json), with explicit limitations in the [document specification](../specifications/story-document.md). This is not complete Lua round-trip or installed-game validation.

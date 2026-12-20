@@ -30,4 +30,4 @@
 - [Evidence log](evidence/claims.jsonl)
 - [Questions and decisions](open-questions.md)
 
-Current priority: extract the actual command schema and handler semantics; map the demo slice and prior-state dependencies; inspect player and editor prefabs and establish reference imagery. This is a scaffold, not a completed catalog.
+Current priority: finish the per-command behavior and editor-field specification for the 72-name catalog, then extend reusable replay coverage to branch and multi-character fixtures. Reference game captures remain necessary for visual validation.
