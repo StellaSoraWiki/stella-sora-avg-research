@@ -67,6 +67,13 @@ Phone presentation and reply choices have field-level specifications in [`phone-
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+`Clear` and `ClearStage` now have a source-pinned scene cleanup contract in [`clear-commands.md`](../specifications/clear-commands.md). `Clear` exposes a declaration/editor/runtime field-order conflict, and the final Fleeting slice has a zero-duration row that clears both characters and talk. The original Lua panel and editor methods run under stubs; event listener animation, audio playback, host editor reachability, and game pixels remain open.
+
+</details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 `SetGoOn` has a zero-field story/editor contract and a Wait-page-only runtime effect in [`set-go-on.md`](../specifications/set-go-on.md). The reusable [`audit_story_command_rows.py`](../../tools/audit_story_command_rows.py) scanner parses literal story tables without executing Lua. It accepts `--story PATH` repeatedly for caller-provided files or checks the pinned locale/config corpus when no explicit story is supplied. Its generated SetGoOn report found 72,929 plain literal rows across 3,356 parsed files, all without a `param` field. Unsupported Lua forms and computed command names are reported as scan limitations, not interpreted.
 
 </details>

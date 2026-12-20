@@ -117,3 +117,10 @@ Transitions and video now have a command-family spec for `SetFilm`, `SetTrans`, 
 `SetTalk` now has a command contract, deterministic source probe, and 3,356-file row audit. The base declares six positions while the editor/runtime use nine; 1,058 corpus rows omit positions 8 and 9. The probe checks editor mapping, the mode-sensitive auto marker, and the source clear-page condition. Existing routing, text, page, and progression checks remain separate; clear-page dropdown mapping and game/editor screenshots still need host validation. See `research/specifications/set-talk.md`.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`Clear` and `ClearStage` now have a source-backed contract and reusable probes. The pinned source shows a base-declaration versus editor/runtime position conflict for `Clear` parameters 3 and 4. A non-executing audit found 10,227 rows across 3,356 configs, and the Fleeting slice's row 494 exercises both clear flags with zero duration. Unity listeners, audio playback, editor reachability, and visual comparison remain open. See `research/specifications/clear-commands.md`.
+
+</details>

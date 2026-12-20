@@ -39,6 +39,13 @@
 <details>
 <summary>Clanker comment using OpenAI</summary>
 
+- `Clear` and `ClearStage`: [`clear-row-audit.json`](clear-row-audit.json) scans pinned literal story rows; [`clear-command-results.json`](clear-command-results.json) probes original panel/editor methods with Lua 5.5 stubs and includes the Fleeting Glimmers row. The [command contract](../specifications/clear-commands.md) records the declaration/editor/runtime boolean order conflict and unexecuted listener, tween, audio, host editor and pixel limits.
+
+</details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
 - `SetMainRoleTalk` corpus audit: [set-main-role-talk-row-audit.json](set-main-role-talk-row-audit.json) records raw literal frequencies for positions 1–9 across 3,356 pinned configs. [main-role-talk-command-results.json](main-role-talk-command-results.json) runs seven selected original Lua runtime/editor cases with mocked services. Scope and remaining mismatches are in the [command specification](../specifications/set-main-role-talk.md); neither artifact validates Unity output or installed-build equivalence.
 
 </details>

@@ -124,3 +124,10 @@ These gaps are tracked in [open questions](open-questions.md). No source or inst
 `SetTalk` demonstrates why raw source rows and runtime meaning need separate layers: a six-field declaration coexists with nine editor/runtime positions, four locale text fields, mode-dependent page paths, voice requests, and source labels that may conflict with runtime behavior. A portable runtime can resolve text and page events without owning a widget tree; presenter adapters map the 12 logical modes to local layouts. The [command contract](specifications/set-talk.md) records source facts and gaps.
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+`Clear` shows why a portable command needs both the original row and a versioned semantic mapping: the base declaration labels positions 3/4 as clear-talk/wait, while the editor and player use wait/clear-talk. Its clear events reach portrait, Live2D, and talk presenters; only the character-clear duration can suspend the story scheduler. `ClearStage` combines scene, transition, phone, character, talk, and audio reset requests but returns immediately. See the [Clear command contract](specifications/clear-commands.md).
+
+</details>

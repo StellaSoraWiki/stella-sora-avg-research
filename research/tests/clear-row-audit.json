@@ -1,0 +1,99 @@
+{
+  "command": "Clear",
+  "failures": [],
+  "file_count": 3356,
+  "file_manifest_sha256": "b714209c4ec38b118990f19b851df6d871150f986042e6353c765f59702571dd",
+  "input_mode": "pinned_config_corpus",
+  "keyed_field_ordinal_counts": {},
+  "keyed_param_rows": 0,
+  "limits": [
+    "This is a non-executing syntax scan, not proof of runtime behavior.",
+    "Only UTF-8 files that StoryDocument can parse as a single returned literal table are analyzed.",
+    "Command-name strings with escapes or computed expressions are left unmatched.",
+    "Parameter positions are syntactic field ordinals; keyed fields are reported separately and are not evaluated.",
+    "Selected values are raw Lua literal tokens, not decoded strings or evaluated expressions; values beyond the distinct-value cap are counted as omitted occurrences."
+  ],
+  "literal_value_frequencies": {
+    "1": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "false": 3476,
+        "true": 6751
+      },
+      "retained_distinct_value_count": 2
+    },
+    "2": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "0": 3476,
+        "0.0": 2531,
+        "0.001": 5,
+        "0.05": 5,
+        "0.1": 552,
+        "0.2": 80,
+        "0.25": 5,
+        "0.3": 366,
+        "0.35": 20,
+        "0.4": 1525,
+        "0.45": 245,
+        "0.5": 1002,
+        "0.55": 10,
+        "0.6": 119,
+        "0.65": 5,
+        "0.7": 55,
+        "0.75": 10,
+        "0.8": 10,
+        "1": 115,
+        "1.0": 91
+      },
+      "retained_distinct_value_count": 20
+    },
+    "3": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "false": 7169,
+        "true": 3058
+      },
+      "retained_distinct_value_count": 2
+    },
+    "4": {
+      "missing_position_count": 0,
+      "non_literal_count": 0,
+      "omitted_value_occurrence_count": 0,
+      "raw_literal_counts": {
+        "false": 652,
+        "true": 9575
+      },
+      "retained_distinct_value_count": 2
+    }
+  },
+  "max_distinct_values": 20,
+  "max_slots": 64,
+  "missing_param_table_rows": 0,
+  "non_table_param_rows": 0,
+  "omitted_fields_over_max_slots": 0,
+  "parameter_field_types_by_position": {
+    "1": {
+      "boolean": 10227
+    },
+    "2": {
+      "number": 10227
+    },
+    "3": {
+      "boolean": 10227
+    },
+    "4": {
+      "boolean": 10227
+    }
+  },
+  "parsed_file_count": 3356,
+  "repository_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "rows": 10227,
+  "schema": "story-command-row-audit-v1"
+}

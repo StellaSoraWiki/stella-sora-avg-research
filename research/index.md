@@ -29,6 +29,13 @@
 - [Specification: SetGoOn command and page continuation](specifications/set-go-on.md)
 
 </details>
+
+<details>
+<summary>Clanker comment using OpenAI</summary>
+
+- [Specification: Clear and ClearStage command behavior](specifications/clear-commands.md)
+
+</details>
 <details>
 <summary>Clanker comment using OpenAI</summary>
 

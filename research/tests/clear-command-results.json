@@ -1,0 +1,174 @@
+{
+  "clear_cases": {
+    "character_and_talk_zero_duration": {
+      "calls": [
+        [
+          "clear-characters",
+          0
+        ],
+        [
+          "clear-talk"
+        ]
+      ],
+      "return_value": 0
+    },
+    "character_fade_wait": {
+      "calls": [
+        [
+          "clear-characters",
+          0.4
+        ]
+      ],
+      "return_value": 0.4
+    },
+    "noop": {
+      "calls": [],
+      "return_value": 0
+    },
+    "talk_only_with_wait_flag": {
+      "calls": [
+        [
+          "clear-talk"
+        ]
+      ],
+      "return_value": 0.4
+    }
+  },
+  "clear_stage": {
+    "bgm_requests": [
+      [
+        1,
+        "",
+        0,
+        "",
+        "1000ms",
+        0,
+        false
+      ],
+      [
+        1,
+        "",
+        1,
+        "",
+        "1000ms",
+        0,
+        false
+      ]
+    ],
+    "calls": [
+      [
+        "reset-speed",
+        true
+      ],
+      [
+        "clear-stage"
+      ],
+      [
+        "clear-characters"
+      ],
+      [
+        "clear-talk"
+      ],
+      [
+        "stop-voice"
+      ],
+      [
+        "play-sound",
+        "avg_sfx_all_stop"
+      ],
+      [
+        "set-bgm",
+        [
+          1,
+          "",
+          0,
+          "",
+          "1000ms",
+          0,
+          false
+        ]
+      ],
+      [
+        "set-bgm",
+        [
+          1,
+          "",
+          1,
+          "",
+          "1000ms",
+          0,
+          false
+        ]
+      ]
+    ],
+    "return_value": 0
+  },
+  "definition_boolean_order": [
+    "clear talk",
+    "wait"
+  ],
+  "editor": {
+    "clear_serialized": "  {cmd=\"Clear\",param={true,0.25,true,false}},",
+    "clear_stage_serialized": "  {cmd=\"ClearStage\"},",
+    "clear_stage_visualizer_returns_nil": true,
+    "duration_control_active": true,
+    "nil_visualizer_default": [
+      true,
+      1,
+      true,
+      true
+    ],
+    "parse_params": [
+      true,
+      0.25,
+      true,
+      false
+    ],
+    "visualized_clear_talk": false,
+    "visualized_wait": true,
+    "wait_control_active": true
+  },
+  "editor_and_runtime_boolean_order": [
+    "wait",
+    "clear talk"
+  ],
+  "fleeting_fixture": {
+    "calls": [
+      [
+        "clear-characters",
+        0.0
+      ],
+      [
+        "clear-talk"
+      ]
+    ],
+    "params": [
+      true,
+      0.0,
+      true,
+      true
+    ],
+    "return_value": 0,
+    "row_ordinal": 494
+  },
+  "limits": [
+    "Original AvgPanel and CmdInfo methods execute with Lua 5.5 stubs.",
+    "No Unity event listeners, character fade, talk canvas animation, audio, installed build, or game frames are executed.",
+    "The base declaration and editor/runtime boolean-order mismatch is checked from the pinned source text and reported explicitly."
+  ],
+  "lua_version": "Lua 5.5",
+  "schema": "clear-command-probe-v1",
+  "source_commit": "3992508e999f96ea1bde3585d6a1c232d03a3d15",
+  "source_sha256": {
+    "AvgCmdDefine.lua": "4cbd71e489012fd5190ffb79273baed289e1b3dfd168055def7ba015c8be4f39",
+    "AvgPanel.lua": "c953c6a57f4323ceb04a89710ea4a3dcd9af3983c68186beeaaa55541276bea2",
+    "Avg_0_Stage.lua": "1df23cc00d60fddd45275caf9b9d0481352e128337ffe4d0b595894b68c92054",
+    "Avg_2_CharCtrl.lua": "5def56cced77b35bfbb102be26d6f28eb4fd0d33a913b709ffc5c4a4f2b02d81",
+    "Avg_2_L2DCtrl.lua": "bce5c8613c5898f148502d67401afc0a6a7c431286f3ab4c863ebfcd54bd5634",
+    "Avg_3_TransitionCtrl.lua": "9102f19edfd3aee00fe56c4a83b1c8d62549d1be29a16fbaa87e60df8592112b",
+    "Avg_4_TalkCtrl.lua": "84bcc3b968bbfdcecbece10317739573d0b5a1019c8e9a099a5d35a8bf030c68",
+    "Avg_5_PhoneCtrl.lua": "315ea9e6014f01832fd8c9749da1f71a00c25eaea427711756187d018ada8e20",
+    "CG_disc4055.lua": "5848e2ad1c2c90ff2be2d7b76e87459528a3662e0976fa023ab7b0da7e0d48a2",
+    "CmdInfo.lua": "d9c9b475ce6187626f03fc652b6a962d574c7ac312c31af14b320ded5d245b46"
+  }
+}
